@@ -1,0 +1,6867 @@
+[
+  {
+    "id": "abandoned_church",
+    "name": "Abandoned Church",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/abandoned_church",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_church.hdr"
+    ],
+    "bytes": 1730881,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "autumn",
+      "church",
+      "abandoned",
+      "leaves"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_hopper_terminal_01",
+    "name": "Abandoned Hopper Terminal 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/abandoned_hopper_terminal_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_hopper_terminal_01.hdr"
+    ],
+    "bytes": 1640604,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "winter",
+      "road",
+      "tracks",
+      "rail",
+      "industrial",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_hopper_terminal_03",
+    "name": "Abandoned Hopper Terminal 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/abandoned_hopper_terminal_03",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_hopper_terminal_03.hdr"
+    ],
+    "bytes": 1565055,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "industrial",
+      "sun",
+      "tree",
+      "winter",
+      "field",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_tank_farm_01",
+    "name": "Abandoned Tank Farm 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/abandoned_tank_farm_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_tank_farm_01.hdr"
+    ],
+    "bytes": 1522831,
+    "tags": [
+      "outdoor",
+      "urban",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "parking",
+      "abandoned",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_tank_farm_02",
+    "name": "Abandoned Tank Farm 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/abandoned_tank_farm_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_tank_farm_02.hdr"
+    ],
+    "bytes": 1531651,
+    "tags": [
+      "outdoor",
+      "urban",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "abandoned",
+      "road",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_tank_farm_04",
+    "name": "Abandoned Tank Farm 04",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/abandoned_tank_farm_04",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_tank_farm_04.hdr"
+    ],
+    "bytes": 1519138,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "grass",
+      "field",
+      "hill",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_waterworks",
+    "name": "Abandoned Waterworks",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/abandoned_waterworks",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_waterworks.hdr"
+    ],
+    "bytes": 1690281,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "concrete",
+      "overgrown",
+      "abandoned",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ahornsteig",
+    "name": "Ahornsteig",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ahornsteig",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ahornsteig.hdr"
+    ],
+    "bytes": 1851203,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "bench",
+      "leaves",
+      "autumn",
+      "path",
+      "road",
+      "berlin",
+      "cobblestone",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "air_museum_playground",
+    "name": "Air Museum Playground",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/air_museum_playground",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/air_museum_playground.hdr"
+    ],
+    "bytes": 1652620,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "natural light",
+      "high contrast",
+      "tree",
+      "swing",
+      "playground",
+      "grass",
+      "plane",
+      "hangar",
+      "backplates",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "alkantstrand_radio_station",
+    "name": "Alkantstrand Radio Station",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/alkantstrand_radio_station",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/alkantstrand_radio_station.hdr"
+    ],
+    "bytes": 1421087,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "tropical",
+      "palm trees",
+      "sun",
+      "building",
+      "sand"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "aloe_farm_shade_house",
+    "name": "Aloe Farm Shade House",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/aloe_farm_shade_house",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/aloe_farm_shade_house.hdr"
+    ],
+    "bytes": 1762844,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "medium contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "sun",
+      "shade",
+      "net",
+      "greenhouse",
+      "farm",
+      "plants",
+      "agriculture",
+      "nursery"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "alps_field",
+    "name": "Alps Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/alps_field",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/alps_field.hdr"
+    ],
+    "bytes": 1614313,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "field",
+      "mountain",
+      "forest",
+      "alps",
+      "valley"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ansteys_beach_evening",
+    "name": "Ansteys Beach Evening",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ansteys_beach_evening",
+    "creator": "Dario Barresi, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ansteys_beach_evening.hdr"
+    ],
+    "bytes": 1518848,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "natural light",
+      "artificial light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "beach",
+      "sand",
+      "dunes",
+      "coastal",
+      "house"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "approaching_storm",
+    "name": "Approaching Storm",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/approaching_storm",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/approaching_storm.hdr"
+    ],
+    "bytes": 1602599,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "path",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "aristea_wreck",
+    "name": "Aristea Wreck",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/aristea_wreck",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/aristea_wreck.hdr"
+    ],
+    "bytes": 1678713,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "sun",
+      "rock",
+      "ocean",
+      "shipwreck"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_crossing",
+    "name": "Autumn Crossing",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/autumn_crossing",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_crossing.hdr"
+    ],
+    "bytes": 1889442,
+    "tags": [
+      "outdoor",
+      "nature",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "bench",
+      "road",
+      "bush",
+      "leaves",
+      "autumn",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_forest_02",
+    "name": "Autumn Forest 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/autumn_forest_02",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_forest_02.hdr"
+    ],
+    "bytes": 1916472,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "autumn",
+      "leaves",
+      "forest",
+      "mud"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_forest_03",
+    "name": "Autumn Forest 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/autumn_forest_03",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_forest_03.hdr"
+    ],
+    "bytes": 1898224,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "autumn",
+      "forest",
+      "leaves",
+      "mud",
+      "tree",
+      "river",
+      "tower",
+      "lookout",
+      "stream"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_ground",
+    "name": "Autumn Ground",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/autumn_ground",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_ground.hdr"
+    ],
+    "bytes": 1936226,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "leaves",
+      "autumn",
+      "tree",
+      "log",
+      "bush",
+      "shrub",
+      "earth",
+      "ground",
+      "trail",
+      "path",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_hill_view",
+    "name": "Autumn Hill View",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/autumn_hill_view",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_hill_view.hdr"
+    ],
+    "bytes": 1635241,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "morning-afternoon",
+      "high contrast",
+      "sun",
+      "hilltop",
+      "autumn",
+      "field",
+      "vista",
+      "mountain",
+      "valley",
+      "view"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_hockey",
+    "name": "Autumn Hockey",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/autumn_hockey",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_hockey.hdr"
+    ],
+    "bytes": 1833398,
+    "tags": [
+      "outdoor",
+      "nature",
+      "overcast",
+      "midday",
+      "low contrast",
+      "natural light",
+      "tree",
+      "leaves",
+      "autumn",
+      "park",
+      "hockey"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_road",
+    "name": "Autumn Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/autumn_road",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_road.hdr"
+    ],
+    "bytes": 1698792,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "road",
+      "asphalt",
+      "highway",
+      "autumn",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "balcony",
+    "name": "Balcony",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/balcony",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/balcony.hdr"
+    ],
+    "bytes": 1732039,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "partly cloudy",
+      "morning-afternoon",
+      "medium contrast",
+      "natural light",
+      "house",
+      "tree",
+      "car",
+      "solar",
+      "balcony"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ballawley_park",
+    "name": "Ballawley Park",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ballawley_park",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ballawley_park.hdr"
+    ],
+    "bytes": 1786544,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "tree",
+      "path",
+      "park",
+      "grass",
+      "trunk"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ballito_rocky_beach",
+    "name": "Ballito Rocky Beach",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ballito_rocky_beach",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ballito_rocky_beach.hdr"
+    ],
+    "bytes": 1396298,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "sun",
+      "sand",
+      "rocks",
+      "beach apartments",
+      "coastal"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "barnaslingan_01",
+    "name": "Barnaslingan 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/barnaslingan_01",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/barnaslingan_01.hdr"
+    ],
+    "bytes": 1778519,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "sun",
+      "wood chips",
+      "timber",
+      "dirt road",
+      "log pile",
+      "stacked logs",
+      "logging",
+      "forestry",
+      "conifer",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "barnaslingan_02",
+    "name": "Barnaslingan 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/barnaslingan_02",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/barnaslingan_02.hdr"
+    ],
+    "bytes": 1725213,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "midday",
+      "logging",
+      "log pile",
+      "forestry",
+      "conifer",
+      "timber",
+      "tractor",
+      "dirt road",
+      "power lines",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "beach_cloudy_bridge",
+    "name": "Beach Cloudy Bridge",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/beach_cloudy_bridge",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/beach_cloudy_bridge.hdr"
+    ],
+    "bytes": 1670882,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "urban",
+      "low contrast",
+      "overcast",
+      "midday",
+      "beach",
+      "sand",
+      "river",
+      "ocean",
+      "bridge",
+      "underpass",
+      "concrete",
+      "water"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "belfast_farmhouse",
+    "name": "Belfast Farmhouse",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/belfast_farmhouse",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/belfast_farmhouse.hdr"
+    ],
+    "bytes": 1538290,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "tree",
+      "sun",
+      "grass",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "belfast_open_field",
+    "name": "Belfast Open Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/belfast_open_field",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/belfast_open_field.hdr"
+    ],
+    "bytes": 1647689,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "tree",
+      "grass",
+      "field",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blau_river",
+    "name": "Blau River",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/blau_river",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blau_river.hdr"
+    ],
+    "bytes": 1713214,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "winter",
+      "tree",
+      "river",
+      "hill",
+      "field",
+      "moss"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blaubeuren_outskirts",
+    "name": "Blaubeuren Outskirts",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/blaubeuren_outskirts",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blaubeuren_outskirts.hdr"
+    ],
+    "bytes": 1887528,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "rock",
+      "path",
+      "autumn",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bloem_hill_01",
+    "name": "Bloem Hill 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/bloem_hill_01",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bloem_hill_01.hdr"
+    ],
+    "bytes": 1607763,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "low contrast",
+      "overcast",
+      "midday",
+      "city",
+      "radio",
+      "tower",
+      "view",
+      "hilltop",
+      "bush"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bloem_hill_02",
+    "name": "Bloem Hill 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/bloem_hill_02",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bloem_hill_02.hdr"
+    ],
+    "bytes": 1569129,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "low contrast",
+      "overcast",
+      "midday",
+      "city",
+      "radio",
+      "tower",
+      "view",
+      "hilltop",
+      "bush"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bloem_hill_03",
+    "name": "Bloem Hill 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/bloem_hill_03",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bloem_hill_03.hdr"
+    ],
+    "bytes": 1617749,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "low contrast",
+      "overcast",
+      "midday",
+      "city",
+      "radio",
+      "tower",
+      "view",
+      "hilltop",
+      "bush"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bloem_train_track_cloudy",
+    "name": "Bloem Train Track Cloudy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/bloem_train_track_cloudy",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bloem_train_track_cloudy.hdr"
+    ],
+    "bytes": 1663265,
+    "tags": [
+      "nature",
+      "outdoor",
+      "natural light",
+      "partly cloudy",
+      "low contrast",
+      "morning-afternoon",
+      "urban",
+      "grass",
+      "field",
+      "sun",
+      "tree",
+      "train",
+      "tracks",
+      "bridge"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "borghese_gardens",
+    "name": "Borghese Gardens",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/borghese_gardens",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/borghese_gardens.hdr"
+    ],
+    "bytes": 1723350,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "rome",
+      "europe",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cannon",
+    "name": "Cannon",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/cannon",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cannon.hdr"
+    ],
+    "bytes": 1516385,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "rock",
+      "hill",
+      "view",
+      "cannon",
+      "ocean",
+      "mountain"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cayley_lookout",
+    "name": "Cayley Lookout",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/cayley_lookout",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cayley_lookout.hdr"
+    ],
+    "bytes": 1589018,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "balcony",
+      "dam",
+      "lake",
+      "mountain"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "charolettenbrunn_park",
+    "name": "Charolettenbrunn Park",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/charolettenbrunn_park",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/charolettenbrunn_park.hdr"
+    ],
+    "bytes": 1679616,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "grass",
+      "field",
+      "sun",
+      "tree",
+      "park",
+      "path",
+      "sculpture",
+      "bench",
+      "lawn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "circus_maximus_1",
+    "name": "Circus Maximus 1",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/circus_maximus_1",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/circus_maximus_1.hdr"
+    ],
+    "bytes": 1686410,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "stone",
+      "gravel",
+      "pebble",
+      "field",
+      "rome",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "clarens_midday",
+    "name": "Clarens Midday",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/clarens_midday",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/clarens_midday.hdr"
+    ],
+    "bytes": 1621639,
+    "tags": [
+      "natural light",
+      "nature",
+      "outdoor",
+      "low contrast",
+      "midday",
+      "partly cloudy",
+      "skies",
+      "mountain",
+      "hilltop",
+      "grass",
+      "shrub",
+      "valley",
+      "lookout"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cloud_layers",
+    "name": "Cloud Layers",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/cloud_layers",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cloud_layers.hdr"
+    ],
+    "bytes": 1744648,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "natural light",
+      "high contrast",
+      "sun",
+      "grass",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cloudy_cliffside_road",
+    "name": "Cloudy Cliffside Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/cloudy_cliffside_road",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cloudy_cliffside_road.hdr"
+    ],
+    "bytes": 1681840,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "hill",
+      "road",
+      "autumn",
+      "europe",
+      "view",
+      "ocean",
+      "parking",
+      "fence",
+      "railing",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cloudy_netted_nursery",
+    "name": "Cloudy Netted Nursery",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/cloudy_netted_nursery",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cloudy_netted_nursery.hdr"
+    ],
+    "bytes": 1710698,
+    "tags": [
+      "medium contrast",
+      "natural light",
+      "nature",
+      "outdoor",
+      "partly cloudy",
+      "midday",
+      "nursery",
+      "flower",
+      "path",
+      "net",
+      "plants",
+      "agriculture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cloudy_vondelpark",
+    "name": "Cloudy Vondelpark",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/cloudy_vondelpark",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cloudy_vondelpark.hdr"
+    ],
+    "bytes": 1824065,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "leaves",
+      "path",
+      "road",
+      "grass",
+      "autumn",
+      "amsterdam",
+      "river",
+      "pond"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dalkey_view",
+    "name": "Dalkey View",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dalkey_view",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dalkey_view.hdr"
+    ],
+    "bytes": 1620070,
+    "tags": [
+      "low contrast",
+      "partly cloudy",
+      "overcast",
+      "outdoor",
+      "natural light",
+      "nature",
+      "morning-afternoon",
+      "ocean",
+      "water",
+      "coastal",
+      "view",
+      "bench",
+      "asphalt",
+      "hilltop"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dam_wall",
+    "name": "Dam Wall",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dam_wall",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dam_wall.hdr"
+    ],
+    "bytes": 1563727,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "sun",
+      "concrete",
+      "river",
+      "water",
+      "bush",
+      "bridge",
+      "dam",
+      "wall"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "delta_2",
+    "name": "Delta 2",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/delta_2",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/delta_2.hdr"
+    ],
+    "bytes": 1672484,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "grass",
+      "tree",
+      "bench",
+      "park",
+      "fence",
+      "hill",
+      "lake",
+      "dam",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "derelict_airfield_01",
+    "name": "Derelict Airfield 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/derelict_airfield_01",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/derelict_airfield_01.hdr"
+    ],
+    "bytes": 1422472,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "road",
+      "asphalt",
+      "runway",
+      "street",
+      "abandoned"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "derelict_airfield_02",
+    "name": "Derelict Airfield 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/derelict_airfield_02",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/derelict_airfield_02.hdr"
+    ],
+    "bytes": 1635245,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "urban",
+      "partly cloudy",
+      "morning-afternoon",
+      "high contrast",
+      "sun",
+      "tree",
+      "warehouse",
+      "abandoned",
+      "hangar",
+      "concrete",
+      "overgrown"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dirt_bike_track_01",
+    "name": "Dirt Bike Track 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dirt_bike_track_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dirt_bike_track_01.hdr"
+    ],
+    "bytes": 1605054,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "track",
+      "road",
+      "offroad",
+      "dirt",
+      "race",
+      "course",
+      "tire",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dresden_moat",
+    "name": "Dresden Moat",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dresden_moat",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dresden_moat.hdr"
+    ],
+    "bytes": 1695365,
+    "tags": [
+      "outdoor",
+      "nature",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "pond",
+      "lake",
+      "grass",
+      "river",
+      "moat",
+      "building",
+      "autumn",
+      "leaves"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dry_cracked_lake",
+    "name": "Dry Cracked Lake",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dry_cracked_lake",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dry_cracked_lake.hdr"
+    ],
+    "bytes": 1575261,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "skies",
+      "partly cloudy",
+      "morning-afternoon",
+      "sun",
+      "tree",
+      "dirt",
+      "field",
+      "mud",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dry_field",
+    "name": "Dry Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dry_field",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dry_field.hdr"
+    ],
+    "bytes": 1673128,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "partly cloudy",
+      "morning-afternoon",
+      "high contrast",
+      "natural light",
+      "dry grass",
+      "yellow",
+      "winter",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dry_hay_field",
+    "name": "Dry Hay Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dry_hay_field",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dry_hay_field.hdr"
+    ],
+    "bytes": 1672069,
+    "tags": [
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "natural light",
+      "midday",
+      "low contrast",
+      "grass",
+      "field",
+      "hay",
+      "path",
+      "rural",
+      "tree"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dry_meadow",
+    "name": "Dry Meadow",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dry_meadow",
+    "creator": "Greg Zaal, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dry_meadow.hdr"
+    ],
+    "bytes": 1672378,
+    "tags": [
+      "high contrast",
+      "outdoor",
+      "partly cloudy",
+      "natural light",
+      "nature",
+      "morning-afternoon",
+      "dry grass",
+      "yellow",
+      "long grass",
+      "tree",
+      "sun",
+      "nest",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dry_orchard_meadow",
+    "name": "Dry Orchard Meadow",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/dry_orchard_meadow",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dry_orchard_meadow.hdr"
+    ],
+    "bytes": 1544220,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "tree",
+      "meadow",
+      "rural"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ehingen_hillside_02",
+    "name": "Ehingen Hillside 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ehingen_hillside_02",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ehingen_hillside_02.hdr"
+    ],
+    "bytes": 1515564,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "skies",
+      "sun",
+      "grass",
+      "field",
+      "tree",
+      "dry",
+      "dry grass",
+      "view",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "eilenriede_labyrinth",
+    "name": "Eilenriede Labyrinth",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/eilenriede_labyrinth",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/eilenriede_labyrinth.hdr"
+    ],
+    "bytes": 1852833,
+    "tags": [
+      "outdoor",
+      "nature",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "maze",
+      "pattern",
+      "bench",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "emmarentia",
+    "name": "Emmarentia",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/emmarentia",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/emmarentia.hdr"
+    ],
+    "bytes": 1830932,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "dam",
+      "dirt",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "epping_forest_01",
+    "name": "Epping Forest 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/epping_forest_01",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/epping_forest_01.hdr"
+    ],
+    "bytes": 1923408,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "canopy",
+      "park",
+      "lake",
+      "dam",
+      "dirt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "epping_forest_02",
+    "name": "Epping Forest 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/epping_forest_02",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/epping_forest_02.hdr"
+    ],
+    "bytes": 1774503,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "park",
+      "path",
+      "bush"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "evening_meadow",
+    "name": "Evening Meadow",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/evening_meadow",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/evening_meadow.hdr"
+    ],
+    "bytes": 1677046,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "natural light",
+      "medium contrast",
+      "grass",
+      "field",
+      "tree",
+      "meadow"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "farm_field",
+    "name": "Farm Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/farm_field",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/farm_field.hdr"
+    ],
+    "bytes": 1635153,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "midday",
+      "skies",
+      "farm",
+      "field",
+      "rows"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "farm_road",
+    "name": "Farm Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/farm_road",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/farm_road.hdr"
+    ],
+    "bytes": 1579061,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "low contrast",
+      "overcast",
+      "midday",
+      "dirt road",
+      "field",
+      "rural",
+      "countryside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "farmland_overcast",
+    "name": "Farmland Overcast",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/farmland_overcast",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/farmland_overcast.hdr"
+    ],
+    "bytes": 1654770,
+    "tags": [
+      "outdoor",
+      "low contrast",
+      "natural light",
+      "nature",
+      "skies",
+      "overcast",
+      "morning-afternoon",
+      "field",
+      "farm",
+      "crop",
+      "path",
+      "agriculture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "flower_hillside",
+    "name": "Flower Hillside",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/flower_hillside",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/flower_hillside.hdr"
+    ],
+    "bytes": 1912854,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "flower",
+      "hill",
+      "river",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "fouriesburg_mountain_cloudy",
+    "name": "Fouriesburg Mountain Cloudy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/fouriesburg_mountain_cloudy",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/fouriesburg_mountain_cloudy.hdr"
+    ],
+    "bytes": 1566178,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "low contrast",
+      "morning-afternoon",
+      "overcast",
+      "skies",
+      "hilltop",
+      "hill",
+      "view",
+      "rock",
+      "valley",
+      "mountain"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "fouriesburg_mountain_midday",
+    "name": "Fouriesburg Mountain Midday",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/fouriesburg_mountain_midday",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/fouriesburg_mountain_midday.hdr"
+    ],
+    "bytes": 1470020,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "midday",
+      "high contrast",
+      "skies",
+      "hilltop",
+      "hill",
+      "view",
+      "rock",
+      "valley",
+      "mountain"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "fransmanshoek_hill",
+    "name": "Fransmanshoek Hill",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/fransmanshoek_hill",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/fransmanshoek_hill.hdr"
+    ],
+    "bytes": 1488356,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "skies",
+      "midday",
+      "coastal",
+      "rocks",
+      "ocean",
+      "view",
+      "sun",
+      "cliff"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "fransmanshoek_house",
+    "name": "Fransmanshoek House",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/fransmanshoek_house",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/fransmanshoek_house.hdr"
+    ],
+    "bytes": 1457176,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "skies",
+      "midday",
+      "sun",
+      "coastal",
+      "rocks",
+      "ocean",
+      "view",
+      "cliff"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "furry_clouds",
+    "name": "Furry Clouds",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/furry_clouds",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/furry_clouds.hdr"
+    ],
+    "bytes": 1695119,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "path",
+      "promenade",
+      "sun",
+      "field",
+      "building",
+      "ocean",
+      "railing",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "gamrig",
+    "name": "Gamrig",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/gamrig",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/gamrig.hdr"
+    ],
+    "bytes": 1609207,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "hill",
+      "mountain",
+      "rock",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "garden_nook",
+    "name": "Garden Nook",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/garden_nook",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/garden_nook.hdr"
+    ],
+    "bytes": 1836222,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "morning-afternoon",
+      "tree",
+      "sun",
+      "plant",
+      "garden",
+      "tire",
+      "house",
+      "dappled"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "glencairn_expressway",
+    "name": "Glencairn Expressway",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/glencairn_expressway",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/glencairn_expressway.hdr"
+    ],
+    "bytes": 1573598,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "overcast",
+      "midday",
+      "low contrast",
+      "road",
+      "asphalt",
+      "straight",
+      "bush"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "golden_gate_hills",
+    "name": "Golden Gate Hills",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/golden_gate_hills",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/golden_gate_hills.hdr"
+    ],
+    "bytes": 1629114,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "hilltop",
+      "mountain",
+      "view",
+      "rock"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "graveyard_pathways",
+    "name": "Graveyard Pathways",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/graveyard_pathways",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/graveyard_pathways.hdr"
+    ],
+    "bytes": 1657258,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "sun",
+      "grass",
+      "tree",
+      "field",
+      "path",
+      "grave"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "gray_pier",
+    "name": "Gray Pier",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/gray_pier",
+    "creator": "Sergey Rudavin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/gray_pier.hdr"
+    ],
+    "bytes": 1557220,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "pier",
+      "lake",
+      "winter",
+      "tree",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "green_point_park",
+    "name": "Green Point Park",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/green_point_park",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/green_point_park.hdr"
+    ],
+    "bytes": 1664799,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "grass",
+      "buildings",
+      "mountain",
+      "field",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "greenwich_park",
+    "name": "Greenwich Park",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/greenwich_park",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/greenwich_park.hdr"
+    ],
+    "bytes": 1762788,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "path",
+      "park",
+      "london"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "greenwich_park_03",
+    "name": "Greenwich Park 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/greenwich_park_03",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/greenwich_park_03.hdr"
+    ],
+    "bytes": 1679158,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "field",
+      "park",
+      "bench"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "harties",
+    "name": "Harties",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/harties",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/harties.hdr"
+    ],
+    "bytes": 1692429,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "view",
+      "hilltop",
+      "smoke",
+      "path",
+      "table"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hausdorf_meadow",
+    "name": "Hausdorf Meadow",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/hausdorf_meadow",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hausdorf_meadow.hdr"
+    ],
+    "bytes": 1675844,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "grass",
+      "field",
+      "autumn",
+      "bare trees",
+      "farm",
+      "rural",
+      "countryside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hay_bales",
+    "name": "Hay Bales",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/hay_bales",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hay_bales.hdr"
+    ],
+    "bytes": 1471128,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "field",
+      "farm",
+      "sun",
+      "hay",
+      "tree",
+      "crop",
+      "dry grass",
+      "agriculture",
+      "harvest",
+      "rural"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "herkulessaulen",
+    "name": "Herkulessäulen",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/herkulessaulen",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/herkulessaulen.hdr"
+    ],
+    "bytes": 1742891,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "rock",
+      "formation",
+      "forest",
+      "canyon"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hochsal_forest",
+    "name": "Hochsal Forest",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/hochsal_forest",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hochsal_forest.hdr"
+    ],
+    "bytes": 1777723,
+    "tags": [
+      "overcast",
+      "low contrast",
+      "midday",
+      "natural light",
+      "nature",
+      "outdoor",
+      "tree",
+      "forest",
+      "autumn",
+      "leaves",
+      "mud",
+      "trail"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hole_in_the_wall",
+    "name": "Hole In The Wall",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/hole_in_the_wall",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hole_in_the_wall.hdr"
+    ],
+    "bytes": 1456911,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "windy",
+      "sand",
+      "coastal",
+      "wave",
+      "grassy hill",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "horn-koppe_spring",
+    "name": "Horn-koppe Spring",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/horn-koppe_spring",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/horn-koppe_spring.hdr"
+    ],
+    "bytes": 1468125,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "midday",
+      "high contrast",
+      "grass",
+      "sun",
+      "field",
+      "summer"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "immenstadter_horn",
+    "name": "Immenstädter Horn",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/immenstadter_horn",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/immenstadter_horn.hdr"
+    ],
+    "bytes": 1720005,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "grass",
+      "hilltop",
+      "hill",
+      "fence"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ingwe_beach_estuary",
+    "name": "Ingwe Beach Estuary",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ingwe_beach_estuary",
+    "creator": "Dario Barresi, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ingwe_beach_estuary.hdr"
+    ],
+    "bytes": 1355638,
+    "tags": [
+      "skies",
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "sand",
+      "coastal",
+      "wave",
+      "river",
+      "muddy water",
+      "sun",
+      "river mouth",
+      "sandbar"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ingwe_beach_morning",
+    "name": "Ingwe Beach Morning",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ingwe_beach_morning",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ingwe_beach_morning.hdr"
+    ],
+    "bytes": 1553810,
+    "tags": [
+      "skies",
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "beach",
+      "sand",
+      "coastal",
+      "dunes",
+      "ocean",
+      "wave"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ingwe_beach_sunny",
+    "name": "Ingwe Beach Sunny",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ingwe_beach_sunny",
+    "creator": "Dario Barresi, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ingwe_beach_sunny.hdr"
+    ],
+    "bytes": 1487624,
+    "tags": [
+      "skies",
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "sun",
+      "sand",
+      "coastal",
+      "wave",
+      "ocean"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ivy_beach_afternoon",
+    "name": "Ivy Beach Afternoon",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ivy_beach_afternoon",
+    "creator": "Jarod Guest, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ivy_beach_afternoon.hdr"
+    ],
+    "bytes": 1564283,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "beach",
+      "ocean",
+      "wave",
+      "sand",
+      "coastal",
+      "tropical coast"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ivy_beach_boulders",
+    "name": "Ivy Beach Boulders",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ivy_beach_boulders",
+    "creator": "Jarod Guest, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ivy_beach_boulders.hdr"
+    ],
+    "bytes": 1615038,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "beach",
+      "coastal",
+      "sand",
+      "ocean",
+      "rocks",
+      "black basalt boulders",
+      "volcanic shoreline"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ivy_beach_high_tide",
+    "name": "Ivy Beach High Tide",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ivy_beach_high_tide",
+    "creator": "Jarod Guest, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ivy_beach_high_tide.hdr"
+    ],
+    "bytes": 1625679,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "skies",
+      "beach",
+      "coastal",
+      "ocean",
+      "wave",
+      "rocks",
+      "sea spray",
+      "black basalt",
+      "volcanic rock"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ivy_beach_overcast",
+    "name": "Ivy Beach Overcast",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ivy_beach_overcast",
+    "creator": "Jarod Guest, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ivy_beach_overcast.hdr"
+    ],
+    "bytes": 1595644,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "beach",
+      "coastal",
+      "sand",
+      "rocks",
+      "tropical",
+      "dunes"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "je_gray_park",
+    "name": "J&E Gray Park",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/je_gray_park",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/je_gray_park.hdr"
+    ],
+    "bytes": 1523559,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "natural light",
+      "high contrast",
+      "skies",
+      "grass",
+      "field",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kiara_3_morning",
+    "name": "Kiara 3 Morning",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kiara_3_morning",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kiara_3_morning.hdr"
+    ],
+    "bytes": 1677384,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "mountain",
+      "valley",
+      "rock",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "killesberg_park",
+    "name": "Killesberg Park",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/killesberg_park",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/killesberg_park.hdr"
+    ],
+    "bytes": 1666922,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "bush",
+      "garden",
+      "flower",
+      "park",
+      "botanical",
+      "stairs",
+      "concrete",
+      "bench"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloetzle_blei",
+    "name": "Kloetzle Blei",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloetzle_blei",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloetzle_blei.hdr"
+    ],
+    "bytes": 1659025,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "view",
+      "town",
+      "park",
+      "rock",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_28d_misty",
+    "name": "Kloofendal 28d Misty",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloofendal_28d_misty",
+    "creator": "Greg Zaal, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_28d_misty.hdr"
+    ],
+    "bytes": 1537647,
+    "tags": [
+      "outdoor",
+      "skies",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "medium contrast",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "rock",
+      "hilltop",
+      "mist",
+      "fog"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_38d_partly_cloudy",
+    "name": "Kloofendal 38d Partly Cloudy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_38d_partly_cloudy.hdr"
+    ],
+    "bytes": 1615714,
+    "tags": [
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "natural light",
+      "midday",
+      "high contrast",
+      "skies",
+      "sun",
+      "grass",
+      "rock",
+      "view"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_43d_clear",
+    "name": "Kloofendal 43d Clear",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloofendal_43d_clear",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_43d_clear.hdr"
+    ],
+    "bytes": 1522032,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "clear",
+      "skies",
+      "high contrast",
+      "midday",
+      "sun",
+      "grass",
+      "rock",
+      "hilltop",
+      "view"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_48d_partly_cloudy",
+    "name": "Kloofendal 48d Partly Cloudy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_48d_partly_cloudy.hdr"
+    ],
+    "bytes": 1637206,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "grass",
+      "rock",
+      "view"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_misty_morning",
+    "name": "Kloofendal Misty Morning",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloofendal_misty_morning",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_misty_morning.hdr"
+    ],
+    "bytes": 1374258,
+    "tags": [
+      "outdoor",
+      "skies",
+      "natural light",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "grass",
+      "rock",
+      "hilltop",
+      "mist",
+      "fog"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_overcast",
+    "name": "Kloofendal Overcast",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloofendal_overcast",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_overcast.hdr"
+    ],
+    "bytes": 1590386,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "natural light",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "grass",
+      "rock",
+      "view",
+      "hilltop"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_03",
+    "name": "Kloppenheim 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloppenheim_03",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_03.hdr"
+    ],
+    "bytes": 1625146,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "sun",
+      "cloud",
+      "field",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_05",
+    "name": "Kloppenheim 05",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/kloppenheim_05",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_05.hdr"
+    ],
+    "bytes": 1466851,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "cloud",
+      "field",
+      "grass",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lago_disola",
+    "name": "Lago d'Isola",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/lago_disola",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lago_disola.hdr"
+    ],
+    "bytes": 1620185,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "sun",
+      "tree",
+      "forest",
+      "ice",
+      "snow",
+      "frozen",
+      "lake",
+      "river",
+      "winter",
+      "alps",
+      "mountain"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lenong_1",
+    "name": "Lenong 1",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/lenong_1",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lenong_1.hdr"
+    ],
+    "bytes": 1643699,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "mountain",
+      "hill",
+      "pilanesberg"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lenong_3",
+    "name": "Lenong 3",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/lenong_3",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lenong_3.hdr"
+    ],
+    "bytes": 1558743,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "hill",
+      "mountain",
+      "pilanesberg",
+      "rock",
+      "bush"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "limpopo_golf_course",
+    "name": "Limpopo Golf Course",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/limpopo_golf_course",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/limpopo_golf_course.hdr"
+    ],
+    "bytes": 1642433,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "morning-afternoon",
+      "skies",
+      "tree",
+      "sun",
+      "grass",
+      "dam",
+      "pond",
+      "golf"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ludwikowice_farmland",
+    "name": "Ludwikowice Farmland",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ludwikowice_farmland",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ludwikowice_farmland.hdr"
+    ],
+    "bytes": 1660565,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "medium contrast",
+      "morning-afternoon",
+      "sun",
+      "field",
+      "hill",
+      "autumn",
+      "winter",
+      "dry grass",
+      "rural",
+      "countryside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lush_dirt_path",
+    "name": "Lush Dirt Path",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/lush_dirt_path",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lush_dirt_path.hdr"
+    ],
+    "bytes": 1833408,
+    "tags": [
+      "outdoor",
+      "nature",
+      "medium contrast",
+      "natural light",
+      "midday",
+      "partly cloudy",
+      "dense",
+      "forest",
+      "bush",
+      "dirt road",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lythwood_field",
+    "name": "Lythwood Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/lythwood_field",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lythwood_field.hdr"
+    ],
+    "bytes": 1565709,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "field",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lythwood_terrace",
+    "name": "Lythwood Terrace",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/lythwood_terrace",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lythwood_terrace.hdr"
+    ],
+    "bytes": 1794290,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "brick",
+      "terrace",
+      "grass",
+      "field",
+      "table",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "malagas_ferry_road",
+    "name": "Malagas Ferry Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/malagas_ferry_road",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/malagas_ferry_road.hdr"
+    ],
+    "bytes": 1544580,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "skies",
+      "sun",
+      "dirt road",
+      "hillside",
+      "forest",
+      "gravel",
+      "chevron"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "meadow",
+    "name": "Meadow",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/meadow",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/meadow.hdr"
+    ],
+    "bytes": 1819485,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "midday",
+      "grass",
+      "tree",
+      "clearing",
+      "green",
+      "peaceful",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "meadow_2",
+    "name": "Meadow 2",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/meadow_2",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/meadow_2.hdr"
+    ],
+    "bytes": 1552993,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "grass",
+      "tree",
+      "sun",
+      "clearing",
+      "path",
+      "park",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "medieval_cafe",
+    "name": "Medieval Cafe",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/medieval_cafe",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/medieval_cafe.hdr"
+    ],
+    "bytes": 1680651,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "nature",
+      "partly cloudy",
+      "morning-afternoon",
+      "chair",
+      "table",
+      "bench",
+      "grass",
+      "brick",
+      "stairs",
+      "lawn",
+      "restaurant",
+      "courtyard",
+      "terrace"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "missile_launch_facility_02",
+    "name": "Missile Launch Facility 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/missile_launch_facility_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/missile_launch_facility_02.hdr"
+    ],
+    "bytes": 1707976,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "forest",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "missile_launch_facility_03",
+    "name": "Missile Launch Facility 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/missile_launch_facility_03",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/missile_launch_facility_03.hdr"
+    ],
+    "bytes": 1830278,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "leaves",
+      "autumn",
+      "forest",
+      "rubble"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "mission_rocks_beach",
+    "name": "Mission Rocks Beach",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/mission_rocks_beach",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/mission_rocks_beach.hdr"
+    ],
+    "bytes": 1523040,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "beach",
+      "coastal",
+      "wave",
+      "rocky"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "misty_farm_road",
+    "name": "Misty Farm Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/misty_farm_road",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/misty_farm_road.hdr"
+    ],
+    "bytes": 1411733,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "skies",
+      "farm",
+      "field",
+      "path",
+      "road",
+      "dirt road",
+      "gravel",
+      "mist",
+      "fog"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "misty_pines",
+    "name": "Misty Pines",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/misty_pines",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/misty_pines.hdr"
+    ],
+    "bytes": 1798128,
+    "tags": [
+      "outdoor",
+      "nature",
+      "overcast",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "bush",
+      "pine",
+      "mist"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "monte_scherbelino",
+    "name": "Monte Scherbelino",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/monte_scherbelino",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/monte_scherbelino.hdr"
+    ],
+    "bytes": 1661112,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "hill",
+      "rock",
+      "cross",
+      "view",
+      "step",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "montorfano",
+    "name": "Montorfano",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/montorfano",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/montorfano.hdr"
+    ],
+    "bytes": 1659212,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "morning-afternoon",
+      "low contrast",
+      "mountain",
+      "hill",
+      "valley",
+      "rock",
+      "lake",
+      "view",
+      "hilltop"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "mosselbay",
+    "name": "Mosselbay",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/mosselbay",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/mosselbay.hdr"
+    ],
+    "bytes": 1591185,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "beach",
+      "coastal",
+      "wave",
+      "rocks",
+      "ocean",
+      "sea foam"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "mud_road",
+    "name": "Mud Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/mud_road",
+    "creator": "Sergey Rudavin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/mud_road.hdr"
+    ],
+    "bytes": 1581783,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "road",
+      "path",
+      "field",
+      "farm"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "muddy_autumn_forest",
+    "name": "Muddy Autumn Forest",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/muddy_autumn_forest",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/muddy_autumn_forest.hdr"
+    ],
+    "bytes": 1894897,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "autumn",
+      "leaves",
+      "mud"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "museumplein",
+    "name": "Museumplein",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/museumplein",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/museumplein.hdr"
+    ],
+    "bytes": 1654922,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "grass",
+      "building",
+      "tree",
+      "autumn",
+      "amsterdam",
+      "museum",
+      "park",
+      "path",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "near_the_river_01",
+    "name": "Near The River 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/near_the_river_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/near_the_river_01.hdr"
+    ],
+    "bytes": 1619912,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "path",
+      "river",
+      "dam",
+      "tree",
+      "grass",
+      "field",
+      "water",
+      "lake"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "niederwihl_forest",
+    "name": "Niederwihl Forest",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/niederwihl_forest",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/niederwihl_forest.hdr"
+    ],
+    "bytes": 1843712,
+    "tags": [
+      "low contrast",
+      "outdoor",
+      "natural light",
+      "nature",
+      "midday",
+      "overcast",
+      "forest",
+      "tree",
+      "log",
+      "moss",
+      "woods",
+      "clearing"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "nowhere_road",
+    "name": "Nowhere Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/nowhere_road",
+    "creator": "Dario Barresi, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/nowhere_road.hdr"
+    ],
+    "bytes": 1490435,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "sun",
+      "road",
+      "asphalt",
+      "desert",
+      "desolate",
+      "straight",
+      "arid",
+      "rural highway",
+      "empty road",
+      "two-lane",
+      "scrubland",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "nqweba_dawn",
+    "name": "Nqweba Dawn",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/nqweba_dawn",
+    "creator": "Dario Barresi, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/nqweba_dawn.hdr"
+    ],
+    "bytes": 1606321,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "road",
+      "asphalt",
+      "dam",
+      "lake",
+      "railing",
+      "straight",
+      "curve",
+      "barrier",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "oberer_kuhberg",
+    "name": "Oberer Kuhberg",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/oberer_kuhberg",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/oberer_kuhberg.hdr"
+    ],
+    "bytes": 1720731,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "grass",
+      "field",
+      "fort",
+      "tower"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "old_quarry_gerlingen",
+    "name": "Old Quarry Gerlingen",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/old_quarry_gerlingen",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/old_quarry_gerlingen.hdr"
+    ],
+    "bytes": 1704058,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "overcast",
+      "low contrast",
+      "midday",
+      "forest",
+      "autumn",
+      "tree",
+      "grass",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ostrich_road",
+    "name": "Ostrich Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ostrich_road",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ostrich_road.hdr"
+    ],
+    "bytes": 1653170,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "road",
+      "shrub",
+      "hill",
+      "bush",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ouchy_pier",
+    "name": "Ouchy Pier",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ouchy_pier",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ouchy_pier.hdr"
+    ],
+    "bytes": 1653011,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "overcast",
+      "skies",
+      "low contrast",
+      "morning-afternoon",
+      "pier",
+      "rock",
+      "boat",
+      "lake",
+      "dam",
+      "sign",
+      "water"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "outdoor_workshop",
+    "name": "Outdoor Workshop",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/outdoor_workshop",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/outdoor_workshop.hdr"
+    ],
+    "bytes": 1497661,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "nature",
+      "sun",
+      "dirt",
+      "farm",
+      "machine",
+      "workshop",
+      "tractor"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "overcast_soil",
+    "name": "Overcast Soil",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/overcast_soil",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/overcast_soil.hdr"
+    ],
+    "bytes": 1650749,
+    "tags": [
+      "outdoor",
+      "skies",
+      "natural light",
+      "nature",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "soil",
+      "dirt",
+      "farm",
+      "field",
+      "rural",
+      "earth"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "overcast_soil_2",
+    "name": "Overcast Soil 2",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/overcast_soil_2",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/overcast_soil_2.hdr"
+    ],
+    "bytes": 1660890,
+    "tags": [
+      "outdoor",
+      "skies",
+      "natural light",
+      "nature",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "soil",
+      "dirt",
+      "farm",
+      "field",
+      "rural",
+      "earth",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pansy_shell_bank",
+    "name": "Pansy Shell Bank",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/pansy_shell_bank",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pansy_shell_bank.hdr"
+    ],
+    "bytes": 1645050,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "sun",
+      "sand",
+      "coastal",
+      "dunes",
+      "beach grass",
+      "coastal scrub"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "parched_canal",
+    "name": "Parched Canal",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/parched_canal",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/parched_canal.hdr"
+    ],
+    "bytes": 1639284,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "canal",
+      "concrete",
+      "bridge",
+      "planks",
+      "dry",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "park_music_stage",
+    "name": "Park Music Stage",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/park_music_stage",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/park_music_stage.hdr"
+    ],
+    "bytes": 1702153,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "urban",
+      "partly cloudy",
+      "high contrast",
+      "morning-afternoon",
+      "stairs",
+      "stage",
+      "amphitheater",
+      "wooden ceiling",
+      "theatre",
+      "botanical",
+      "concert"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pine_picnic",
+    "name": "Pine Picnic",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/pine_picnic",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pine_picnic.hdr"
+    ],
+    "bytes": 1796624,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "low contrast",
+      "midday",
+      "overcast",
+      "grass",
+      "tree",
+      "pine",
+      "braai",
+      "gazebo"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "poolbeg",
+    "name": "Poolbeg",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/poolbeg",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/poolbeg.hdr"
+    ],
+    "bytes": 1581193,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "sun",
+      "industrial",
+      "grass",
+      "ocean",
+      "chimney",
+      "smoke stack",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pretoria_gardens",
+    "name": "Pretoria Gardens",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/pretoria_gardens",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pretoria_gardens.hdr"
+    ],
+    "bytes": 1701220,
+    "tags": [
+      "high contrast",
+      "midday",
+      "natural light",
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "sun",
+      "grass",
+      "field",
+      "tree",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "promenade_de_vidy",
+    "name": "Promenade De Vidy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/promenade_de_vidy",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/promenade_de_vidy.hdr"
+    ],
+    "bytes": 1636993,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "beach",
+      "leaves",
+      "autumn",
+      "log",
+      "fence",
+      "calm",
+      "lake",
+      "trees"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quarry_02",
+    "name": "Quarry 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/quarry_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quarry_02.hdr"
+    ],
+    "bytes": 1551692,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "hill",
+      "sand",
+      "tracks",
+      "dirt road",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quarry_03",
+    "name": "Quarry 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/quarry_03",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quarry_03.hdr"
+    ],
+    "bytes": 1614792,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "hill",
+      "sand",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quarry_cloudy",
+    "name": "Quarry Cloudy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/quarry_cloudy",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quarry_cloudy.hdr"
+    ],
+    "bytes": 1646294,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "low contrast",
+      "morning-afternoon",
+      "midday",
+      "rocky",
+      "lake",
+      "dam",
+      "quarry",
+      "storm",
+      "weather",
+      "gloomy",
+      "dark"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "red_hill_cloudy",
+    "name": "Red Hill Cloudy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/red_hill_cloudy",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/red_hill_cloudy.hdr"
+    ],
+    "bytes": 1623619,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "overcast",
+      "low contrast",
+      "midday",
+      "road",
+      "hill",
+      "ocean",
+      "town",
+      "asphalt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "red_hill_curve",
+    "name": "Red Hill Curve",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/red_hill_curve",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/red_hill_curve.hdr"
+    ],
+    "bytes": 1719157,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "road",
+      "hill",
+      "rock",
+      "ocean",
+      "town",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "red_hill_straight",
+    "name": "Red Hill Straight",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/red_hill_straight",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/red_hill_straight.hdr"
+    ],
+    "bytes": 1726164,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "road",
+      "hill",
+      "rock",
+      "ocean",
+      "town",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "reichstag_1",
+    "name": "Reichstag 1",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/reichstag_1",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/reichstag_1.hdr"
+    ],
+    "bytes": 1605230,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "grass",
+      "field",
+      "architecture",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "resting_place",
+    "name": "Resting Place",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/resting_place",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/resting_place.hdr"
+    ],
+    "bytes": 1664766,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "skies",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "field",
+      "tree",
+      "dam",
+      "lake",
+      "park",
+      "hut",
+      "cabin"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "river_rocks",
+    "name": "River Rocks",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/river_rocks",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/river_rocks.hdr"
+    ],
+    "bytes": 1734246,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "rock",
+      "river"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rogland_overcast",
+    "name": "Rogland Overcast",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/rogland_overcast",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rogland_overcast.hdr"
+    ],
+    "bytes": 1469750,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "rocky",
+      "arid",
+      "desert",
+      "cloud"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "roof_garden",
+    "name": "Roof Garden",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/roof_garden",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/roof_garden.hdr"
+    ],
+    "bytes": 1746853,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "path",
+      "garden",
+      "london",
+      "europe",
+      "architecture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rosendal_plains_1",
+    "name": "Rosendal Plains 1",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/rosendal_plains_1",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rosendal_plains_1.hdr"
+    ],
+    "bytes": 1678863,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "skies",
+      "high contrast",
+      "midday",
+      "sun",
+      "grass",
+      "view",
+      "landscape",
+      "autumn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rosendal_plains_2",
+    "name": "Rosendal Plains 2",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/rosendal_plains_2",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rosendal_plains_2.hdr"
+    ],
+    "bytes": 1634050,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "skies",
+      "high contrast",
+      "midday",
+      "sun",
+      "grass",
+      "view",
+      "landscape",
+      "rock",
+      "farm"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ruckenkreuz",
+    "name": "Ruckenkreuz",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ruckenkreuz",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ruckenkreuz.hdr"
+    ],
+    "bytes": 1661602,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "monument",
+      "cross",
+      "park",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rural_asphalt_road",
+    "name": "Rural Asphalt Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/rural_asphalt_road",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rural_asphalt_road.hdr"
+    ],
+    "bytes": 1482793,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "sun",
+      "grass",
+      "field",
+      "tree",
+      "asphalt",
+      "road"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rural_graffiti_tower",
+    "name": "Rural Graffiti Tower",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/rural_graffiti_tower",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rural_graffiti_tower.hdr"
+    ],
+    "bytes": 1654212,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "winter",
+      "bare",
+      "concrete",
+      "brick",
+      "tower",
+      "view"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rustig_koppie",
+    "name": "Rustig Koppie",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/rustig_koppie",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rustig_koppie.hdr"
+    ],
+    "bytes": 1486753,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "partly cloudy",
+      "morning-afternoon",
+      "high contrast",
+      "natural light",
+      "hill",
+      "rock",
+      "sun",
+      "dry grass",
+      "bush"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "salt_rock_beach_cloudy",
+    "name": "Salt Rock Beach Cloudy",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/salt_rock_beach_cloudy",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/salt_rock_beach_cloudy.hdr"
+    ],
+    "bytes": 1554976,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "medium contrast",
+      "low contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "beach",
+      "coastal",
+      "sand",
+      "wave",
+      "ocean"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "salt_rock_tidal_pool",
+    "name": "Salt Rock Tidal Pool",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/salt_rock_tidal_pool",
+    "creator": "Dario Barresi, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/salt_rock_tidal_pool.hdr"
+    ],
+    "bytes": 1513968,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "beach",
+      "sun",
+      "coastal",
+      "ocean",
+      "wave",
+      "rocks",
+      "tidal pools",
+      "sea spray",
+      "beach apartments"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "santos_beach_pavillion",
+    "name": "Santos Beach Pavillion",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/santos_beach_pavillion",
+    "creator": "Jenelle van Heerden, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/santos_beach_pavillion.hdr"
+    ],
+    "bytes": 1468419,
+    "tags": [
+      "morning-afternoon",
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "beach",
+      "sand",
+      "wave",
+      "ocean",
+      "sun",
+      "coastal"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "schachen_forest",
+    "name": "Schachen Forest",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/schachen_forest",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/schachen_forest.hdr"
+    ],
+    "bytes": 1835057,
+    "tags": [
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "natural light",
+      "nature",
+      "outdoor",
+      "autumn",
+      "winter",
+      "leaves",
+      "tree",
+      "forest",
+      "earth"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "seal_point_lighthouse",
+    "name": "Seal Point Lighthouse",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/seal_point_lighthouse",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/seal_point_lighthouse.hdr"
+    ],
+    "bytes": 1505809,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "beach",
+      "coastal",
+      "sand",
+      "rocks",
+      "gravel",
+      "lighthouse",
+      "dramatic clouds"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "seal_point_rocks",
+    "name": "Seal Point Rocks",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/seal_point_rocks",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/seal_point_rocks.hdr"
+    ],
+    "bytes": 1594716,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "partly cloudy",
+      "morning-afternoon",
+      "medium contrast",
+      "beach",
+      "sun",
+      "coastal",
+      "rocks",
+      "wave",
+      "sea spray",
+      "ocean",
+      "lighthouse",
+      "storm"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "secluded_beach",
+    "name": "Secluded Beach",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/secluded_beach",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/secluded_beach.hdr"
+    ],
+    "bytes": 1582472,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "rock",
+      "beach",
+      "ocean",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "shudu_lake",
+    "name": "Shudu Lake",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/shudu_lake",
+    "creator": "Alex Radosnov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/shudu_lake.hdr"
+    ],
+    "bytes": 1631335,
+    "tags": [
+      "outdoor",
+      "nature",
+      "overcast",
+      "natural light",
+      "low contrast",
+      "midday",
+      "lake",
+      "platform",
+      "wood floor",
+      "hill",
+      "mountain",
+      "park",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "simons_town_rocks",
+    "name": "Simon's Town Rocks",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/simons_town_rocks",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/simons_town_rocks.hdr"
+    ],
+    "bytes": 1553215,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "ocean",
+      "rock",
+      "hill",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "small_rural_road",
+    "name": "Small Rural Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/small_rural_road",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/small_rural_road.hdr"
+    ],
+    "bytes": 1622785,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "field",
+      "road",
+      "path",
+      "asphalt",
+      "gravel",
+      "dirt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "smelting_tower_01",
+    "name": "Smelting Tower 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/smelting_tower_01",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/smelting_tower_01.hdr"
+    ],
+    "bytes": 1659616,
+    "tags": [
+      "outdoor",
+      "high contrast",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "midday",
+      "bush",
+      "hilltop",
+      "stone tower",
+      "historical",
+      "ruin",
+      "rocky",
+      "sun",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "smelting_tower_02",
+    "name": "Smelting Tower 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/smelting_tower_02",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/smelting_tower_02.hdr"
+    ],
+    "bytes": 1691458,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "midday",
+      "gravel",
+      "road",
+      "bush",
+      "scrubs",
+      "stone tower",
+      "ruin"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snow_field",
+    "name": "Snow Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/snow_field",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snow_field.hdr"
+    ],
+    "bytes": 1364880,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "skies",
+      "overcast",
+      "low contrast",
+      "nature",
+      "morning-afternoon",
+      "snow",
+      "winter",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snow_field_2",
+    "name": "Snow Field 2",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/snow_field_2",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snow_field_2.hdr"
+    ],
+    "bytes": 1436442,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "skies",
+      "field",
+      "snow",
+      "winter",
+      "footprint"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_field",
+    "name": "Snowy Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/snowy_field",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_field.hdr"
+    ],
+    "bytes": 1439902,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "snow",
+      "field",
+      "tracks"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_forest",
+    "name": "Snowy Forest",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/snowy_forest",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_forest.hdr"
+    ],
+    "bytes": 1894914,
+    "tags": [
+      "outdoor",
+      "low contrast",
+      "overcast",
+      "natural light",
+      "nature",
+      "morning-afternoon",
+      "snow",
+      "winter",
+      "moss",
+      "forest",
+      "tree",
+      "woods"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_hillside",
+    "name": "Snowy Hillside",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/snowy_hillside",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_hillside.hdr"
+    ],
+    "bytes": 1609728,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "snow",
+      "forest",
+      "bench",
+      "hill",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_hillside_02",
+    "name": "Snowy Hillside 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/snowy_hillside_02",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_hillside_02.hdr"
+    ],
+    "bytes": 1668151,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "low contrast",
+      "natural light",
+      "overcast",
+      "snow",
+      "mud",
+      "winter",
+      "path",
+      "forest",
+      "hilltop"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_park_01",
+    "name": "Snowy Park 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/snowy_park_01",
+    "creator": "Oliksiy Yakovlyev",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_park_01.hdr"
+    ],
+    "bytes": 1211017,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "snow",
+      "tree",
+      "winter"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "soliltude",
+    "name": "Soliltude",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/soliltude",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/soliltude.hdr"
+    ],
+    "bytes": 1666299,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "urban",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "grass",
+      "field",
+      "europe",
+      "architecture",
+      "building"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stone_pines",
+    "name": "Stone Pines",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/stone_pines",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stone_pines.hdr"
+    ],
+    "bytes": 1716388,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "path",
+      "building",
+      "europe",
+      "park",
+      "rome",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stuttgart_hillside",
+    "name": "Stuttgart Hillside",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/stuttgart_hillside",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stuttgart_hillside.hdr"
+    ],
+    "bytes": 1695955,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "midday",
+      "grass",
+      "hill",
+      "view",
+      "autumn",
+      "tree"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "suburban_field_01",
+    "name": "Suburban Field 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/suburban_field_01",
+    "creator": "Jacopo Voltolina",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/suburban_field_01.hdr"
+    ],
+    "bytes": 1622022,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "suburban_field_02",
+    "name": "Suburban Field 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/suburban_field_02",
+    "creator": "Jacopo Voltolina",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/suburban_field_02.hdr"
+    ],
+    "bytes": 1587802,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "field",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "suburban_football_field",
+    "name": "Suburban Football Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/suburban_football_field",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/suburban_football_field.hdr"
+    ],
+    "bytes": 1679291,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "low contrast",
+      "overcast",
+      "midday",
+      "grass",
+      "field",
+      "football",
+      "sports",
+      "soccer",
+      "playground",
+      "europe",
+      "autumn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "suburban_soccer_park",
+    "name": "Suburban Soccer Park",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/suburban_soccer_park",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/suburban_soccer_park.hdr"
+    ],
+    "bytes": 1665252,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "grass",
+      "field",
+      "park",
+      "suburb",
+      "football",
+      "soccer",
+      "lawn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "sunflowers",
+    "name": "Sunflowers",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/sunflowers",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/sunflowers.hdr"
+    ],
+    "bytes": 1674694,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "field",
+      "road",
+      "flower",
+      "asphalt",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "sunny_country_road",
+    "name": "Sunny Country Road",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/sunny_country_road",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/sunny_country_road.hdr"
+    ],
+    "bytes": 1633781,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "grass",
+      "sun",
+      "field",
+      "road",
+      "tree",
+      "hillside",
+      "asphalt",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "sunny_rose_garden",
+    "name": "Sunny Rose Garden",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/sunny_rose_garden",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/sunny_rose_garden.hdr"
+    ],
+    "bytes": 1683121,
+    "tags": [
+      "high contrast",
+      "natural light",
+      "nature",
+      "outdoor",
+      "skies",
+      "partly cloudy",
+      "midday",
+      "grass",
+      "flower",
+      "path",
+      "palm tree",
+      "rose bushes",
+      "scattered clouds",
+      "rural"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "symmetrical_garden",
+    "name": "Symmetrical Garden",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/symmetrical_garden",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/symmetrical_garden.hdr"
+    ],
+    "bytes": 1651349,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "garden",
+      "bush",
+      "symmetrical",
+      "fountain"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "symmetrical_garden_02",
+    "name": "Symmetrical Garden 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/symmetrical_garden_02",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/symmetrical_garden_02.hdr"
+    ],
+    "bytes": 1681170,
+    "tags": [
+      "natural light",
+      "nature",
+      "outdoor",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "grass",
+      "garden",
+      "sun",
+      "plants",
+      "hedge",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ticknock_03",
+    "name": "Ticknock 03",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ticknock_03",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ticknock_03.hdr"
+    ],
+    "bytes": 1601735,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "morning-afternoon",
+      "radio",
+      "tower",
+      "telecommunication",
+      "rural",
+      "hillside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ticknock_04",
+    "name": "Ticknock 04",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ticknock_04",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ticknock_04.hdr"
+    ],
+    "bytes": 1637383,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "morning-afternoon",
+      "rural",
+      "hiking trail",
+      "dirt path",
+      "ferns",
+      "autumn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tiergarten",
+    "name": "Tiergarten",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/tiergarten",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tiergarten.hdr"
+    ],
+    "bytes": 1677230,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "autumn",
+      "leaves",
+      "field",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tree_lined_driveway",
+    "name": "Tree Lined Driveway",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/tree_lined_driveway",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tree_lined_driveway.hdr"
+    ],
+    "bytes": 1681421,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "high contrast",
+      "midday",
+      "road",
+      "asphalt",
+      "rural",
+      "countryside",
+      "cracked",
+      "summer"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tucker_wreck",
+    "name": "Tucker Wreck",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/tucker_wreck",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tucker_wreck.hdr"
+    ],
+    "bytes": 1679016,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "ocean",
+      "rock",
+      "ship",
+      "wreck",
+      "iron",
+      "seaweed",
+      "rust",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "turning_area",
+    "name": "Turning Area",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/turning_area",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/turning_area.hdr"
+    ],
+    "bytes": 1588314,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "dirt road",
+      "path",
+      "tree",
+      "sun",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "victoria_curve_01",
+    "name": "Victoria Curve 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/victoria_curve_01",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/victoria_curve_01.hdr"
+    ],
+    "bytes": 1612785,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "medium contrast",
+      "morning-afternoon",
+      "street",
+      "road",
+      "asphalt",
+      "curve",
+      "bench",
+      "tree",
+      "ocean",
+      "coastal",
+      "hill",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "victoria_curve_02",
+    "name": "Victoria Curve 02",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/victoria_curve_02",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/victoria_curve_02.hdr"
+    ],
+    "bytes": 1640113,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "medium contrast",
+      "morning-afternoon",
+      "street",
+      "road",
+      "asphalt",
+      "curve",
+      "barrier",
+      "ocean",
+      "coastal",
+      "parking",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "waterbuck_trail",
+    "name": "Waterbuck Trail",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/waterbuck_trail",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/waterbuck_trail.hdr"
+    ],
+    "bytes": 1510719,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "rock",
+      "tree",
+      "mountain",
+      "hill",
+      "valley"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "waterkloof_farm",
+    "name": "Waterkloof Farm",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/waterkloof_farm",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/waterkloof_farm.hdr"
+    ],
+    "bytes": 1638158,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "skies",
+      "morning-afternoon",
+      "sun",
+      "field",
+      "dirt road",
+      "farm",
+      "rural",
+      "dry",
+      "countryside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "whipple_creek_regional_park_01",
+    "name": "Whipple Creek Regional Park 01",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/whipple_creek_regional_park_01",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/whipple_creek_regional_park_01.hdr"
+    ],
+    "bytes": 1809355,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "park",
+      "path",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "whipple_creek_regional_park_04",
+    "name": "Whipple Creek Regional Park 04",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/whipple_creek_regional_park_04",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/whipple_creek_regional_park_04.hdr"
+    ],
+    "bytes": 1886784,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "path",
+      "park",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "white_cliff_top",
+    "name": "White Cliff Top",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/white_cliff_top",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/white_cliff_top.hdr"
+    ],
+    "bytes": 1613609,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "rock",
+      "ocean",
+      "sun",
+      "view",
+      "cliff",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "winter_river",
+    "name": "Winter River",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/winter_river",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/winter_river.hdr"
+    ],
+    "bytes": 1473874,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "snow",
+      "field",
+      "bridge",
+      "tree",
+      "ice",
+      "frozen"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "witsand_mossy_beach",
+    "name": "Witsand Mossy Beach",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/witsand_mossy_beach",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/witsand_mossy_beach.hdr"
+    ],
+    "bytes": 1467398,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "sun",
+      "coastal",
+      "ocean",
+      "beach",
+      "marsh",
+      "estuary"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "xanderklinge",
+    "name": "Xanderklinge",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/xanderklinge",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/xanderklinge.hdr"
+    ],
+    "bytes": 1865245,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "rock",
+      "river",
+      "log",
+      "forest",
+      "waterfall",
+      "stream"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "yellow_field",
+    "name": "Yellow Field",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/yellow_field",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/yellow_field.hdr"
+    ],
+    "bytes": 1689526,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "field",
+      "path",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ystervarkpunt_lighthouse",
+    "name": "Ystervarkpunt Lighthouse",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ystervarkpunt_lighthouse",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ystervarkpunt_lighthouse.hdr"
+    ],
+    "bytes": 1647678,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "coastal",
+      "ocean",
+      "rocks",
+      "lighthouse"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ystervarkpunt_rocky_beach",
+    "name": "Ystervarkpunt Rocky Beach",
+    "type": "Panoramas",
+    "pack": "07-Clouds-and-Overcast",
+    "source": "https://polyhaven.com/a/ystervarkpunt_rocky_beach",
+    "creator": "Jenelle van Heerden, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ystervarkpunt_rocky_beach.hdr"
+    ],
+    "bytes": 1708568,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "medium contrast",
+      "partly cloudy",
+      "skies",
+      "midday",
+      "coastal",
+      "rocky beach",
+      "ocean",
+      "pebble field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  }
+]

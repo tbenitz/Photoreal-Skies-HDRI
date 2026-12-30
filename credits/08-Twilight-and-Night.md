@@ -1,0 +1,218 @@
+# 08 Twilight and Night
+
+210 panoramas for outdoor scenes. This independent compilation uses [Poly Haven](https://polyhaven.com/license) assets. The downloadable assets are licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Creator and original asset links are listed below and in the accompanying JSON catalog.
+
+The HDR files are original 1024 × 512 equirectangular lighting environments. Load one at a time for lighting, reflections or a distant background. They provide no geometry or parallax. The gallery uses tone-mapped previews. In Three.js use an HDR loader and equirectangular reflection mapping. Dispose of the previous environment when changing scenes.
+
+## Credits
+
+- [Aarfontein Dawn](https://polyhaven.com/a/aarfontein_dawn) by Jarod Guest, Greg Zaal
+- [Aarfontein Dawn 2](https://polyhaven.com/a/aarfontein_dawn_2) by Dario Barresi
+- [Aarfontein Dusk](https://polyhaven.com/a/aarfontein_dusk) by Dario Barresi
+- [Aarfontein Night](https://polyhaven.com/a/aarfontein_night) by Greg Zaal
+- [Aarfontein Pan](https://polyhaven.com/a/aarfontein_pan) by Dario Barresi
+- [Aarfontein Sunrise](https://polyhaven.com/a/aarfontein_sunrise) by Dario Barresi
+- [Abandoned Tank Farm 05](https://polyhaven.com/a/abandoned_tank_farm_05) by Sergej Majboroda
+- [Alkantstrand Breakwater](https://polyhaven.com/a/alkantstrand_breakwater) by Dario Barresi
+- [Alkantstrand Dawn](https://polyhaven.com/a/alkantstrand_dawn) by Dario Barresi
+- [Alkantstrand Sunrise](https://polyhaven.com/a/alkantstrand_sunrise) by Dario Barresi, Jarod Guest
+- [Alkantstrand Sunset](https://polyhaven.com/a/alkantstrand_sunset) by Dario Barresi
+- [Arboretum](https://polyhaven.com/a/arboretum) by Sergej Majboroda
+- [Autumn Forest 04](https://polyhaven.com/a/autumn_forest_04) by Alexander Scholten
+- [Aviation Museum](https://polyhaven.com/a/aviation_museum) by Sergej Majboroda
+- [Bambanani Sunset](https://polyhaven.com/a/bambanani_sunset) by Dimitrios Savva, Jarod Guest
+- [Belfast Sunset](https://polyhaven.com/a/belfast_sunset) by Greg Zaal, Dimitrios Savva
+- [Bell Park Dawn](https://polyhaven.com/a/bell_park_dawn) by Greg Zaal
+- [Bell Park Pier](https://polyhaven.com/a/bell_park_pier) by Greg Zaal
+- [Birchwood](https://polyhaven.com/a/birchwood) by Sergej Majboroda
+- [Bismarckturm](https://polyhaven.com/a/bismarckturm) by Andreas Mischok
+- [Bismarckturm Hillside](https://polyhaven.com/a/bismarckturm_hillside) by Andreas Mischok
+- [Bloem Field Sunrise](https://polyhaven.com/a/bloem_field_sunrise) by Jenelle van Heerden, Greg Zaal
+- [Blouberg Sunrise 1](https://polyhaven.com/a/blouberg_sunrise_1) by Greg Zaal, Rico Cilliers
+- [Blouberg Sunrise 2](https://polyhaven.com/a/blouberg_sunrise_2) by Greg Zaal, Rico Cilliers
+- [Bryanston Park Sunrise](https://polyhaven.com/a/bryanston_park_sunrise) by Dario Barresi
+- [Camdeboo Road](https://polyhaven.com/a/camdeboo_road) by Dario Barresi, Jarod Guest
+- [Cape Hill](https://polyhaven.com/a/cape_hill) by Greg Zaal, Rico Cilliers
+- [Cape St Blaize Cave](https://polyhaven.com/a/cape_st_blaize_cave) by Jenelle van Heerden, Greg Zaal
+- [Champagne Castle 1](https://polyhaven.com/a/champagne_castle_1) by Greg Zaal
+- [Citrus Orchard](https://polyhaven.com/a/citrus_orchard) by Dimitrios Savva, Jarod Guest
+- [Citrus Orchard Road](https://polyhaven.com/a/citrus_orchard_road) by Dimitrios Savva, Jarod Guest
+- [Clarens Night 01](https://polyhaven.com/a/clarens_night_01) by Dimitrios Savva, Jarod Guest
+- [Clarens Night 02](https://polyhaven.com/a/clarens_night_02) by Dimitrios Savva, Jarod Guest
+- [Clark Bay Beach Night](https://polyhaven.com/a/clark_bay_beach_night) by Dario Barresi, Greg Zaal
+- [Coastal Rocks](https://polyhaven.com/a/coastal_rocks) by Jenelle van Heerden
+- [Dam Road](https://polyhaven.com/a/dam_road) by Greg Zaal
+- [Dark Autumn Forest](https://polyhaven.com/a/dark_autumn_forest) by Greg Zaal, Dimitrios Savva
+- [Dikhololo Night](https://polyhaven.com/a/dikhololo_night) by Greg Zaal
+- [Dikhololo Sunset](https://polyhaven.com/a/dikhololo_sunset) by Greg Zaal
+- [Drackenstein Quarry](https://polyhaven.com/a/drackenstein_quarry) by Andreas Mischok
+- [Ehingen Hillside](https://polyhaven.com/a/ehingen_hillside) by Andreas Mischok
+- [Eilenriede Park](https://polyhaven.com/a/eilenriede_park) by Greg Zaal
+- [Etzwihl](https://polyhaven.com/a/etzwihl) by Adrian Kubasa
+- [Evening Field](https://polyhaven.com/a/evening_field) by Sergej Majboroda
+- [Evening Road 01](https://polyhaven.com/a/evening_road_01) by Sergej Majboroda
+- [Farm Sunset](https://polyhaven.com/a/farm_sunset) by Dimitrios Savva, Jarod Guest
+- [Fish Eagle Hill](https://polyhaven.com/a/fish_eagle_hill) by Greg Zaal
+- [Fish Hoek Beach](https://polyhaven.com/a/fish_hoek_beach) by Greg Zaal, Rico Cilliers
+- [Flamingo Pan](https://polyhaven.com/a/flamingo_pan) by Dimitrios Savva, Jarod Guest
+- [Forest Grove](https://polyhaven.com/a/forest_grove) by Dimitrios Savva, Jarod Guest
+- [Forgotten Miniland](https://polyhaven.com/a/forgotten_miniland) by Dimitrios Savva, Jarod Guest
+- [Fouriesburg Mountain Lookout](https://polyhaven.com/a/fouriesburg_mountain_lookout) by Dimitrios Savva, Jarod Guest
+- [Fouriesburg Mountain Lookout 2](https://polyhaven.com/a/fouriesburg_mountain_lookout_2) by Dimitrios Savva, Jarod Guest
+- [Glasshouse Sunset](https://polyhaven.com/a/glasshouse_sunset) by Jarod Guest, Greg Zaal
+- [Goegap Road](https://polyhaven.com/a/goegap_road) by Greg Zaal, James Ray Cock
+- [Golf Course Sunrise](https://polyhaven.com/a/golf_course_sunrise) by Dimitrios Savva, Jarod Guest
+- [Gothic Manor 01](https://polyhaven.com/a/gothic_manor_01) by Sergej Majboroda
+- [Grasslands Sunset](https://polyhaven.com/a/grasslands_sunset) by Dimitrios Savva, Jarod Guest
+- [Hilly Terrain 01](https://polyhaven.com/a/hilly_terrain_01) by Sergej Majboroda
+- [Hole In The Wall Sunrise](https://polyhaven.com/a/hole_in_the_wall_sunrise) by Dario Barresi
+- [Industrial Sunset](https://polyhaven.com/a/industrial_sunset) by Sergej Majboroda
+- [Industrial Sunset 02](https://polyhaven.com/a/industrial_sunset_02) by Sergej Majboroda
+- [Ingwe Beach Dawn](https://polyhaven.com/a/ingwe_beach_dawn) by Dario Barresi, Jenelle van Heerden
+- [Ingwe Beach Dusk](https://polyhaven.com/a/ingwe_beach_dusk) by Dario Barresi, Jarod Guest
+- [Ingwe Beach Dusk 2](https://polyhaven.com/a/ingwe_beach_dusk_2) by Dario Barresi, Jarod Guest
+- [Ivy Beach Dawn](https://polyhaven.com/a/ivy_beach_dawn) by Jarod Guest, Dimitrios Savva
+- [Ivy Beach Dunes](https://polyhaven.com/a/ivy_beach_dunes) by Jarod Guest, Dimitrios Savva
+- [Ivy Beach Dusk](https://polyhaven.com/a/ivy_beach_dusk) by Jarod Guest, Dimitrios Savva
+- [Ivy Beach Moonrise](https://polyhaven.com/a/ivy_beach_moonrise) by Jarod Guest, Dimitrios Savva
+- [Ivy Beach Rock Shelf](https://polyhaven.com/a/ivy_beach_rock_shelf) by Jarod Guest, Dimitrios Savva
+- [Ivy Beach Sunrise](https://polyhaven.com/a/ivy_beach_sunrise) by Jarod Guest, Dimitrios Savva
+- [Ivy Beach Tidal Pools](https://polyhaven.com/a/ivy_beach_tidal_pools) by Jarod Guest, Dimitrios Savva
+- [Jongersfontein Night](https://polyhaven.com/a/jongersfontein_night) by Jenelle van Heerden, Greg Zaal
+- [Jongersfontein Rocks](https://polyhaven.com/a/jongersfontein_rocks) by Jenelle van Heerden
+- [Jongersfontein Rocks 2](https://polyhaven.com/a/jongersfontein_rocks_2) by Jenelle van Heerden
+- [Kiara 1 Dawn](https://polyhaven.com/a/kiara_1_dawn) by Greg Zaal
+- [Kiara 2 Sunrise](https://polyhaven.com/a/kiara_2_sunrise) by Greg Zaal
+- [Kiara 7 Late-Afternoon](https://polyhaven.com/a/kiara_7_late-afternoon) by Greg Zaal
+- [Kiara 8 Sunset](https://polyhaven.com/a/kiara_8_sunset) by Greg Zaal
+- [Kiara 9 Dusk](https://polyhaven.com/a/kiara_9_dusk) by Greg Zaal
+- [Klippad Dawn 1](https://polyhaven.com/a/klippad_dawn_1) by Greg Zaal
+- [Klippad Dawn 2](https://polyhaven.com/a/klippad_dawn_2) by Greg Zaal
+- [Klippad Sunrise 1](https://polyhaven.com/a/klippad_sunrise_1) by Greg Zaal
+- [Klippad Sunrise 2](https://polyhaven.com/a/klippad_sunrise_2) by Greg Zaal
+- [Kloppenheim 01](https://polyhaven.com/a/kloppenheim_01) by Greg Zaal
+- [Kloppenheim 02](https://polyhaven.com/a/kloppenheim_02) by Greg Zaal
+- [Kloppenheim 04](https://polyhaven.com/a/kloppenheim_04) by Greg Zaal
+- [Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06) by Greg Zaal
+- [Kloppenheim 07](https://polyhaven.com/a/kloppenheim_07) by Greg Zaal
+- [Kourion Ancient Amphitheater](https://polyhaven.com/a/kourion_ancient_amphitheater) by Jarod Guest, Dimitrios Savva
+- [Kourion Stadium](https://polyhaven.com/a/kourion_stadium) by Jarod Guest, Dimitrios Savva
+- [Lakes](https://polyhaven.com/a/lakes) by Sergej Majboroda
+- [Lakeside Dawn](https://polyhaven.com/a/lakeside_dawn) by Greg Zaal, Jarod Guest
+- [Lakeside Night](https://polyhaven.com/a/lakeside_night) by Greg Zaal, Jarod Guest
+- [Lakeside Sunrise](https://polyhaven.com/a/lakeside_sunrise) by Greg Zaal, Jarod Guest
+- [Leibstadt](https://polyhaven.com/a/leibstadt) by Adrian Kubasa
+- [Lenong 2](https://polyhaven.com/a/lenong_2) by Greg Zaal
+- [Lilienstein](https://polyhaven.com/a/lilienstein) by Andreas Mischok
+- [Little Paris Eiffel Tower](https://polyhaven.com/a/little_paris_eiffel_tower) by Dimitrios Savva, Jarod Guest
+- [Little Paris Under Tower](https://polyhaven.com/a/little_paris_under_tower) by Dimitrios Savva, Jarod Guest
+- [Lonely Road Afternoon](https://polyhaven.com/a/lonely_road_afternoon) by Dimitrios Savva, Jarod Guest
+- [Lot 01](https://polyhaven.com/a/lot_01) by Philip Modin
+- [Magalies Field Sunset](https://polyhaven.com/a/magalies_field_sunset) by Dimitrios Savva, Jarod Guest
+- [Mealie Road](https://polyhaven.com/a/mealie_road) by Greg Zaal
+- [Minedump Flats](https://polyhaven.com/a/minedump_flats) by Dimitrios Savva, Jarod Guest
+- [Misty Dawn](https://polyhaven.com/a/misty_dawn) by Greg Zaal
+- [Moodies Cave](https://polyhaven.com/a/moodies_cave) by Jenelle van Heerden
+- [Moodies Well](https://polyhaven.com/a/moodies_well) by Jenelle van Heerden
+- [Moodies Well Overlook](https://polyhaven.com/a/moodies_well_overlook) by Jenelle van Heerden
+- [Moonless Golf](https://polyhaven.com/a/moonless_golf) by Greg Zaal
+- [Moonlit Golf](https://polyhaven.com/a/moonlit_golf) by Greg Zaal
+- [Morris Point](https://polyhaven.com/a/morris_point) by Jenelle van Heerden
+- [Mpumalanga Veld](https://polyhaven.com/a/mpumalanga_veld) by Greg Zaal
+- [Narrow Moonlit Road](https://polyhaven.com/a/narrow_moonlit_road) by Greg Zaal
+- [Nature Reserve Forest](https://polyhaven.com/a/nature_reserve_forest) by Dimitrios Savva, Jarod Guest
+- [Near The River 02](https://polyhaven.com/a/near_the_river_02) by Sergej Majboroda
+- [Neurathen Rock Castle](https://polyhaven.com/a/neurathen_rock_castle) by Andreas Mischok
+- [Ninomaru Teien](https://polyhaven.com/a/ninomaru_teien) by Greg Zaal
+- [Noga](https://polyhaven.com/a/noga) by Greg Zaal
+- [Noordhoek Sunset](https://polyhaven.com/a/noordhoek_sunset) by Dario Barresi, Jarod Guest
+- [Noordhoek Sunset 2](https://polyhaven.com/a/noordhoek_sunset_2) by Dario Barresi
+- [Northcliff](https://polyhaven.com/a/northcliff) by Greg Zaal
+- [Nqweba Bridge](https://polyhaven.com/a/nqweba_bridge) by Dario Barresi
+- [Ocean View Lookout](https://polyhaven.com/a/ocean_view_lookout) by Jenelle van Heerden, Greg Zaal
+- [Orbita](https://polyhaven.com/a/orbita) by Alex Radosnov
+- [Paradise Ridge](https://polyhaven.com/a/paradise_ridge) by Jenelle van Heerden
+- [Park Bench](https://polyhaven.com/a/park_bench) by Greg Zaal
+- [Pathway Morning](https://polyhaven.com/a/pathway_morning) by Dimitrios Savva, Jarod Guest
+- [Pink Sunrise](https://polyhaven.com/a/pink_sunrise) by Greg Zaal, Rico Cilliers
+- [Pisztyk](https://polyhaven.com/a/pisztyk) by Grzegorz Wronkowski
+- [Plains Sunset](https://polyhaven.com/a/plains_sunset) by Dimitrios Savva, Jarod Guest
+- [Pond Bridge Night](https://polyhaven.com/a/pond_bridge_night) by Greg Zaal
+- [Preller Drive](https://polyhaven.com/a/preller_drive) by Greg Zaal
+- [Quarry 01](https://polyhaven.com/a/quarry_01) by Sergej Majboroda
+- [Quarry 04](https://polyhaven.com/a/quarry_04) by Sergej Majboroda
+- [Qwantani Dawn](https://polyhaven.com/a/qwantani_dawn) by Greg Zaal, Jarod Guest
+- [Qwantani Dusk 1](https://polyhaven.com/a/qwantani_dusk_1) by Greg Zaal, Jarod Guest
+- [Qwantani Dusk 2](https://polyhaven.com/a/qwantani_dusk_2) by Greg Zaal, Jarod Guest
+- [Qwantani Moon Noon](https://polyhaven.com/a/qwantani_moon_noon) by Greg Zaal, Jarod Guest
+- [Qwantani Moonrise](https://polyhaven.com/a/qwantani_moonrise) by Greg Zaal, Jarod Guest
+- [Qwantani Night](https://polyhaven.com/a/qwantani_night) by Greg Zaal, Jarod Guest
+- [Qwantani Sunrise](https://polyhaven.com/a/qwantani_sunrise) by Greg Zaal, Jarod Guest
+- [Qwantani Sunset](https://polyhaven.com/a/qwantani_sunset) by Greg Zaal, Jarod Guest
+- [Railway Bridge 02](https://polyhaven.com/a/railway_bridge_02) by Sergej Majboroda
+- [Railway Bridges](https://polyhaven.com/a/railway_bridges) by Sergej Majboroda
+- [River Walk 1](https://polyhaven.com/a/river_walk_1) by Greg Zaal
+- [River Walk 2](https://polyhaven.com/a/river_walk_2) by Greg Zaal
+- [Rocky Ridge](https://polyhaven.com/a/rocky_ridge) by Greg Zaal
+- [Rogland Clear Night](https://polyhaven.com/a/rogland_clear_night) by Greg Zaal
+- [Rogland Moonlit Night](https://polyhaven.com/a/rogland_moonlit_night) by Greg Zaal
+- [Rogland Sunset](https://polyhaven.com/a/rogland_sunset) by Greg Zaal
+- [Rolling Hills](https://polyhaven.com/a/rolling_hills) by Dimitrios Savva, Jarod Guest
+- [Rooitou Park](https://polyhaven.com/a/rooitou_park) by Greg Zaal
+- [Rosendal Park Sunset](https://polyhaven.com/a/rosendal_park_sunset) by Dimitrios Savva, Jarod Guest
+- [Rural Evening Road](https://polyhaven.com/a/rural_evening_road) by Alexander Scholten
+- [Rural Landscape](https://polyhaven.com/a/rural_landscape) by Sergej Majboroda
+- [Rural Winter Roadside](https://polyhaven.com/a/rural_winter_roadside) by Sergej Majboroda
+- [Sabie Tent](https://polyhaven.com/a/sabie_tent) by Greg Zaal
+- [Safari Sunset](https://polyhaven.com/a/safari_sunset) by Dimitrios Savva, Jarod Guest
+- [Salt Rock Beach Dusk](https://polyhaven.com/a/salt_rock_beach_dusk) by Dario Barresi
+- [Salt Rock Beach Sunrise](https://polyhaven.com/a/salt_rock_beach_sunrise) by Dario Barresi, Jarod Guest
+- [Sandsloot](https://polyhaven.com/a/sandsloot) by Greg Zaal
+- [Satara Night](https://polyhaven.com/a/satara_night) by Greg Zaal
+- [Satara Night (No Lamps)](https://polyhaven.com/a/satara_night_no_lamps) by Greg Zaal
+- [Scythian Tombs](https://polyhaven.com/a/scythian_tombs) by Sergej Majboroda
+- [Scythian Tombs 2](https://polyhaven.com/a/scythian_tombs_2) by Sergej Majboroda
+- [Signal Hill Sunrise](https://polyhaven.com/a/signal_hill_sunrise) by Greg Zaal, Rico Cilliers
+- [Sisulu](https://polyhaven.com/a/sisulu) by Greg Zaal
+- [Small Harbor 01](https://polyhaven.com/a/small_harbor_01) by Greg Zaal
+- [Small Harbor 02](https://polyhaven.com/a/small_harbor_02) by Greg Zaal
+- [Small Harbour Sunset](https://polyhaven.com/a/small_harbour_sunset) by Greg Zaal, Jarod Guest
+- [Small Rural Road 02](https://polyhaven.com/a/small_rural_road_02) by Sergej Majboroda
+- [Spaichingen Hill](https://polyhaven.com/a/spaichingen_hill) by Andreas Mischok
+- [Spooky Bamboo Morning](https://polyhaven.com/a/spooky_bamboo_morning) by Dimitrios Savva, Jarod Guest
+- [Spruit Dawn](https://polyhaven.com/a/spruit_dawn) by Greg Zaal
+- [Spruit Sunrise](https://polyhaven.com/a/spruit_sunrise) by Greg Zaal
+- [Steinbach Field](https://polyhaven.com/a/steinbach_field) by Adrian Kubasa
+- [Sterkspruit Falls](https://polyhaven.com/a/sterkspruit_falls) by Greg Zaal
+- [Stierberg Sunrise](https://polyhaven.com/a/stierberg_sunrise) by Grzegorz Wronkowski
+- [Straw Rolls Field 01](https://polyhaven.com/a/straw_rolls_field_01) by Sergej Majboroda
+- [Sunny Vondelpark](https://polyhaven.com/a/sunny_vondelpark) by Greg Zaal
+- [Sunset Fairway](https://polyhaven.com/a/sunset_fairway) by Greg Zaal
+- [Sunset Forest](https://polyhaven.com/a/sunset_forest) by Andreas Mischok
+- [Sunset Meadow Path](https://polyhaven.com/a/sunset_meadow_path) by Elvis Posa
+- [Sunset in the Chalk Quarry](https://polyhaven.com/a/sunset_in_the_chalk_quarry) by Sergej Majboroda
+- [Syferfontein 0d Clear](https://polyhaven.com/a/syferfontein_0d_clear) by Greg Zaal
+- [Syferfontein 1d Clear](https://polyhaven.com/a/syferfontein_1d_clear) by Greg Zaal
+- [Syferfontein 6d Clear](https://polyhaven.com/a/syferfontein_6d_clear) by Greg Zaal
+- [Table Mountain 1](https://polyhaven.com/a/table_mountain_1) by Greg Zaal, Rico Cilliers
+- [Table Mountain 2](https://polyhaven.com/a/table_mountain_2) by Greg Zaal, Rico Cilliers
+- [The Lost City](https://polyhaven.com/a/the_lost_city) by Greg Zaal
+- [Thompson's Bay Dawn](https://polyhaven.com/a/thompsons_bay_dawn) by Dario Barresi
+- [Ticknock 01](https://polyhaven.com/a/ticknock_01) by Savva Zakharov
+- [Ticknock 02](https://polyhaven.com/a/ticknock_02) by Savva Zakharov
+- [Toposcope Sunset](https://polyhaven.com/a/toposcope_sunset) by Dario Barresi
+- [Treetop Balcony](https://polyhaven.com/a/treetop_balcony) by Dimitrios Savva, Jarod Guest
+- [Troodos Pond Footbridge](https://polyhaven.com/a/troodos_pond_footbridge) by Jarod Guest, Dimitrios Savva
+- [Umhlanga Sunrise](https://polyhaven.com/a/umhlanga_sunrise) by Greg Zaal
+- [Venice Dawn 1](https://polyhaven.com/a/venice_dawn_1) by Greg Zaal, Rico Cilliers
+- [Venice Sunset](https://polyhaven.com/a/venice_sunset) by Greg Zaal
+- [Victoria Sunset](https://polyhaven.com/a/victoria_sunset) by Greg Zaal
+- [Wasteland Clouds](https://polyhaven.com/a/wasteland_clouds) by Sergej Majboroda
+- [Wildflower Field](https://polyhaven.com/a/wildflower_field) by Alexander Scholten
+- [Willards Beach](https://polyhaven.com/a/willards_beach) by Dario Barresi
+- [Winter Lake 01](https://polyhaven.com/a/winter_lake_01) by Sergej Majboroda
+- [Winter Orchard](https://polyhaven.com/a/winter_orchard) by Dimitrios Savva, Jarod Guest
+- [Witsand Beach](https://polyhaven.com/a/witsand_beach) by Jenelle van Heerden
+- [Witsand Beach Overlook](https://polyhaven.com/a/witsand_beach_overlook) by Jenelle van Heerden, Jarod Guest
+- [Witsand Rocks](https://polyhaven.com/a/witsand_rocks) by Jenelle van Heerden
+- [Witsand Rocky Beach](https://polyhaven.com/a/witsand_rocky_beach) by Jenelle van Heerden

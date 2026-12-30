@@ -1,0 +1,5150 @@
+[
+  {
+    "id": "aarfontein_broken_dam",
+    "name": "Aarfontein Broken Dam",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/aarfontein_broken_dam",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/aarfontein_broken_dam.hdr"
+    ],
+    "bytes": 1330430,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "skies",
+      "beach",
+      "dam",
+      "water",
+      "dry lakebed",
+      "cracked",
+      "mud",
+      "salt flat",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "aarfontein_dirt_road",
+    "name": "Aarfontein Dirt Road",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/aarfontein_dirt_road",
+    "creator": "Jarod Guest, Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/aarfontein_dirt_road.hdr"
+    ],
+    "bytes": 1475206,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "sun",
+      "arid",
+      "gravel",
+      "dirt road",
+      "scrubland",
+      "tracks",
+      "erosion",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_hopper_terminal_02",
+    "name": "Abandoned Hopper Terminal 02",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/abandoned_hopper_terminal_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_hopper_terminal_02.hdr"
+    ],
+    "bytes": 1755301,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "rail",
+      "tracks",
+      "tree",
+      "winter",
+      "birch",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_hopper_terminal_04",
+    "name": "Abandoned Hopper Terminal 04",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/abandoned_hopper_terminal_04",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_hopper_terminal_04.hdr"
+    ],
+    "bytes": 1517504,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "field",
+      "industrial",
+      "sun",
+      "tree",
+      "summer",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_pathway",
+    "name": "Abandoned Pathway",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/abandoned_pathway",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_pathway.hdr"
+    ],
+    "bytes": 1514200,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "road",
+      "path",
+      "field",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "aristea_wreck_puresky",
+    "name": "Aristea Wreck (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/aristea_wreck_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/aristea_wreck_puresky.hdr"
+    ],
+    "bytes": 1453254,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_field",
+    "name": "Autumn Field",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/autumn_field",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_field.hdr"
+    ],
+    "bytes": 1550713,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "field",
+      "green",
+      "farm",
+      "long grass",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_field_puresky",
+    "name": "Autumn Field (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/autumn_field_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_field_puresky.hdr"
+    ],
+    "bytes": 1092974,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_forest_01",
+    "name": "Autumn Forest 01",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/autumn_forest_01",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_forest_01.hdr"
+    ],
+    "bytes": 1934995,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "leaves",
+      "autumn",
+      "rock"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_hilly_field",
+    "name": "Autumn Hilly Field",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/autumn_hilly_field",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_hilly_field.hdr"
+    ],
+    "bytes": 1475395,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "field",
+      "rolling hills",
+      "autumn",
+      "countryside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_meadow",
+    "name": "Autumn Meadow",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/autumn_meadow",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_meadow.hdr"
+    ],
+    "bytes": 1592553,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "autumn",
+      "field",
+      "power line",
+      "forest",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "autumn_park",
+    "name": "Autumn Park",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/autumn_park",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/autumn_park.hdr"
+    ],
+    "bytes": 1547785,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "field",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "aviation_museum_hill",
+    "name": "Aviation Museum Hill",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/aviation_museum_hill",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/aviation_museum_hill.hdr"
+    ],
+    "bytes": 1477817,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "skies",
+      "nature",
+      "clear",
+      "morning-afternoon",
+      "high contrast",
+      "sun",
+      "grass",
+      "bench",
+      "platform",
+      "plane",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bamboo_tunnel",
+    "name": "Bamboo Tunnel",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/bamboo_tunnel",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bamboo_tunnel.hdr"
+    ],
+    "bytes": 1983620,
+    "tags": [
+      "outdoor",
+      "medium contrast",
+      "natural light",
+      "nature",
+      "midday",
+      "tunnel",
+      "dry",
+      "dense",
+      "partially shaded",
+      "pathway",
+      "arched canopy"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "belfast_sunset_puresky",
+    "name": "Belfast Sunset (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/belfast_sunset_puresky",
+    "creator": "Greg Zaal, Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/belfast_sunset_puresky.hdr"
+    ],
+    "bytes": 1190247,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "low contrast",
+      "partly cloudy",
+      "sunrise-sunset",
+      "skies",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bergen",
+    "name": "Bergen",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/bergen",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bergen.hdr"
+    ],
+    "bytes": 1706235,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "winter",
+      "grass",
+      "rock",
+      "snow",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blaubeuren_hillside",
+    "name": "Blaubeuren Hillside",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/blaubeuren_hillside",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blaubeuren_hillside.hdr"
+    ],
+    "bytes": 1666122,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bloem_train_track_clear",
+    "name": "Bloem Train Track Clear",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/bloem_train_track_clear",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bloem_train_track_clear.hdr"
+    ],
+    "bytes": 1600855,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "train",
+      "tracks",
+      "grass",
+      "tree",
+      "sun",
+      "path",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blue_grotto",
+    "name": "Blue Grotto",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/blue_grotto",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blue_grotto.hdr"
+    ],
+    "bytes": 1789553,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light",
+      "tree",
+      "waterfall",
+      "river",
+      "rock",
+      "cave",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "brick_factory_01",
+    "name": "Brick Factory 01",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/brick_factory_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/brick_factory_01.hdr"
+    ],
+    "bytes": 1523161,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "dirt",
+      "road",
+      "abandoned",
+      "sun",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "brick_factory_02",
+    "name": "Brick Factory 02",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/brick_factory_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/brick_factory_02.hdr"
+    ],
+    "bytes": 1497734,
+    "tags": [
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "natural light",
+      "nature",
+      "outdoor",
+      "dirt",
+      "road",
+      "tree",
+      "sun",
+      "brick",
+      "pallet",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cape_recife_beach",
+    "name": "Cape Recife Beach",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/cape_recife_beach",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cape_recife_beach.hdr"
+    ],
+    "bytes": 1344100,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "skies",
+      "beach",
+      "sand",
+      "dunes",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cape_recife_lighthouse",
+    "name": "Cape Recife Lighthouse",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/cape_recife_lighthouse",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cape_recife_lighthouse.hdr"
+    ],
+    "bytes": 1368736,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "beach",
+      "lighthouse",
+      "coastal",
+      "sand",
+      "abandoned",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cape_recife_rock_pools",
+    "name": "Cape Recife Rock Pools",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/cape_recife_rock_pools",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cape_recife_rock_pools.hdr"
+    ],
+    "bytes": 1458397,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "beach",
+      "sun",
+      "tidal pools",
+      "shallow water",
+      "reef",
+      "lighthouse",
+      "coastal"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "chapmans_drive",
+    "name": "Chapman's Drive",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/chapmans_drive",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/chapmans_drive.hdr"
+    ],
+    "bytes": 1667017,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "road",
+      "sun",
+      "cliff",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "chinese_garden",
+    "name": "Chinese Garden",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/chinese_garden",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/chinese_garden.hdr"
+    ],
+    "bytes": 1775259,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "pond",
+      "garden",
+      "asia",
+      "architecture",
+      "china",
+      "cobblestone"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "circus_maximus_2",
+    "name": "Circus Maximus 2",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/circus_maximus_2",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/circus_maximus_2.hdr"
+    ],
+    "bytes": 1485037,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "europe",
+      "field",
+      "rome",
+      "pebble",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "citrus_orchard_puresky",
+    "name": "Citrus Orchard (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/citrus_orchard_puresky",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/citrus_orchard_puresky.hdr"
+    ],
+    "bytes": 1277750,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "partly cloudy",
+      "sunrise-sunset",
+      "low contrast",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "citrus_orchard_road_puresky",
+    "name": "Citrus Orchard Road (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/citrus_orchard_road_puresky",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/citrus_orchard_road_puresky.hdr"
+    ],
+    "bytes": 1317344,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "sunrise-sunset",
+      "skies",
+      "low contrast",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cliffside",
+    "name": "Cliffside",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/cliffside",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cliffside.hdr"
+    ],
+    "bytes": 1761935,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "grass",
+      "tree",
+      "forest",
+      "path",
+      "hike",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "countrytrax_midday",
+    "name": "Countrytrax Midday",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/countrytrax_midday",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/countrytrax_midday.hdr"
+    ],
+    "bytes": 1570577,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "midday",
+      "sun",
+      "tree",
+      "field",
+      "dry grass",
+      "yellow",
+      "noon",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "crystal_falls",
+    "name": "Crystal Falls",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/crystal_falls",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/crystal_falls.hdr"
+    ],
+    "bytes": 1793716,
+    "tags": [
+      "outdoor",
+      "nature",
+      "clear",
+      "midday",
+      "high contrast",
+      "natural light",
+      "tree",
+      "rock",
+      "waterfall",
+      "river",
+      "pond",
+      "sun",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "derelict_highway_midday",
+    "name": "Derelict Highway Midday",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/derelict_highway_midday",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/derelict_highway_midday.hdr"
+    ],
+    "bytes": 1377321,
+    "tags": [
+      "midday",
+      "natural light",
+      "outdoor",
+      "nature",
+      "clear",
+      "high contrast",
+      "abandoned",
+      "highway",
+      "road",
+      "crack",
+      "asphalt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "derelict_highway_noon",
+    "name": "Derelict Highway Noon",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/derelict_highway_noon",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/derelict_highway_noon.hdr"
+    ],
+    "bytes": 1436910,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "abandoned",
+      "highway",
+      "road",
+      "crack",
+      "asphalt",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "drackenstein_quarry_puresky",
+    "name": "Drackenstein Quarry (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/drackenstein_quarry_puresky",
+    "creator": "Andreas Mischok, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/drackenstein_quarry_puresky.hdr"
+    ],
+    "bytes": 1332398,
+    "tags": [
+      "outdoor",
+      "skies",
+      "partly cloudy",
+      "nature",
+      "natural light",
+      "low contrast",
+      "sunrise-sunset",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "drakensberg_solitary_mountain",
+    "name": "Drakensberg Solitary Mountain",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/drakensberg_solitary_mountain",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/drakensberg_solitary_mountain.hdr"
+    ],
+    "bytes": 1473279,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "skies",
+      "clear",
+      "morning-afternoon",
+      "high contrast",
+      "sun",
+      "grass",
+      "field",
+      "hill",
+      "mountain",
+      "hilltop",
+      "valley",
+      "vista",
+      "view",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "drakensberg_solitary_mountain_puresky",
+    "name": "Drakensberg Solitary Mountain (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/drakensberg_solitary_mountain_puresky",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/drakensberg_solitary_mountain_puresky.hdr"
+    ],
+    "bytes": 1081235,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "skies",
+      "clear",
+      "morning-afternoon",
+      "high contrast",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dreifaltigkeitsberg",
+    "name": "Dreifaltigkeitsberg",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/dreifaltigkeitsberg",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dreifaltigkeitsberg.hdr"
+    ],
+    "bytes": 1591092,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "natural light",
+      "midday",
+      "clear",
+      "field",
+      "tree",
+      "grass",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "evening_road_01_puresky",
+    "name": "Evening Road 01 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/evening_road_01_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/evening_road_01_puresky.hdr"
+    ],
+    "bytes": 1309268,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "farm_field_puresky",
+    "name": "Farm Field (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/farm_field_puresky",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/farm_field_puresky.hdr"
+    ],
+    "bytes": 1341057,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "midday",
+      "skies",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "felsenlabyrinth",
+    "name": "Felsenlabyrinth",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/felsenlabyrinth",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/felsenlabyrinth.hdr"
+    ],
+    "bytes": 1835469,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light",
+      "rock",
+      "tree",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "flower_road",
+    "name": "Flower Road",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/flower_road",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/flower_road.hdr"
+    ],
+    "bytes": 1298704,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "road",
+      "flower",
+      "path",
+      "dirt",
+      "gravel",
+      "mountain",
+      "field",
+      "farm",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "forest_cave",
+    "name": "Forest Cave",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/forest_cave",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/forest_cave.hdr"
+    ],
+    "bytes": 1948560,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "autumn",
+      "leaves",
+      "rock",
+      "cave"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "forest_slope",
+    "name": "Forest Slope",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/forest_slope",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/forest_slope.hdr"
+    ],
+    "bytes": 1911073,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "summer",
+      "rock",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "frozen_lake",
+    "name": "Frozen Lake",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/frozen_lake",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/frozen_lake.hdr"
+    ],
+    "bytes": 1489758,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "low contrast",
+      "clear",
+      "morning-afternoon",
+      "tree",
+      "lake",
+      "railing",
+      "grass",
+      "concrete",
+      "winter",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "geislingen_an_der_steige",
+    "name": "Geislingen An Der Steige",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/geislingen_an_der_steige",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/geislingen_an_der_steige.hdr"
+    ],
+    "bytes": 1581640,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "tree",
+      "sun",
+      "grass",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "goegap",
+    "name": "Goegap",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/goegap",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/goegap.hdr"
+    ],
+    "bytes": 1361485,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sand",
+      "dirt",
+      "rock",
+      "desert",
+      "desolate",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "gothic_manor_02",
+    "name": "Gothic Manor 02",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/gothic_manor_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/gothic_manor_02.hdr"
+    ],
+    "bytes": 1566874,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "tree",
+      "sun",
+      "grass",
+      "dry",
+      "dry grass",
+      "overgrown",
+      "mansion",
+      "europe",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "green_sanctuary",
+    "name": "Green Sanctuary",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/green_sanctuary",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/green_sanctuary.hdr"
+    ],
+    "bytes": 1947740,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "shade",
+      "dappled",
+      "canopy",
+      "leaves"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "greenwich_park_02",
+    "name": "Greenwich Park 02",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/greenwich_park_02",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/greenwich_park_02.hdr"
+    ],
+    "bytes": 1854789,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "path",
+      "park",
+      "grass",
+      "canopy"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "gum_trees",
+    "name": "Gum Trees",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/gum_trees",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/gum_trees.hdr"
+    ],
+    "bytes": 1839711,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "low contrast",
+      "morning-afternoon",
+      "autumn",
+      "trees",
+      "forest",
+      "leaves",
+      "log",
+      "earth"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "harties_cliff_view",
+    "name": "Harties Cliff View",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/harties_cliff_view",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/harties_cliff_view.hdr"
+    ],
+    "bytes": 1641916,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "midday",
+      "sun",
+      "view",
+      "hilltop",
+      "rock",
+      "bush",
+      "dam",
+      "lake",
+      "radio",
+      "tower"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "harvest",
+    "name": "Harvest",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/harvest",
+    "creator": "Greg Zaal, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/harvest.hdr"
+    ],
+    "bytes": 1580853,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "field",
+      "dry grass",
+      "farm",
+      "rural",
+      "countryside",
+      "mud",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hausdorf_clear_sky",
+    "name": "Hausdorf Clear Sky",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/hausdorf_clear_sky",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hausdorf_clear_sky.hdr"
+    ],
+    "bytes": 1526269,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "morning-afternoon",
+      "high contrast",
+      "field",
+      "sun",
+      "grass",
+      "forest",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hilltop_construction",
+    "name": "Hilltop Construction",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/hilltop_construction",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hilltop_construction.hdr"
+    ],
+    "bytes": 1629799,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "grass",
+      "truck",
+      "view",
+      "vista",
+      "valley",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hilly_terrain_01_puresky",
+    "name": "Hilly Terrain 01 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/hilly_terrain_01_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hilly_terrain_01_puresky.hdr"
+    ],
+    "bytes": 1216388,
+    "tags": [
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "sunrise-sunset",
+      "medium contrast",
+      "natural light",
+      "skies",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hochsal_field",
+    "name": "Hochsal Field",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/hochsal_field",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hochsal_field.hdr"
+    ],
+    "bytes": 1573224,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "field",
+      "tree",
+      "road",
+      "asphalt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "horn-koppe_snow",
+    "name": "Horn-koppe Snow",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/horn-koppe_snow",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/horn-koppe_snow.hdr"
+    ],
+    "bytes": 1298435,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "snow",
+      "sun",
+      "winter",
+      "field",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "industrial_sunset_puresky",
+    "name": "Industrial Sunset (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/industrial_sunset_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/industrial_sunset_puresky.hdr"
+    ],
+    "bytes": 1158432,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "industrial_sunset_02_puresky",
+    "name": "Industrial Sunset 02 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/industrial_sunset_02_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/industrial_sunset_02_puresky.hdr"
+    ],
+    "bytes": 1075650,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "natural light",
+      "partly cloudy",
+      "medium contrast",
+      "sunrise-sunset",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "je_gray_02",
+    "name": "J&E Gray 02",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/je_gray_02",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/je_gray_02.hdr"
+    ],
+    "bytes": 1857839,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "natural light",
+      "high contrast",
+      "forest",
+      "grass",
+      "pine",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kiara_4_mid-morning",
+    "name": "Kiara 4 Mid-Morning",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kiara_4_mid-morning",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kiara_4_mid-morning.hdr"
+    ],
+    "bytes": 1487025,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "mountain",
+      "valley",
+      "rock",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kiara_5_noon",
+    "name": "Kiara 5 Noon",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kiara_5_noon",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kiara_5_noon.hdr"
+    ],
+    "bytes": 1455707,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "mountain",
+      "valley",
+      "rock",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kiara_6_afternoon",
+    "name": "Kiara 6 Afternoon",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kiara_6_afternoon",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kiara_6_afternoon.hdr"
+    ],
+    "bytes": 1505880,
+    "tags": [
+      "outdoor",
+      "skies",
+      "morning-afternoon",
+      "nature",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "mountain",
+      "valley",
+      "rock",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_28d_misty_puresky",
+    "name": "Kloofendal 28d Misty (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloofendal_28d_misty_puresky",
+    "creator": "Greg Zaal, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_28d_misty_puresky.hdr"
+    ],
+    "bytes": 1235831,
+    "tags": [
+      "outdoor",
+      "skies",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "medium contrast",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_38d_partly_cloudy_puresky",
+    "name": "Kloofendal 38d Partly Cloudy (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_38d_partly_cloudy_puresky.hdr"
+    ],
+    "bytes": 1366191,
+    "tags": [
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "natural light",
+      "midday",
+      "high contrast",
+      "skies",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_43d_clear_puresky",
+    "name": "Kloofendal 43d Clear (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloofendal_43d_clear_puresky",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_43d_clear_puresky.hdr"
+    ],
+    "bytes": 1184531,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "partly cloudy",
+      "clear",
+      "skies",
+      "high contrast",
+      "midday",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_48d_partly_cloudy_puresky",
+    "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_48d_partly_cloudy_puresky.hdr"
+    ],
+    "bytes": 1435119,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_misty_morning_puresky",
+    "name": "Kloofendal Misty Morning (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloofendal_misty_morning_puresky",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_misty_morning_puresky.hdr"
+    ],
+    "bytes": 702293,
+    "tags": [
+      "outdoor",
+      "skies",
+      "natural light",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloofendal_overcast_puresky",
+    "name": "Kloofendal Overcast (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloofendal_overcast_puresky.hdr"
+    ],
+    "bytes": 1174053,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "natural light",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_01_puresky",
+    "name": "Kloppenheim 01 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloppenheim_01_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_01_puresky.hdr"
+    ],
+    "bytes": 861984,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_02_puresky",
+    "name": "Kloppenheim 02 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloppenheim_02_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_02_puresky.hdr"
+    ],
+    "bytes": 1393622,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "night",
+      "clear",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_03_puresky",
+    "name": "Kloppenheim 03 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloppenheim_03_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_03_puresky.hdr"
+    ],
+    "bytes": 1428760,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_05_puresky",
+    "name": "Kloppenheim 05 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloppenheim_05_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_05_puresky.hdr"
+    ],
+    "bytes": 1086297,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_06_puresky",
+    "name": "Kloppenheim 06 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloppenheim_06_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_06_puresky.hdr"
+    ],
+    "bytes": 1173154,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "kloppenheim_07_puresky",
+    "name": "Kloppenheim 07 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/kloppenheim_07_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/kloppenheim_07_puresky.hdr"
+    ],
+    "bytes": 1282823,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "night",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "artificial light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lakeside",
+    "name": "Lakeside",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/lakeside",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lakeside.hdr"
+    ],
+    "bytes": 1474514,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "lake",
+      "shore",
+      "water",
+      "rock"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lauter_waterfall",
+    "name": "Lauter Waterfall",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/lauter_waterfall",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lauter_waterfall.hdr"
+    ],
+    "bytes": 1814113,
+    "tags": [
+      "outdoor",
+      "nature",
+      "low contrast",
+      "natural light",
+      "forest",
+      "river",
+      "dirt",
+      "root"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lonely_road_afternoon_puresky",
+    "name": "Lonely Road Afternoon (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/lonely_road_afternoon_puresky",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lonely_road_afternoon_puresky.hdr"
+    ],
+    "bytes": 1198770,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "sunrise-sunset",
+      "high contrast",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "monbachtal_riverbank",
+    "name": "Monbachtal Riverbank",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/monbachtal_riverbank",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/monbachtal_riverbank.hdr"
+    ],
+    "bytes": 1888057,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "medium contrast",
+      "midday",
+      "rock",
+      "tree",
+      "forest",
+      "river",
+      "water",
+      "waterfall",
+      "stream"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "monks_forest",
+    "name": "Monk's forest",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/monks_forest",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/monks_forest.hdr"
+    ],
+    "bytes": 1928394,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "mossy_forest",
+    "name": "Mossy Forest",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/mossy_forest",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/mossy_forest.hdr"
+    ],
+    "bytes": 1928894,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "path",
+      "rock",
+      "river",
+      "forest",
+      "tree",
+      "moss"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "moulton_falls_train_tunnel_east",
+    "name": "Moulton Falls Train Tunnel East",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/moulton_falls_train_tunnel_east",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/moulton_falls_train_tunnel_east.hdr"
+    ],
+    "bytes": 1803643,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "rail",
+      "track",
+      "rock",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "moulton_station_train_tunnel_west",
+    "name": "Moulton Station Train Tunnel West",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/moulton_station_train_tunnel_west",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/moulton_station_train_tunnel_west.hdr"
+    ],
+    "bytes": 1850612,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "tree",
+      "rail",
+      "track",
+      "rock",
+      "forest",
+      "tunnel"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "mpumalanga_veld_puresky",
+    "name": "Mpumalanga Veld (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/mpumalanga_veld_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/mpumalanga_veld_puresky.hdr"
+    ],
+    "bytes": 1163760,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "clear",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "mud_road_puresky",
+    "name": "Mud Road (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/mud_road_puresky",
+    "creator": "Sergey Rudavin, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/mud_road_puresky.hdr"
+    ],
+    "bytes": 1109840,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "nagoya_wall_path",
+    "name": "Nagoya Wall Path",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/nagoya_wall_path",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/nagoya_wall_path.hdr"
+    ],
+    "bytes": 1889390,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "path",
+      "park",
+      "railing"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "nkuhlu",
+    "name": "Nkuhlu",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/nkuhlu",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/nkuhlu.hdr"
+    ],
+    "bytes": 1703128,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "bench",
+      "wall",
+      "river",
+      "table",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "noon_grass",
+    "name": "Noon Grass",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/noon_grass",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/noon_grass.hdr"
+    ],
+    "bytes": 1557132,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "old_tree_in_city_park",
+    "name": "Old Tree in City Park",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/old_tree_in_city_park",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/old_tree_in_city_park.hdr"
+    ],
+    "bytes": 1937370,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "park",
+      "leaves",
+      "autumn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "overcast_soil_puresky",
+    "name": "Overcast Soil (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/overcast_soil_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/overcast_soil_puresky.hdr"
+    ],
+    "bytes": 1195816,
+    "tags": [
+      "outdoor",
+      "skies",
+      "natural light",
+      "nature",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ox_bridge_morning",
+    "name": "Ox Bridge Morning",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/ox_bridge_morning",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ox_bridge_morning.hdr"
+    ],
+    "bytes": 1612025,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "midday",
+      "morning-afternoon",
+      "rural",
+      "bridge",
+      "river",
+      "veld",
+      "steel"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "palermo_park",
+    "name": "Palermo Park",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/palermo_park",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/palermo_park.hdr"
+    ],
+    "bytes": 1789328,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "park",
+      "path",
+      "autumn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "park_parking",
+    "name": "Park Parking",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/park_parking",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/park_parking.hdr"
+    ],
+    "bytes": 1696389,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "natural light",
+      "clear",
+      "high contrast",
+      "sun",
+      "tree",
+      "road",
+      "asphalt",
+      "parking",
+      "park",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "partial_eclipse",
+    "name": "Partial Eclipse",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/partial_eclipse",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/partial_eclipse.hdr"
+    ],
+    "bytes": 1784453,
+    "tags": [
+      "outdoor",
+      "nature",
+      "clear",
+      "midday",
+      "high contrast",
+      "natural light",
+      "sun",
+      "partial eclipse",
+      "tree",
+      "dead",
+      "burnt grass",
+      "winter"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "passendorf_snow",
+    "name": "Passendorf Snow",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/passendorf_snow",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/passendorf_snow.hdr"
+    ],
+    "bytes": 1358686,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "high contrast",
+      "skies",
+      "clear",
+      "morning-afternoon",
+      "snow",
+      "sun",
+      "winter",
+      "forest",
+      "field"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "phalzer_forest_01",
+    "name": "Pfälzer Forest 01",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/phalzer_forest_01",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/phalzer_forest_01.hdr"
+    ],
+    "bytes": 1922136,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "rock",
+      "formation",
+      "pine"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "piazza_martin_lutero",
+    "name": "Piazza Martin Lutero",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/piazza_martin_lutero",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/piazza_martin_lutero.hdr"
+    ],
+    "bytes": 1704097,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "road",
+      "europe",
+      "fountain",
+      "rome",
+      "park",
+      "walkway",
+      "street",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pizzo_pernice",
+    "name": "Pizzo Pernice",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/pizzo_pernice",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pizzo_pernice.hdr"
+    ],
+    "bytes": 1498460,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "skies",
+      "clear",
+      "midday",
+      "sun",
+      "view",
+      "mountain",
+      "hilltop",
+      "alps",
+      "dry grass",
+      "flag",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pizzo_pernice_puresky",
+    "name": "Pizzo Pernice (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/pizzo_pernice_puresky",
+    "creator": "Andreas Mischok, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pizzo_pernice_puresky.hdr"
+    ],
+    "bytes": 1164240,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "high contrast",
+      "skies",
+      "clear",
+      "midday",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pond",
+    "name": "Pond",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/pond",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pond.hdr"
+    ],
+    "bytes": 1862636,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "pond",
+      "stone",
+      "garden",
+      "leaf"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quarry_01_puresky",
+    "name": "Quarry 01 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/quarry_01_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quarry_01_puresky.hdr"
+    ],
+    "bytes": 1195169,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "clear",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quarry_04_puresky",
+    "name": "Quarry 04 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/quarry_04_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quarry_04_puresky.hdr"
+    ],
+    "bytes": 1152657,
+    "tags": [
+      "outdoor",
+      "skies",
+      "sunrise-sunset",
+      "low contrast",
+      "partly cloudy",
+      "natural light",
+      "nature",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani",
+    "name": "Qwantani",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani.hdr"
+    ],
+    "bytes": 1513994,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "mountain",
+      "view",
+      "dam",
+      "lake",
+      "hilltop",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_puresky",
+    "name": "Qwantani (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_puresky.hdr"
+    ],
+    "bytes": 1142401,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_afternoon",
+    "name": "Qwantani Afternoon",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_afternoon",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_afternoon.hdr"
+    ],
+    "bytes": 1442745,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "mountain",
+      "view",
+      "dam",
+      "lake",
+      "hilltop",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_afternoon_puresky",
+    "name": "Qwantani Afternoon (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_afternoon_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_afternoon_puresky.hdr"
+    ],
+    "bytes": 1086770,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_dawn_puresky",
+    "name": "Qwantani Dawn (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_dawn_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_dawn_puresky.hdr"
+    ],
+    "bytes": 1053221,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "low contrast",
+      "sunrise-sunset",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_dusk_1_puresky",
+    "name": "Qwantani Dusk 1 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_dusk_1_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_dusk_1_puresky.hdr"
+    ],
+    "bytes": 952192,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "low contrast",
+      "partly cloudy",
+      "clear",
+      "skies",
+      "sunrise-sunset",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_dusk_2_puresky",
+    "name": "Qwantani Dusk 2 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_dusk_2_puresky.hdr"
+    ],
+    "bytes": 1166018,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "low contrast",
+      "sunrise-sunset",
+      "partly cloudy",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_late_afternoon",
+    "name": "Qwantani Late Afternoon",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_late_afternoon",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_late_afternoon.hdr"
+    ],
+    "bytes": 1488472,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "morning-afternoon",
+      "clear",
+      "sun",
+      "mountain",
+      "view",
+      "dam",
+      "hilltop",
+      "lake",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_late_afternoon_puresky",
+    "name": "Qwantani Late Afternoon (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_late_afternoon_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_late_afternoon_puresky.hdr"
+    ],
+    "bytes": 1115880,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "morning-afternoon",
+      "clear",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_mid_morning",
+    "name": "Qwantani Mid Morning",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_mid_morning",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_mid_morning.hdr"
+    ],
+    "bytes": 1482964,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "morning-afternoon",
+      "clear",
+      "sun",
+      "mountain",
+      "view",
+      "dam",
+      "hilltop",
+      "grass",
+      "lake"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_mid_morning_puresky",
+    "name": "Qwantani Mid Morning (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_mid_morning_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_mid_morning_puresky.hdr"
+    ],
+    "bytes": 1121866,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "morning-afternoon",
+      "clear",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_moon_noon_puresky",
+    "name": "Qwantani Moon Noon (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_moon_noon_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_moon_noon_puresky.hdr"
+    ],
+    "bytes": 1220313,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "clear",
+      "night",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_moonrise_puresky",
+    "name": "Qwantani Moonrise (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_moonrise_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_moonrise_puresky.hdr"
+    ],
+    "bytes": 1272812,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "clear",
+      "night",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_morning",
+    "name": "Qwantani Morning",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_morning",
+    "creator": "Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_morning.hdr"
+    ],
+    "bytes": 1482006,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "mountain",
+      "view",
+      "hilltop",
+      "dam",
+      "lake",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_morning_puresky",
+    "name": "Qwantani Morning (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_morning_puresky",
+    "creator": "Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_morning_puresky.hdr"
+    ],
+    "bytes": 1118343,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_night_puresky",
+    "name": "Qwantani Night (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_night_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_night_puresky.hdr"
+    ],
+    "bytes": 1389258,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "low contrast",
+      "night",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_noon",
+    "name": "Qwantani Noon",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_noon",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_noon.hdr"
+    ],
+    "bytes": 1420645,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "midday",
+      "clear",
+      "sun",
+      "grass",
+      "hilltop",
+      "view",
+      "mountain",
+      "dam",
+      "lake"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_noon_puresky",
+    "name": "Qwantani Noon (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_noon_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_noon_puresky.hdr"
+    ],
+    "bytes": 1089069,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "high contrast",
+      "midday",
+      "clear",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_patio",
+    "name": "Qwantani Patio",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_patio",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_patio.hdr"
+    ],
+    "bytes": 1713757,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "natural light",
+      "medium contrast",
+      "morning-afternoon",
+      "tile",
+      "brick",
+      "table",
+      "chair",
+      "braai",
+      "awning",
+      "veranda",
+      "garden",
+      "patio",
+      "porch",
+      "terrace"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_sunrise_puresky",
+    "name": "Qwantani Sunrise (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_sunrise_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_sunrise_puresky.hdr"
+    ],
+    "bytes": 1033946,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "clear",
+      "low contrast",
+      "sunrise-sunset",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "qwantani_sunset_puresky",
+    "name": "Qwantani Sunset (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/qwantani_sunset_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/qwantani_sunset_puresky.hdr"
+    ],
+    "bytes": 1061624,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "skies",
+      "medium contrast",
+      "sunrise-sunset",
+      "partly cloudy",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "radkow_lake",
+    "name": "Radkow Lake",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/radkow_lake",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/radkow_lake.hdr"
+    ],
+    "bytes": 1480306,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "midday",
+      "sun",
+      "lake",
+      "pavement",
+      "shore",
+      "dam",
+      "riverside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rainforest_trail",
+    "name": "Rainforest Trail",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/rainforest_trail",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rainforest_trail.hdr"
+    ],
+    "bytes": 1956135,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "low contrast",
+      "midday",
+      "tree",
+      "forest",
+      "planks",
+      "path",
+      "bush",
+      "rock",
+      "walkway"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "resting_place_2",
+    "name": "Resting Place 2",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/resting_place_2",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/resting_place_2.hdr"
+    ],
+    "bytes": 1606822,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "field",
+      "tree",
+      "dam",
+      "lake",
+      "park",
+      "hut",
+      "cabin",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "river_alcove",
+    "name": "River Alcove",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/river_alcove",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/river_alcove.hdr"
+    ],
+    "bytes": 1837577,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "midday",
+      "sun",
+      "grass",
+      "bare trees",
+      "natural arch",
+      "wooden structure"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rocky_ridge_puresky",
+    "name": "Rocky Ridge (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/rocky_ridge_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rocky_ridge_puresky.hdr"
+    ],
+    "bytes": 1279031,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rosendal_mountain_midmorning",
+    "name": "Rosendal Mountain Midmorning",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/rosendal_mountain_midmorning",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rosendal_mountain_midmorning.hdr"
+    ],
+    "bytes": 1644026,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "skies",
+      "high contrast",
+      "midday",
+      "sun",
+      "dry grass",
+      "hill",
+      "bare",
+      "dry",
+      "yellow"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rosendal_park_sunset_puresky",
+    "name": "Rosendal Park Sunset (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/rosendal_park_sunset_puresky",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rosendal_park_sunset_puresky.hdr"
+    ],
+    "bytes": 1234480,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "skies",
+      "low contrast",
+      "sunrise-sunset",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rural_crossroads",
+    "name": "Rural Crossroads",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/rural_crossroads",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rural_crossroads.hdr"
+    ],
+    "bytes": 1497201,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "tree",
+      "dirt road",
+      "green",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rustig_koppie_puresky",
+    "name": "Rustig Koppie (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/rustig_koppie_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rustig_koppie_puresky.hdr"
+    ],
+    "bytes": 1085114,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "partly cloudy",
+      "morning-afternoon",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "scythian_tombs_puresky",
+    "name": "Scythian Tombs (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/scythian_tombs_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/scythian_tombs_puresky.hdr"
+    ],
+    "bytes": 1300031,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "partly cloudy",
+      "low contrast",
+      "skies",
+      "sunrise-sunset",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "shady_patch",
+    "name": "Shady Patch",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/shady_patch",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/shady_patch.hdr"
+    ],
+    "bytes": 1925864,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "low contrast",
+      "natural light",
+      "tree",
+      "grass",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "simons_town_road",
+    "name": "Simon's Town Road",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/simons_town_road",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/simons_town_road.hdr"
+    ],
+    "bytes": 1486224,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "road",
+      "asphalt",
+      "street",
+      "ocean",
+      "curve",
+      "coastal",
+      "cape town",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "skukuza_golf",
+    "name": "Skukuza Golf",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/skukuza_golf",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/skukuza_golf.hdr"
+    ],
+    "bytes": 1910237,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "low contrast",
+      "natural light",
+      "tree",
+      "leaves",
+      "fence",
+      "dam",
+      "lake"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "small_harbour_morning",
+    "name": "Small Harbour Morning",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/small_harbour_morning",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/small_harbour_morning.hdr"
+    ],
+    "bytes": 1496732,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "sun",
+      "lake",
+      "water",
+      "dam",
+      "dock",
+      "harbour",
+      "harbor",
+      "jetty",
+      "boat"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snow_field_puresky",
+    "name": "Snow Field (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/snow_field_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snow_field_puresky.hdr"
+    ],
+    "bytes": 1128193,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "skies",
+      "overcast",
+      "low contrast",
+      "nature",
+      "morning-afternoon",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snow_field_2_puresky",
+    "name": "Snow Field 2 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/snow_field_2_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snow_field_2_puresky.hdr"
+    ],
+    "bytes": 1012239,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "nature",
+      "overcast",
+      "low contrast",
+      "morning-afternoon",
+      "skies",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_forest_path_01",
+    "name": "Snowy Forest Path 01",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/snowy_forest_path_01",
+    "creator": "Oliksiy Yakovlyev",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_forest_path_01.hdr"
+    ],
+    "bytes": 1704716,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "snow",
+      "winter",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_forest_path_02",
+    "name": "Snowy Forest Path 02",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/snowy_forest_path_02",
+    "creator": "Oliksiy Yakovlyev",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_forest_path_02.hdr"
+    ],
+    "bytes": 1688735,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light",
+      "tree",
+      "forest",
+      "snow",
+      "winter",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "spiaggia_di_mondello",
+    "name": "Spiaggia di Mondello",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/spiaggia_di_mondello",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/spiaggia_di_mondello.hdr"
+    ],
+    "bytes": 1533242,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "beach",
+      "sand"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stream",
+    "name": "Stream",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/stream",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stream.hdr"
+    ],
+    "bytes": 1893107,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "stream",
+      "river",
+      "tree",
+      "pond",
+      "grass",
+      "root"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "studio_garden",
+    "name": "Studio Garden",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/studio_garden",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/studio_garden.hdr"
+    ],
+    "bytes": 1852715,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "natural light",
+      "high contrast",
+      "urban",
+      "tree",
+      "warehouse",
+      "garden",
+      "grass",
+      "bench",
+      "path",
+      "chair",
+      "arch",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "suburban_garden",
+    "name": "Suburban Garden",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/suburban_garden",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/suburban_garden.hdr"
+    ],
+    "bytes": 1622533,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "high contrast",
+      "clear",
+      "midday",
+      "urban",
+      "grass",
+      "sun",
+      "garden",
+      "bush",
+      "lapa",
+      "gazebo",
+      "pool",
+      "suburb"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "summer_stage_02",
+    "name": "Summer Stage 02",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/summer_stage_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/summer_stage_02.hdr"
+    ],
+    "bytes": 1605287,
+    "tags": [
+      "outdoor",
+      "urban",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light",
+      "abandoned",
+      "graffiti",
+      "stage",
+      "theater",
+      "tree",
+      "stair"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "sundowner_overlook",
+    "name": "Sundowner Overlook",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/sundowner_overlook",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/sundowner_overlook.hdr"
+    ],
+    "bytes": 1677419,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "sun",
+      "grass",
+      "hilltop",
+      "ocean",
+      "terrace",
+      "coastal",
+      "sea view",
+      "cafe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "sunflowers_puresky",
+    "name": "Sunflowers (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/sunflowers_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/sunflowers_puresky.hdr"
+    ],
+    "bytes": 1482923,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "syferfontein_0d_clear_puresky",
+    "name": "Syferfontein 0d Clear (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/syferfontein_0d_clear_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/syferfontein_0d_clear_puresky.hdr"
+    ],
+    "bytes": 1066923,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "clear",
+      "low contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "syferfontein_18d_clear",
+    "name": "Syferfontein 18d Clear",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/syferfontein_18d_clear",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/syferfontein_18d_clear.hdr"
+    ],
+    "bytes": 1503820,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "smoke",
+      "hill",
+      "view",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "syferfontein_18d_clear_puresky",
+    "name": "Syferfontein 18d Clear (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/syferfontein_18d_clear_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/syferfontein_18d_clear_puresky.hdr"
+    ],
+    "bytes": 1107348,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "syferfontein_1d_clear_puresky",
+    "name": "Syferfontein 1d Clear (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/syferfontein_1d_clear_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/syferfontein_1d_clear_puresky.hdr"
+    ],
+    "bytes": 1121338,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "clear",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "syferfontein_6d_clear_puresky",
+    "name": "Syferfontein 6d Clear (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/syferfontein_6d_clear_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/syferfontein_6d_clear_puresky.hdr"
+    ],
+    "bytes": 1129809,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "clear",
+      "low contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "table_mountain_1_puresky",
+    "name": "Table Mountain 1 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/table_mountain_1_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/table_mountain_1_puresky.hdr"
+    ],
+    "bytes": 1381374,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "table_mountain_2_puresky",
+    "name": "Table Mountain 2 (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/table_mountain_2_puresky",
+    "creator": "Greg Zaal, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/table_mountain_2_puresky.hdr"
+    ],
+    "bytes": 1379204,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "thompsons_beach_overlook",
+    "name": "Thompson's Beach Overlook",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/thompsons_beach_overlook",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/thompsons_beach_overlook.hdr"
+    ],
+    "bytes": 1437824,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "beach",
+      "coastal",
+      "wave",
+      "ocean",
+      "rocks",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tiber_1",
+    "name": "Tiber 1",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/tiber_1",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tiber_1.hdr"
+    ],
+    "bytes": 1761277,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "midday",
+      "clear",
+      "low contrast",
+      "natural light",
+      "tree",
+      "autumn",
+      "architecture",
+      "river",
+      "europe",
+      "rome",
+      "bridge",
+      "underpass",
+      "graffiti",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tief_etz",
+    "name": "Tief Etz",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/tief_etz",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tief_etz.hdr"
+    ],
+    "bytes": 1700131,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "nature",
+      "clear",
+      "low contrast",
+      "morning-afternoon",
+      "road",
+      "asphalt",
+      "street",
+      "curve",
+      "bush",
+      "barrier"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "valley_of_desolation",
+    "name": "Valley Of Desolation",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/valley_of_desolation",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/valley_of_desolation.hdr"
+    ],
+    "bytes": 1481806,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "skies",
+      "sun",
+      "view",
+      "hilltop",
+      "rock formation",
+      "desert canyon",
+      "mesa",
+      "rocky outcrop",
+      "cliff edge",
+      "scrubland"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "veld_fire",
+    "name": "Veld Fire",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/veld_fire",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/veld_fire.hdr"
+    ],
+    "bytes": 1670019,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "path",
+      "grass",
+      "fire",
+      "radio",
+      "tower",
+      "burnt",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "versveldpas",
+    "name": "Versveldpas",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/versveldpas",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/versveldpas.hdr"
+    ],
+    "bytes": 1457050,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "road",
+      "sun",
+      "view",
+      "vista",
+      "mountain",
+      "valley",
+      "cliff",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "wasteland_clouds_puresky",
+    "name": "Wasteland Clouds (Pure Sky)",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/wasteland_clouds_puresky",
+    "creator": "Jarod Guest, Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/wasteland_clouds_puresky.hdr"
+    ],
+    "bytes": 1219444,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "pure skies",
+      "pure skies"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "whipple_creek_gazebo",
+    "name": "Whipple Creek Gazebo",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/whipple_creek_gazebo",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/whipple_creek_gazebo.hdr"
+    ],
+    "bytes": 1846516,
+    "tags": [
+      "outdoor",
+      "nature",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "thatch",
+      "leaves",
+      "camp"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "wilderness_beach",
+    "name": "Wilderness Beach",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/wilderness_beach",
+    "creator": "Jenelle van Heerden, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/wilderness_beach.hdr"
+    ],
+    "bytes": 1383642,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "beach",
+      "coastal",
+      "sand",
+      "wave",
+      "ocean",
+      "rocks",
+      "sun",
+      "bridge",
+      "hillside"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "winter_sky",
+    "name": "Winter Sky",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/winter_sky",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/winter_sky.hdr"
+    ],
+    "bytes": 1605337,
+    "tags": [
+      "outdoor",
+      "skies",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "dam",
+      "lake",
+      "grass",
+      "path",
+      "reeds"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "witsand_private_harbor",
+    "name": "Witsand Private Harbor",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/witsand_private_harbor",
+    "creator": "Jenelle van Heerden, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/witsand_private_harbor.hdr"
+    ],
+    "bytes": 1420803,
+    "tags": [
+      "outdoor",
+      "nature",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "beach",
+      "sun",
+      "harbor wall",
+      "quayside",
+      "breakwater",
+      "coastal village"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "wobbly_bridge",
+    "name": "Wobbly Bridge",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/wobbly_bridge",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/wobbly_bridge.hdr"
+    ],
+    "bytes": 1548655,
+    "tags": [
+      "outdoor",
+      "nature",
+      "clear",
+      "morning-afternoon",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "bridge",
+      "river",
+      "rope",
+      "long grass",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "woods",
+    "name": "Woods",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/woods",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/woods.hdr"
+    ],
+    "bytes": 1882382,
+    "tags": [
+      "outdoor",
+      "nature",
+      "morning-afternoon",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "dirt",
+      "forest",
+      "river",
+      "autumn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zula_beach",
+    "name": "Zula Beach",
+    "type": "Panoramas",
+    "pack": "06-Open-Skies-and-Daylight",
+    "source": "https://polyhaven.com/a/zula_beach",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zula_beach.hdr"
+    ],
+    "bytes": 1400390,
+    "tags": [
+      "outdoor",
+      "nature",
+      "urban",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "beach",
+      "sun",
+      "waterfront buildings",
+      "harbor",
+      "sand",
+      "restaurant",
+      "coastal town",
+      "marina"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  }
+]

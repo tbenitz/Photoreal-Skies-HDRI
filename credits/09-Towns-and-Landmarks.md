@@ -1,0 +1,194 @@
+# 09 Towns and Landmarks
+
+186 panoramas for outdoor scenes. This independent compilation uses [Poly Haven](https://polyhaven.com/license) assets. The downloadable assets are licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Creator and original asset links are listed below and in the accompanying JSON catalog.
+
+The HDR files are original 1024 × 512 equirectangular lighting environments. Load one at a time for lighting, reflections or a distant background. They provide no geometry or parallax. The gallery uses tone-mapped previews. In Three.js use an HDR loader and equirectangular reflection mapping. Dispose of the previous environment when changing scenes.
+
+## Credits
+
+- [Abandoned Parking](https://polyhaven.com/a/abandoned_parking) by Sergej Majboroda
+- [Abandoned Slipway](https://polyhaven.com/a/abandoned_slipway) by Philip Modin
+- [Abandoned Tank Farm 03](https://polyhaven.com/a/abandoned_tank_farm_03) by Sergej Majboroda
+- [Afrikaans Church Exterior](https://polyhaven.com/a/afrikaans_church_exterior) by Dimitrios Savva, Jarod Guest
+- [Altanka](https://polyhaven.com/a/altanka) by Sergej Majboroda
+- [Alte Veste Station](https://polyhaven.com/a/alte_veste_station) by Elvis Posa
+- [Amphitheatre Zanzibar Fort](https://polyhaven.com/a/amphitheatre_zanzibar_fort) by Dimitrios Savva, Jarod Guest
+- [Beach Parking](https://polyhaven.com/a/beach_parking) by Greg Zaal, Rico Cilliers
+- [Bellapais Abbey Ruins](https://polyhaven.com/a/bellapais_abbey_ruins) by Jarod Guest, Dimitrios Savva
+- [Belvedere](https://polyhaven.com/a/belvedere) by Greg Zaal, Rico Cilliers
+- [Bethnal Green Entrance](https://polyhaven.com/a/bethnal_green_entrance) by Andreas Mischok
+- [Between Bridges](https://polyhaven.com/a/between_bridges) by Greg Zaal
+- [Binnenalster](https://polyhaven.com/a/binnenalster) by Greg Zaal
+- [Blaubeuren Church Square](https://polyhaven.com/a/blaubeuren_church_square) by Andreas Mischok
+- [Blaubeuren Night](https://polyhaven.com/a/blaubeuren_night) by Andreas Mischok
+- [Bloem Olive House](https://polyhaven.com/a/bloem_olive_house) by Jenelle van Heerden, Greg Zaal
+- [Blue Lagoon](https://polyhaven.com/a/blue_lagoon) by Greg Zaal
+- [Blue Lagoon Night](https://polyhaven.com/a/blue_lagoon_night) by Greg Zaal
+- [Blue Lagoon Sunny](https://polyhaven.com/a/blue_lagoon_sunny) by Dario Barresi, Jarod Guest
+- [Braustuble Alley](https://polyhaven.com/a/braustuble_alley) by Elvis Posa
+- [Buikslotermeerplein](https://polyhaven.com/a/buikslotermeerplein) by Greg Zaal
+- [Cambridge](https://polyhaven.com/a/cambridge) by Andreas Mischok
+- [Canary Wharf](https://polyhaven.com/a/canary_wharf) by Andreas Mischok
+- [Castel St. Angelo Roof](https://polyhaven.com/a/castel_st_angelo_roof) by Andreas Mischok
+- [Cedar Bridge](https://polyhaven.com/a/cedar_bridge) by Greg Zaal
+- [Cedar Bridge 2](https://polyhaven.com/a/cedar_bridge_2) by Dario Barresi
+- [Cedar Bridge Sunset 1](https://polyhaven.com/a/cedar_bridge_sunset_1) by Dario Barresi
+- [Cedar Bridge Sunset 2](https://polyhaven.com/a/cedar_bridge_sunset_2) by Dario Barresi
+- [Cobblestone Parish Road](https://polyhaven.com/a/cobblestone_parish_road) by Elvis Posa
+- [Cobblestone Street Night](https://polyhaven.com/a/cobblestone_street_night) by Greg Zaal, Jenelle van Heerden
+- [Colosseum](https://polyhaven.com/a/colosseum) by Greg Zaal, Rico Cilliers
+- [Construction Yard](https://polyhaven.com/a/construction_yard) by Sergej Majboroda
+- [Courtyard](https://polyhaven.com/a/courtyard) by Greg Zaal
+- [Courtyard Night](https://polyhaven.com/a/courtyard_night) by Greg Zaal
+- [Crosswalk](https://polyhaven.com/a/crosswalk) by Sergej Majboroda
+- [Dam Bridge](https://polyhaven.com/a/dam_bridge) by Adrian Kubasa
+- [Derelict Overpass](https://polyhaven.com/a/derelict_overpass) by Greg Zaal
+- [Derelict Underpass](https://polyhaven.com/a/derelict_underpass) by Greg Zaal
+- [Docklands 01](https://polyhaven.com/a/docklands_01) by Savva Zakharov
+- [Docklands 02](https://polyhaven.com/a/docklands_02) by Savva Zakharov
+- [Donkin Reserve](https://polyhaven.com/a/donkin_reserve) by Jenelle van Heerden
+- [Dresden Square](https://polyhaven.com/a/dresden_square) by Greg Zaal
+- [Driving School](https://polyhaven.com/a/driving_school) by Sergej Majboroda
+- [Durban North Beach](https://polyhaven.com/a/durban_north_beach) by Dario Barresi
+- [Durban Pier Dawn](https://polyhaven.com/a/durban_pier_dawn) by Dario Barresi
+- [Dusseldorf Bridge](https://polyhaven.com/a/dusseldorf_bridge) by Greg Zaal
+- [Evening Museum Courtyard](https://polyhaven.com/a/evening_museum_courtyard) by Grzegorz Wronkowski
+- [Factory Yard](https://polyhaven.com/a/factory_yard) by Sergej Majboroda
+- [Festival Island Dusk](https://polyhaven.com/a/festival_island_dusk) by Dario Barresi, Greg Zaal
+- [Fort Schanskop Morning](https://polyhaven.com/a/fort_schanskop_morning) by Dimitrios Savva, Jarod Guest
+- [Freight Station](https://polyhaven.com/a/freight_station) by Sergej Majboroda
+- [Furstenstein](https://polyhaven.com/a/furstenstein) by Grzegorz Wronkowski
+- [Future Parking](https://polyhaven.com/a/future_parking) by Sergej Majboroda
+- [German Town Street](https://polyhaven.com/a/german_town_street) by Alexander Scholten
+- [Golden Bay](https://polyhaven.com/a/golden_bay) by Greg Zaal
+- [Gqeberha Port](https://polyhaven.com/a/gqeberha_port) by Jenelle van Heerden, Greg Zaal
+- [Hamburg Canal](https://polyhaven.com/a/hamburg_canal) by Greg Zaal
+- [Hanger Exterior Cloudy](https://polyhaven.com/a/hanger_exterior_cloudy) by Dimitrios Savva, Jarod Guest
+- [Hansaplatz](https://polyhaven.com/a/hansaplatz) by Greg Zaal
+- [Highway Bridge Sunset](https://polyhaven.com/a/highway_bridge_sunset) by Dario Barresi, Jenelle van Heerden
+- [Homecoming Center Rooftop](https://polyhaven.com/a/homecoming_center_rooftop) by Dario Barresi
+- [Hotel Rooftop Balcony](https://polyhaven.com/a/hotel_rooftop_balcony) by Dimitrios Savva, Jarod Guest
+- [Illovo Beach Balcony](https://polyhaven.com/a/illovo_beach_balcony) by Greg Zaal
+- [Irish Institute](https://polyhaven.com/a/irish_institute) by Savva Zakharov
+- [Joburg Central Sunset](https://polyhaven.com/a/sunset_jhbcentral) by Greg Zaal, Dimitrios Savva
+- [Konigsallee](https://polyhaven.com/a/konigsallee) by Greg Zaal
+- [Konzerthaus](https://polyhaven.com/a/konzerthaus) by Greg Zaal
+- [Ladybrand Heritage House](https://polyhaven.com/a/ladybrand_heritage_house) by Dario Barresi
+- [Lake Pier](https://polyhaven.com/a/lake_pier) by Alexander Scholten
+- [Laufenurg Church](https://polyhaven.com/a/laufenurg_church) by Adrian Kubasa
+- [Learner Park](https://polyhaven.com/a/learner_park) by Greg Zaal
+- [Lighthouse Top](https://polyhaven.com/a/lighthouse_top) by Jenelle van Heerden, Greg Zaal
+- [Limehouse](https://polyhaven.com/a/limehouse) by Andreas Mischok
+- [Lot 02](https://polyhaven.com/a/lot_02) by Philip Modin
+- [Mall Parking Lot](https://polyhaven.com/a/mall_parking_lot) by Sergej Majboroda
+- [Modern Buildings](https://polyhaven.com/a/modern_buildings) by Greg Zaal
+- [Modern Buildings 2](https://polyhaven.com/a/modern_buildings_2) by Alexander Scholten
+- [Modern Buildings Night](https://polyhaven.com/a/modern_buildings_night) by Greg Zaal
+- [Modern Evening Street](https://polyhaven.com/a/modern_evening_street) by Grzegorz Wronkowski
+- [Museum of History](https://polyhaven.com/a/museum_of_history) by Oliksiy Yakovlyev
+- [Netball Court](https://polyhaven.com/a/netball_court) by Dimitrios Savva, Jarod Guest
+- [Neuer Zollhof](https://polyhaven.com/a/neuer_zollhof) by Greg Zaal
+- [Night Bridge](https://polyhaven.com/a/night_bridge) by Sergej Majboroda
+- [Old Outdoor Theater](https://polyhaven.com/a/old_outdoor_theater) by Sergej Majboroda
+- [Orlando Stadium](https://polyhaven.com/a/orlando_stadium) by Greg Zaal, Dimitrios Savva
+- [Outdoor Umbrellas](https://polyhaven.com/a/outdoor_umbrellas) by Sergej Majboroda
+- [Overcast Industrial Courtyard](https://polyhaven.com/a/overcast_industrial_courtyard) by Grzegorz Wronkowski
+- [Palermo Sidewalk](https://polyhaven.com/a/palermo_sidewalk) by Andreas Mischok
+- [Palermo Square](https://polyhaven.com/a/palermo_square) by Andreas Mischok
+- [Pedestrian Overpass](https://polyhaven.com/a/pedestrian_overpass) by Greg Zaal
+- [Pergola Walkway](https://polyhaven.com/a/pergola_walkway) by Dario Barresi
+- [Petit Port](https://polyhaven.com/a/petit_port) by Alexander Scholten
+- [Piazza Bologni](https://polyhaven.com/a/piazza_bologni) by Andreas Mischok
+- [Piazza San Marco](https://polyhaven.com/a/piazza_san_marco) by Greg Zaal, Rico Cilliers
+- [Plac Wolnosci](https://polyhaven.com/a/plac_wolnosci) by Grzegorz Wronkowski
+- [Point Beach Promenade](https://polyhaven.com/a/point_beach_promenade) by Dario Barresi
+- [Pool](https://polyhaven.com/a/pool) by Greg Zaal
+- [Portland Landing pad](https://polyhaven.com/a/portland_landing_pad) by Philip Modin
+- [Potsdamer Platz](https://polyhaven.com/a/potsdamer_platz) by Greg Zaal
+- [Pretville Street](https://polyhaven.com/a/pretville_street) by Dimitrios Savva, Jarod Guest
+- [Pump Station](https://polyhaven.com/a/pump_station) by Sergej Majboroda
+- [Pylons](https://polyhaven.com/a/pylons) by Sergej Majboroda
+- [Quadrangle Cloudy](https://polyhaven.com/a/quadrangle_cloudy) by Savva Zakharov
+- [Quadrangle Sunny](https://polyhaven.com/a/quadrangle_sunny) by Savva Zakharov
+- [Quattro Canti](https://polyhaven.com/a/quattro_canti) by Andreas Mischok
+- [Rathaus](https://polyhaven.com/a/rathaus) by Greg Zaal
+- [Red Church](https://polyhaven.com/a/red_church) by Grzegorz Wronkowski
+- [Red Wall](https://polyhaven.com/a/red_wall) by Greg Zaal, Rico Cilliers
+- [Reinforced Concrete 02](https://polyhaven.com/a/reinforced_concrete_02) by Sergej Majboroda
+- [Residential Garden](https://polyhaven.com/a/residential_garden) by Greg Zaal, Rico Cilliers
+- [Rhodes Memorial](https://polyhaven.com/a/rhodes_memorial) by Greg Zaal, Rico Cilliers
+- [Roofless Ruins](https://polyhaven.com/a/roofless_ruins) by Greg Zaal, Rico Cilliers
+- [Rooftop Day](https://polyhaven.com/a/rooftop_day) by Greg Zaal
+- [Rooftop Night](https://polyhaven.com/a/rooftop_night) by Greg Zaal
+- [Rotes Rathaus](https://polyhaven.com/a/rotes_rathaus) by Alexander Scholten
+- [Round Platform](https://polyhaven.com/a/round_platform) by Sergej Majboroda
+- [San Giuseppe Bridge](https://polyhaven.com/a/san_giuseppe_bridge) by Greg Zaal, Rico Cilliers
+- [Schadowplatz](https://polyhaven.com/a/schadowplatz) by Greg Zaal
+- [Shanghai Bund](https://polyhaven.com/a/shanghai_bund) by Greg Zaal
+- [Shanghai Riverside](https://polyhaven.com/a/shanghai_riverside) by Alex Radosnov
+- [Shark Rock Pier](https://polyhaven.com/a/shark_rock_pier) by Jenelle van Heerden
+- [Shark Rock Pier 2](https://polyhaven.com/a/shark_rock_pier_2) by Jenelle van Heerden
+- [Signal Hill Dawn](https://polyhaven.com/a/signal_hill_dawn) by Greg Zaal, Rico Cilliers
+- [Simon's Town Harbour](https://polyhaven.com/a/simons_town_harbour) by Greg Zaal, Rico Cilliers
+- [Skate Park](https://polyhaven.com/a/skate_park) by Greg Zaal
+- [Skidpan](https://polyhaven.com/a/skidpan) by Dimitrios Savva, Jarod Guest
+- [Snowy Cemetery](https://polyhaven.com/a/snowy_cemetery) by Andreas Mischok
+- [Solitude Night](https://polyhaven.com/a/solitude_night) by Andreas Mischok
+- [Spree Bank](https://polyhaven.com/a/spree_bank) by Alexander Scholten
+- [St Blaize Cafe 01](https://polyhaven.com/a/st_blaize_cafe_01) by Jenelle van Heerden
+- [St Blaize Cafe 02](https://polyhaven.com/a/st_blaize_cafe_02) by Jenelle van Heerden
+- [St. Peters Square Night](https://polyhaven.com/a/st_peters_square_night) by Andreas Mischok
+- [Stadium 01](https://polyhaven.com/a/stadium_01) by Sergej Majboroda
+- [Stadium Exterior](https://polyhaven.com/a/stadium_exterior) by Grzegorz Wronkowski
+- [Stone Alley](https://polyhaven.com/a/stone_alley) by Andreas Mischok
+- [Stone Alley 02](https://polyhaven.com/a/stone_alley_02) by Andreas Mischok
+- [Stone Alley 03](https://polyhaven.com/a/stone_alley_03) by Andreas Mischok
+- [Street Lamp](https://polyhaven.com/a/street_lamp) by Greg Zaal
+- [Stuttgart Suburbs](https://polyhaven.com/a/stuttgart_suburbs) by Andreas Mischok
+- [Suburban Parking Area](https://polyhaven.com/a/suburban_parking_area) by Jacopo Voltolina
+- [Summer Stage 01](https://polyhaven.com/a/summer_stage_01) by Sergej Majboroda
+- [Tears of Steel Bridge](https://polyhaven.com/a/tears_of_steel_bridge) by Greg Zaal
+- [Teatro Massimo](https://polyhaven.com/a/teatro_massimo) by Andreas Mischok
+- [Teufelsberg Ground 1](https://polyhaven.com/a/teufelsberg_ground_1) by Greg Zaal
+- [Teufelsberg Ground 2](https://polyhaven.com/a/teufelsberg_ground_2) by Greg Zaal
+- [Teufelsberg Roof](https://polyhaven.com/a/teufelsberg_roof) by Greg Zaal
+- [Teutonic Castle Moat](https://polyhaven.com/a/teutonic_castle_moat) by Grzegorz Wronkowski
+- [The Sky Is On Fire](https://polyhaven.com/a/the_sky_is_on_fire) by Greg Zaal, Rico Cilliers
+- [Tiber 2](https://polyhaven.com/a/tiber_2) by Greg Zaal, Rico Cilliers
+- [Tiber Island](https://polyhaven.com/a/tiber_island) by Greg Zaal, Rico Cilliers
+- [Twilight Sunset](https://polyhaven.com/a/twilight_sunset) by Dimitrios Savva, Jarod Guest
+- [Ulmer Muenster](https://polyhaven.com/a/ulmer_muenster) by Andreas Mischok
+- [Under Bridge](https://polyhaven.com/a/under_bridge) by Greg Zaal
+- [Urban Alley 01](https://polyhaven.com/a/urban_alley_01) by Andreas Mischok
+- [Urban Courtyard](https://polyhaven.com/a/urban_courtyard) by Greg Zaal, Rico Cilliers
+- [Urban Courtyard 02](https://polyhaven.com/a/urban_courtyard_02) by Sergej Majboroda
+- [Urban Street 01](https://polyhaven.com/a/urban_street_01) by Andreas Mischok
+- [Urban Street 02](https://polyhaven.com/a/urban_street_02) by Andreas Mischok
+- [Urban Street 03](https://polyhaven.com/a/urban_street_03) by Andreas Mischok
+- [Urban Street 04](https://polyhaven.com/a/urban_street_04) by Andreas Mischok
+- [Ushaka Dolphin Stadium](https://polyhaven.com/a/ushaka_dolphin_stadium) by Dario Barresi
+- [Vatican Road](https://polyhaven.com/a/vatican_road) by Greg Zaal, Rico Cilliers
+- [Venetian Crossroads](https://polyhaven.com/a/venetian_crossroads) by Greg Zaal, Rico Cilliers
+- [Venice Dawn 2](https://polyhaven.com/a/venice_dawn_2) by Greg Zaal, Rico Cilliers
+- [Venice Sunrise](https://polyhaven.com/a/venice_sunrise) by Greg Zaal, Rico Cilliers
+- [Viale Giuseppe Garibaldi](https://polyhaven.com/a/viale_giuseppe_garibaldi) by Greg Zaal, Rico Cilliers
+- [Vignaioli](https://polyhaven.com/a/vignaioli) by Greg Zaal, Rico Cilliers
+- [Vignaioli Night](https://polyhaven.com/a/vignaioli_night) by Greg Zaal, Rico Cilliers
+- [Wide Street 01](https://polyhaven.com/a/wide_street_01) by Sergej Majboroda
+- [Wide Street 02](https://polyhaven.com/a/wide_street_02) by Sergej Majboroda
+- [Winter Evening](https://polyhaven.com/a/winter_evening) by Sergej Majboroda
+- [Wooden Motel](https://polyhaven.com/a/wooden_motel) by Sergej Majboroda
+- [Xiequ Yuan](https://polyhaven.com/a/xiequ_yuan) by Greg Zaal
+- [Zavelstein](https://polyhaven.com/a/zavelstein) by Andreas Mischok
+- [Zawiszy Czarnego](https://polyhaven.com/a/zawiszy_czarnego) by Grzegorz Wronkowski
+- [Zhengyang Gate](https://polyhaven.com/a/zhengyang_gate) by Greg Zaal
+- [Zwartkops Curve Afternoon](https://polyhaven.com/a/zwartkops_curve_afternoon) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Curve Morning](https://polyhaven.com/a/zwartkops_curve_morning) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Curve Sunset](https://polyhaven.com/a/zwartkops_curve_sunset) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Start Afternoon](https://polyhaven.com/a/zwartkops_start_afternoon) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Start Morning](https://polyhaven.com/a/zwartkops_start_morning) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Start Sunset](https://polyhaven.com/a/zwartkops_start_sunset) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Straight Afternoon](https://polyhaven.com/a/zwartkops_straight_afternoon) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Straight Morning](https://polyhaven.com/a/zwartkops_straight_morning) by Dimitrios Savva, Jarod Guest
+- [Zwartkops Straight Sunset](https://polyhaven.com/a/zwartkops_straight_sunset) by Dimitrios Savva, Jarod Guest
+- [Zwinger Night](https://polyhaven.com/a/zwinger_night) by Greg Zaal

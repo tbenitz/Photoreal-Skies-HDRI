@@ -1,0 +1,5992 @@
+[
+  {
+    "id": "abandoned_parking",
+    "name": "Abandoned Parking",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/abandoned_parking",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_parking.hdr"
+    ],
+    "bytes": 1622097,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "parking",
+      "asphalt",
+      "road",
+      "tree",
+      "bush",
+      "derelict",
+      "abandoned",
+      "industrial",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_slipway",
+    "name": "Abandoned Slipway",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/abandoned_slipway",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_slipway.hdr"
+    ],
+    "bytes": 1662646,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "ocean",
+      "bay",
+      "lake",
+      "industrial",
+      "abandoned"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "abandoned_tank_farm_03",
+    "name": "Abandoned Tank Farm 03",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/abandoned_tank_farm_03",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/abandoned_tank_farm_03.hdr"
+    ],
+    "bytes": 1597102,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "parking",
+      "abandoned",
+      "asphalt",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "afrikaans_church_exterior",
+    "name": "Afrikaans Church Exterior",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/afrikaans_church_exterior",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/afrikaans_church_exterior.hdr"
+    ],
+    "bytes": 1635711,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "low contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "church",
+      "dutch architecture",
+      "asphalt",
+      "historical",
+      "white building",
+      "paved walkway"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "altanka",
+    "name": "Altanka",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/altanka",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/altanka.hdr"
+    ],
+    "bytes": 1572949,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "park",
+      "path",
+      "europe",
+      "bench",
+      "brick"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "alte_veste_station",
+    "name": "Alte Veste Station",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/alte_veste_station",
+    "creator": "Elvis Posa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/alte_veste_station.hdr"
+    ],
+    "bytes": 1682813,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "midday",
+      "tracks",
+      "station",
+      "path",
+      "sidewalk",
+      "railing",
+      "suburb",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "amphitheatre_zanzibar_fort",
+    "name": "Amphitheatre Zanzibar Fort",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/amphitheatre_zanzibar_fort",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/amphitheatre_zanzibar_fort.hdr"
+    ],
+    "bytes": 1599726,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "urban",
+      "low contrast",
+      "morning-afternoon",
+      "partly cloudy",
+      "fort",
+      "seat",
+      "stage",
+      "cobblestone",
+      "concrete"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "beach_parking",
+    "name": "Beach Parking",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/beach_parking",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/beach_parking.hdr"
+    ],
+    "bytes": 1383300,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "sunrise-sunset",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "road",
+      "parking",
+      "fog",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bellapais_abbey_ruins",
+    "name": "Bellapais Abbey Ruins",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/bellapais_abbey_ruins",
+    "creator": "Jarod Guest, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bellapais_abbey_ruins.hdr"
+    ],
+    "bytes": 1653493,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "clear",
+      "morning-afternoon",
+      "medium contrast",
+      "abandoned",
+      "ruin",
+      "rubble",
+      "abbey",
+      "medieval",
+      "gothic",
+      "boss room",
+      "cyprus",
+      "stone masonry"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "belvedere",
+    "name": "Belvedere",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/belvedere",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/belvedere.hdr"
+    ],
+    "bytes": 1597205,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "path",
+      "road",
+      "pillar",
+      "statue",
+      "sun",
+      "city",
+      "view",
+      "building",
+      "architecture",
+      "rome",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bethnal_green_entrance",
+    "name": "Bethnal Green Entrance",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/bethnal_green_entrance",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bethnal_green_entrance.hdr"
+    ],
+    "bytes": 1848843,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "europe",
+      "street",
+      "brick",
+      "fence",
+      "london"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "between_bridges",
+    "name": "Between Bridges",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/between_bridges",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/between_bridges.hdr"
+    ],
+    "bytes": 1696027,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "field",
+      "bridge",
+      "underpass",
+      "pillar",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "binnenalster",
+    "name": "Binnenalster",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/binnenalster",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/binnenalster.hdr"
+    ],
+    "bytes": 1564865,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "lake",
+      "park",
+      "tree",
+      "bench"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blaubeuren_church_square",
+    "name": "Blaubeuren Church Square",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/blaubeuren_church_square",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blaubeuren_church_square.hdr"
+    ],
+    "bytes": 1753743,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "overcast",
+      "medium contrast",
+      "artificial light",
+      "snow",
+      "winter",
+      "town",
+      "europe",
+      "christmas",
+      "road",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blaubeuren_night",
+    "name": "Blaubeuren Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/blaubeuren_night",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blaubeuren_night.hdr"
+    ],
+    "bytes": 1820806,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "tree",
+      "grass",
+      "path",
+      "park",
+      "bench"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "bloem_olive_house",
+    "name": "Bloem Olive House",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/bloem_olive_house",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/bloem_olive_house.hdr"
+    ],
+    "bytes": 1506893,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "high contrast",
+      "midday",
+      "clear",
+      "brick",
+      "house",
+      "architecture",
+      "parking",
+      "bush",
+      "tree",
+      "building",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blue_lagoon",
+    "name": "Blue Lagoon",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/blue_lagoon",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blue_lagoon.hdr"
+    ],
+    "bytes": 1559027,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "ocean",
+      "post",
+      "pier",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blue_lagoon_night",
+    "name": "Blue Lagoon Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/blue_lagoon_night",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blue_lagoon_night.hdr"
+    ],
+    "bytes": 1596565,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "lamp",
+      "stars",
+      "ocean",
+      "city",
+      "promenade",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "blue_lagoon_sunny",
+    "name": "Blue Lagoon Sunny",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/blue_lagoon_sunny",
+    "creator": "Dario Barresi, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/blue_lagoon_sunny.hdr"
+    ],
+    "bytes": 1456158,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "beach",
+      "sun",
+      "ocean",
+      "post",
+      "pier"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "braustuble_alley",
+    "name": "Braustuble Alley",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/braustuble_alley",
+    "creator": "Elvis Posa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/braustuble_alley.hdr"
+    ],
+    "bytes": 1704829,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "midday",
+      "europe",
+      "architecture",
+      "christmas",
+      "street",
+      "cobblestone",
+      "germany",
+      "alley",
+      "historic village",
+      "old town",
+      "half-timbered",
+      "wooden shutters"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "buikslotermeerplein",
+    "name": "Buikslotermeerplein",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/buikslotermeerplein",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/buikslotermeerplein.hdr"
+    ],
+    "bytes": 1624392,
+    "tags": [
+      "outdoor",
+      "urban",
+      "partly cloudy",
+      "natural light",
+      "low contrast",
+      "morning-afternoon",
+      "grass",
+      "park",
+      "skate",
+      "graffiti",
+      "field",
+      "building",
+      "architecture",
+      "city",
+      "europe",
+      "amsterdam"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cambridge",
+    "name": "Cambridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/cambridge",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cambridge.hdr"
+    ],
+    "bytes": 1669774,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "architecture",
+      "europe",
+      "london",
+      "university",
+      "grass",
+      "path",
+      "cobblestone"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "canary_wharf",
+    "name": "Canary Wharf",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/canary_wharf",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/canary_wharf.hdr"
+    ],
+    "bytes": 1658405,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "europe",
+      "london",
+      "architecture",
+      "city",
+      "building",
+      "railing",
+      "concrete",
+      "street"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "castel_st_angelo_roof",
+    "name": "Castel St. Angelo Roof",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/castel_st_angelo_roof",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/castel_st_angelo_roof.hdr"
+    ],
+    "bytes": 1615142,
+    "tags": [
+      "outdoor",
+      "low contrast",
+      "natural light",
+      "urban",
+      "overcast",
+      "morning-afternoon",
+      "europe",
+      "statue",
+      "roof",
+      "city",
+      "rome",
+      "rain",
+      "wet"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cedar_bridge",
+    "name": "Cedar Bridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/cedar_bridge",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cedar_bridge.hdr"
+    ],
+    "bytes": 1651548,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "partly cloudy",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "road",
+      "storm",
+      "path",
+      "rail",
+      "overpass",
+      "bridge"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cedar_bridge_2",
+    "name": "Cedar Bridge 2",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/cedar_bridge_2",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cedar_bridge_2.hdr"
+    ],
+    "bytes": 1603019,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "urban",
+      "high contrast",
+      "partly cloudy",
+      "midday",
+      "skies",
+      "overpass",
+      "bridge",
+      "road",
+      "sidewalk",
+      "rail"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cedar_bridge_sunset_1",
+    "name": "Cedar Bridge Sunset 1",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/cedar_bridge_sunset_1",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cedar_bridge_sunset_1.hdr"
+    ],
+    "bytes": 1639652,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "skies",
+      "partly cloudy",
+      "sunrise-sunset",
+      "medium contrast",
+      "urban",
+      "road",
+      "overpass",
+      "bridge",
+      "railing",
+      "sun",
+      "dramatic clouds"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cedar_bridge_sunset_2",
+    "name": "Cedar Bridge Sunset 2",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/cedar_bridge_sunset_2",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cedar_bridge_sunset_2.hdr"
+    ],
+    "bytes": 1597118,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "partly cloudy",
+      "sunrise-sunset",
+      "skies",
+      "low contrast",
+      "road",
+      "overpass",
+      "bridge",
+      "railing",
+      "dusk"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cobblestone_parish_road",
+    "name": "Cobblestone Parish Road",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/cobblestone_parish_road",
+    "creator": "Elvis Posa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cobblestone_parish_road.hdr"
+    ],
+    "bytes": 1716175,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "morning-afternoon",
+      "europe",
+      "architecture",
+      "medieval",
+      "building",
+      "street",
+      "cobblestone",
+      "town",
+      "alley",
+      "old town"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "cobblestone_street_night",
+    "name": "Cobblestone Street Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/cobblestone_street_night",
+    "creator": "Greg Zaal, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/cobblestone_street_night.hdr"
+    ],
+    "bytes": 1760191,
+    "tags": [
+      "outdoor",
+      "night",
+      "urban",
+      "artificial light",
+      "high contrast",
+      "clear",
+      "city",
+      "street",
+      "cobblestone",
+      "dark",
+      "lamp",
+      "germany",
+      "europe",
+      "alley",
+      "narrow",
+      "road",
+      "car",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "colosseum",
+    "name": "Colosseum",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/colosseum",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/colosseum.hdr"
+    ],
+    "bytes": 1551537,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "rome",
+      "sun",
+      "ruin",
+      "architecture",
+      "europe",
+      "stone",
+      "cobblestone",
+      "fence",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "construction_yard",
+    "name": "Construction Yard",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/construction_yard",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/construction_yard.hdr"
+    ],
+    "bytes": 1673972,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "concrete",
+      "building",
+      "city",
+      "apartments",
+      "foundation",
+      "construction",
+      "development",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "courtyard",
+    "name": "Courtyard",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/courtyard",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/courtyard.hdr"
+    ],
+    "bytes": 1716791,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "medium contrast",
+      "natural light",
+      "house",
+      "dog",
+      "kennel",
+      "garage",
+      "brick"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "courtyard_night",
+    "name": "Courtyard Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/courtyard_night",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/courtyard_night.hdr"
+    ],
+    "bytes": 1636188,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "clear",
+      "high contrast",
+      "artificial light",
+      "brick",
+      "house",
+      "moon",
+      "lamp"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "crosswalk",
+    "name": "Crosswalk",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/crosswalk",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/crosswalk.hdr"
+    ],
+    "bytes": 1572012,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "road",
+      "sun",
+      "pedetrian",
+      "asphalt",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dam_bridge",
+    "name": "Dam Bridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/dam_bridge",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dam_bridge.hdr"
+    ],
+    "bytes": 1600426,
+    "tags": [
+      "overcast",
+      "natural light",
+      "outdoor",
+      "urban",
+      "low contrast",
+      "bridge",
+      "railing",
+      "dam",
+      "pillar",
+      "concrete",
+      "column",
+      "industrial",
+      "steel"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "derelict_overpass",
+    "name": "Derelict Overpass",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/derelict_overpass",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/derelict_overpass.hdr"
+    ],
+    "bytes": 1486935,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "asphalt",
+      "sun",
+      "highway",
+      "bridge",
+      "overpass",
+      "road",
+      "backplates",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "derelict_underpass",
+    "name": "Derelict Underpass",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/derelict_underpass",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/derelict_underpass.hdr"
+    ],
+    "bytes": 1543514,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "clear",
+      "low contrast",
+      "natural light",
+      "bridge",
+      "road",
+      "rubber",
+      "abandoned",
+      "highway",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "docklands_01",
+    "name": "Docklands 01",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/docklands_01",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/docklands_01.hdr"
+    ],
+    "bytes": 1609923,
+    "tags": [
+      "low contrast",
+      "partly cloudy",
+      "urban",
+      "natural light",
+      "outdoor",
+      "morning-afternoon",
+      "city",
+      "building",
+      "street",
+      "road",
+      "cobblestone",
+      "asphalt",
+      "river",
+      "boat",
+      "car",
+      "water"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "docklands_02",
+    "name": "Docklands 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/docklands_02",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/docklands_02.hdr"
+    ],
+    "bytes": 1543169,
+    "tags": [
+      "high contrast",
+      "clear",
+      "urban",
+      "outdoor",
+      "natural light",
+      "morning-afternoon",
+      "city",
+      "building",
+      "street",
+      "road",
+      "cobblestone",
+      "asphalt",
+      "river",
+      "boat",
+      "car",
+      "water",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "donkin_reserve",
+    "name": "Donkin Reserve",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/donkin_reserve",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/donkin_reserve.hdr"
+    ],
+    "bytes": 1668338,
+    "tags": [
+      "outdoor",
+      "urban",
+      "artificial light",
+      "high contrast",
+      "overcast",
+      "night",
+      "lamp",
+      "city",
+      "mosaic",
+      "monument",
+      "obelisk",
+      "pyramid"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dresden_square",
+    "name": "Dresden Square",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/dresden_square",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dresden_square.hdr"
+    ],
+    "bytes": 1524733,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "architecture",
+      "building",
+      "statue",
+      "cobblestone",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "driving_school",
+    "name": "Driving School",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/driving_school",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/driving_school.hdr"
+    ],
+    "bytes": 1669423,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "parking",
+      "road",
+      "asphalt",
+      "tire",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "durban_north_beach",
+    "name": "Durban North Beach",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/durban_north_beach",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/durban_north_beach.hdr"
+    ],
+    "bytes": 1566008,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "sunrise-sunset",
+      "beach",
+      "sand",
+      "city",
+      "pier",
+      "birds",
+      "coastal"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "durban_pier_dawn",
+    "name": "Durban Pier Dawn",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/durban_pier_dawn",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/durban_pier_dawn.hdr"
+    ],
+    "bytes": 1481950,
+    "tags": [
+      "outdoor",
+      "urban",
+      "artificial light",
+      "natural light",
+      "high contrast",
+      "overcast",
+      "sunrise-sunset",
+      "pier",
+      "promenade",
+      "city",
+      "skyline",
+      "blue hour"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "dusseldorf_bridge",
+    "name": "Dusseldorf Bridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/dusseldorf_bridge",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/dusseldorf_bridge.hdr"
+    ],
+    "bytes": 1575216,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "bridge",
+      "path",
+      "building",
+      "city",
+      "river",
+      "tower"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "evening_museum_courtyard",
+    "name": "Evening Museum Courtyard",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/evening_museum_courtyard",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/evening_museum_courtyard.hdr"
+    ],
+    "bytes": 1489825,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "low contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "artificial light",
+      "evening",
+      "street light",
+      "bar",
+      "restaurant",
+      "concrete",
+      "facade",
+      "modern architecture",
+      "courtyard",
+      "twilight",
+      "industrial architecture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "factory_yard",
+    "name": "Factory Yard",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/factory_yard",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/factory_yard.hdr"
+    ],
+    "bytes": 1623545,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "construction",
+      "brick",
+      "suburb",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "festival_island_dusk",
+    "name": "Festival Island Dusk",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/festival_island_dusk",
+    "creator": "Dario Barresi, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/festival_island_dusk.hdr"
+    ],
+    "bytes": 1584658,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "partly cloudy",
+      "sunrise-sunset",
+      "coastal",
+      "waterfront",
+      "harbor",
+      "city skyline",
+      "bare grass",
+      "evening"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "fort_schanskop_morning",
+    "name": "Fort Schanskop Morning",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/fort_schanskop_morning",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/fort_schanskop_morning.hdr"
+    ],
+    "bytes": 1650165,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "partly cloudy",
+      "overcast",
+      "low contrast",
+      "midday",
+      "urban",
+      "tree",
+      "hill",
+      "tower",
+      "view",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "freight_station",
+    "name": "Freight Station",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/freight_station",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/freight_station.hdr"
+    ],
+    "bytes": 1636964,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "sun",
+      "industrial",
+      "crane",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "furstenstein",
+    "name": "Furstenstein",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/furstenstein",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/furstenstein.hdr"
+    ],
+    "bytes": 1535595,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "high contrast",
+      "morning-afternoon",
+      "partly cloudy",
+      "europe",
+      "hedge",
+      "garden",
+      "grass",
+      "cobblestone",
+      "old town",
+      "mansion",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "future_parking",
+    "name": "Future Parking",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/future_parking",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/future_parking.hdr"
+    ],
+    "bytes": 1538028,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "lot",
+      "building",
+      "dirt",
+      "construction",
+      "rubble",
+      "brick",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "german_town_street",
+    "name": "German Town Street",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/german_town_street",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/german_town_street.hdr"
+    ],
+    "bytes": 1616131,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "high contrast",
+      "morning-afternoon",
+      "partly cloudy",
+      "road",
+      "street",
+      "city",
+      "asphalt",
+      "sidewalk",
+      "tree",
+      "sun",
+      "industrial",
+      "warehouse",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "golden_bay",
+    "name": "Golden Bay",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/golden_bay",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/golden_bay.hdr"
+    ],
+    "bytes": 1411725,
+    "tags": [
+      "outdoor",
+      "night",
+      "urban",
+      "artificial light",
+      "high contrast",
+      "clear",
+      "lamp",
+      "pier",
+      "river",
+      "bridge",
+      "city",
+      "street",
+      "street light",
+      "restaurant",
+      "europe",
+      "germany",
+      "modern",
+      "waterfront"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "gqeberha_port",
+    "name": "Gqeberha Port",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/gqeberha_port",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/gqeberha_port.hdr"
+    ],
+    "bytes": 1475029,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "high contrast",
+      "clear",
+      "morning-afternoon",
+      "beach",
+      "sun",
+      "harbor",
+      "marina",
+      "quay",
+      "breakwater",
+      "jetty",
+      "boats",
+      "industrial"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hamburg_canal",
+    "name": "Hamburg Canal",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/hamburg_canal",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hamburg_canal.hdr"
+    ],
+    "bytes": 1616011,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "medium contrast",
+      "natural light",
+      "bridge",
+      "canal",
+      "city",
+      "building"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hanger_exterior_cloudy",
+    "name": "Hanger Exterior Cloudy",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/hanger_exterior_cloudy",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hanger_exterior_cloudy.hdr"
+    ],
+    "bytes": 1603575,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "overcast",
+      "midday",
+      "urban",
+      "low contrast",
+      "road",
+      "asphalt",
+      "plane",
+      "hangar",
+      "curve"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hansaplatz",
+    "name": "Hansaplatz",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/hansaplatz",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hansaplatz.hdr"
+    ],
+    "bytes": 1728448,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "clear",
+      "high contrast",
+      "artificial light",
+      "tree",
+      "shop",
+      "building",
+      "city",
+      "police",
+      "district"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "highway_bridge_sunset",
+    "name": "Highway Bridge Sunset",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/highway_bridge_sunset",
+    "creator": "Dario Barresi, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/highway_bridge_sunset.hdr"
+    ],
+    "bytes": 1392505,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "clear",
+      "sunrise-sunset",
+      "highway overpass",
+      "bridge railing",
+      "freeway",
+      "highway",
+      "asphalt",
+      "car",
+      "suburb",
+      "blue hour"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "homecoming_center_rooftop",
+    "name": "Homecoming Center Rooftop",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/homecoming_center_rooftop",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/homecoming_center_rooftop.hdr"
+    ],
+    "bytes": 1459807,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "sun",
+      "rooftop",
+      "city",
+      "skyline",
+      "cape town",
+      "artificial grass",
+      "skyscraper",
+      "mountain"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "hotel_rooftop_balcony",
+    "name": "Hotel Rooftop Balcony",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/hotel_rooftop_balcony",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/hotel_rooftop_balcony.hdr"
+    ],
+    "bytes": 1590972,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "low contrast",
+      "midday",
+      "overcast",
+      "roof",
+      "city",
+      "skyline",
+      "balcony",
+      "hotel",
+      "view",
+      "ocean"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "illovo_beach_balcony",
+    "name": "Illovo Beach Balcony",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/illovo_beach_balcony",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/illovo_beach_balcony.hdr"
+    ],
+    "bytes": 1479791,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "morning-afternoon",
+      "high contrast",
+      "clear",
+      "sun",
+      "balcony",
+      "view",
+      "ocean",
+      "railing",
+      "wave",
+      "table",
+      "beach"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "irish_institute",
+    "name": "Irish Institute",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/irish_institute",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/irish_institute.hdr"
+    ],
+    "bytes": 1645090,
+    "tags": [
+      "medium contrast",
+      "outdoor",
+      "urban",
+      "natural light",
+      "morning-afternoon",
+      "partly cloudy",
+      "sun",
+      "concrete",
+      "building",
+      "stairs",
+      "sculpture",
+      "flag"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "sunset_jhbcentral",
+    "name": "Joburg Central Sunset",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/sunset_jhbcentral",
+    "creator": "Greg Zaal, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/sunset_jhbcentral.hdr"
+    ],
+    "bytes": 1573705,
+    "tags": [
+      "outdoor",
+      "sunrise-sunset",
+      "urban",
+      "low contrast",
+      "partly cloudy",
+      "city",
+      "roof",
+      "skyline",
+      "building",
+      "architecture",
+      "industrial",
+      "pink",
+      "twilight"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "konigsallee",
+    "name": "Konigsallee",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/konigsallee",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/konigsallee.hdr"
+    ],
+    "bytes": 1652556,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "bridge",
+      "river",
+      "building",
+      "road",
+      "street",
+      "symmetrical",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "konzerthaus",
+    "name": "Konzerthaus",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/konzerthaus",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/konzerthaus.hdr"
+    ],
+    "bytes": 1603942,
+    "tags": [
+      "outdoor",
+      "urban",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "architecture",
+      "red carpet",
+      "statue",
+      "square",
+      "symmetry"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ladybrand_heritage_house",
+    "name": "Ladybrand Heritage House",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/ladybrand_heritage_house",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ladybrand_heritage_house.hdr"
+    ],
+    "bytes": 1655363,
+    "tags": [
+      "outdoor",
+      "urban",
+      "artificial light",
+      "high contrast",
+      "clear",
+      "night",
+      "manor",
+      "lamp",
+      "hotel",
+      "symmetrical",
+      "stone facade",
+      "estate",
+      "hedge",
+      "lawn",
+      "garden"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lake_pier",
+    "name": "Lake Pier",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/lake_pier",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lake_pier.hdr"
+    ],
+    "bytes": 1630562,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "medium contrast",
+      "low contrast",
+      "sunrise-sunset",
+      "skies",
+      "partly cloudy",
+      "pier",
+      "lake",
+      "water",
+      "ocean",
+      "concrete",
+      "harbour",
+      "harbor",
+      "dock"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "laufenurg_church",
+    "name": "Laufenurg Church",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/laufenurg_church",
+    "creator": "Adrian Kubasa",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/laufenurg_church.hdr"
+    ],
+    "bytes": 1688691,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "artificial light",
+      "high contrast",
+      "partly cloudy",
+      "city",
+      "church",
+      "town",
+      "europe",
+      "bench",
+      "view",
+      "architecture",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "learner_park",
+    "name": "Learner Park",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/learner_park",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/learner_park.hdr"
+    ],
+    "bytes": 1516283,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "parking",
+      "road",
+      "roof"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lighthouse_top",
+    "name": "Lighthouse Top",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/lighthouse_top",
+    "creator": "Jenelle van Heerden, Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lighthouse_top.hdr"
+    ],
+    "bytes": 1641262,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "ocean",
+      "lighthouse",
+      "balcony",
+      "tower",
+      "coastal",
+      "rocks",
+      "sun",
+      "cliff"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "limehouse",
+    "name": "Limehouse",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/limehouse",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/limehouse.hdr"
+    ],
+    "bytes": 1628631,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "architecture",
+      "building",
+      "boat",
+      "dock",
+      "city"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "lot_02",
+    "name": "Lot 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/lot_02",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/lot_02.hdr"
+    ],
+    "bytes": 1617888,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "building",
+      "road",
+      "hill"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "mall_parking_lot",
+    "name": "Mall Parking Lot",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/mall_parking_lot",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/mall_parking_lot.hdr"
+    ],
+    "bytes": 1511729,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "asphalt",
+      "sun",
+      "parking"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "modern_buildings",
+    "name": "Modern Buildings",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/modern_buildings",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/modern_buildings.hdr"
+    ],
+    "bytes": 1628718,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "river",
+      "building",
+      "city",
+      "urban",
+      "concrete",
+      "modern",
+      "glass",
+      "water"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "modern_buildings_2",
+    "name": "Modern Buildings 2",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/modern_buildings_2",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/modern_buildings_2.hdr"
+    ],
+    "bytes": 1658938,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "high contrast",
+      "morning-afternoon",
+      "partly cloudy",
+      "river",
+      "building",
+      "city",
+      "urban",
+      "concrete",
+      "modern",
+      "glass",
+      "water"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "modern_buildings_night",
+    "name": "Modern Buildings Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/modern_buildings_night",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/modern_buildings_night.hdr"
+    ],
+    "bytes": 1655510,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "building",
+      "europe",
+      "river",
+      "architecture",
+      "lamp"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "modern_evening_street",
+    "name": "Modern Evening Street",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/modern_evening_street",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/modern_evening_street.hdr"
+    ],
+    "bytes": 1651202,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "building",
+      "city",
+      "street",
+      "street light",
+      "europe",
+      "architecture",
+      "facade",
+      "evening",
+      "dusk",
+      "sidewalk",
+      "office"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "museum_of_history",
+    "name": "Museum of History",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/museum_of_history",
+    "creator": "Oliksiy Yakovlyev",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/museum_of_history.hdr"
+    ],
+    "bytes": 1437437,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tank",
+      "sun",
+      "city",
+      "building",
+      "architecture",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "netball_court",
+    "name": "Netball Court",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/netball_court",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/netball_court.hdr"
+    ],
+    "bytes": 1536447,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "clear",
+      "urban",
+      "sunrise-sunset",
+      "low contrast",
+      "sport",
+      "court",
+      "arena",
+      "lines",
+      "fence",
+      "open air",
+      "ball game",
+      "tennis"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "neuer_zollhof",
+    "name": "Neuer Zollhof",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/neuer_zollhof",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/neuer_zollhof.hdr"
+    ],
+    "bytes": 1489881,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "lamp",
+      "architecture",
+      "europe",
+      "building",
+      "street",
+      "city",
+      "square"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "night_bridge",
+    "name": "Night Bridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/night_bridge",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/night_bridge.hdr"
+    ],
+    "bytes": 1442264,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "overcast",
+      "medium contrast",
+      "artificial light",
+      "snow",
+      "winter",
+      "tree",
+      "building",
+      "apartments",
+      "bridge",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "old_outdoor_theater",
+    "name": "Old Outdoor Theater",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/old_outdoor_theater",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/old_outdoor_theater.hdr"
+    ],
+    "bytes": 1572321,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "midday",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "arena",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "orlando_stadium",
+    "name": "Orlando Stadium",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/orlando_stadium",
+    "creator": "Greg Zaal, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/orlando_stadium.hdr"
+    ],
+    "bytes": 1550878,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "urban",
+      "midday",
+      "clear",
+      "high contrast",
+      "stadium",
+      "field",
+      "grass",
+      "football",
+      "soccer"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "outdoor_umbrellas",
+    "name": "Outdoor Umbrellas",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/outdoor_umbrellas",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/outdoor_umbrellas.hdr"
+    ],
+    "bytes": 1662953,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "city",
+      "town",
+      "europe",
+      "square",
+      "street",
+      "brick"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "overcast_industrial_courtyard",
+    "name": "Overcast Industrial Courtyard",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/overcast_industrial_courtyard",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/overcast_industrial_courtyard.hdr"
+    ],
+    "bytes": 1492745,
+    "tags": [
+      "outdoor",
+      "low contrast",
+      "natural light",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "bare",
+      "concrete",
+      "industrial",
+      "dull",
+      "warehouse",
+      "tower"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "palermo_sidewalk",
+    "name": "Palermo Sidewalk",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/palermo_sidewalk",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/palermo_sidewalk.hdr"
+    ],
+    "bytes": 1705915,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light",
+      "street",
+      "europe",
+      "alley",
+      "plant",
+      "stair",
+      "couch",
+      "cobblestone"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "palermo_square",
+    "name": "Palermo Square",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/palermo_square",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/palermo_square.hdr"
+    ],
+    "bytes": 1601746,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "city",
+      "town",
+      "europe",
+      "square",
+      "street",
+      "cobblestone"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pedestrian_overpass",
+    "name": "Pedestrian Overpass",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/pedestrian_overpass",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pedestrian_overpass.hdr"
+    ],
+    "bytes": 1534483,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "highway",
+      "bridge",
+      "walkway",
+      "railing",
+      "suspension",
+      "overpass",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pergola_walkway",
+    "name": "Pergola Walkway",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/pergola_walkway",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pergola_walkway.hdr"
+    ],
+    "bytes": 1755642,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "midday",
+      "clear",
+      "alley",
+      "sidewalk",
+      "facade",
+      "tree",
+      "concrete",
+      "industrial"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "petit_port",
+    "name": "Petit Port",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/petit_port",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/petit_port.hdr"
+    ],
+    "bytes": 1599573,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "morning-afternoon",
+      "overcast",
+      "harbour",
+      "harbor",
+      "crane",
+      "concrete",
+      "dock",
+      "river",
+      "jetty"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "piazza_bologni",
+    "name": "Piazza Bologni",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/piazza_bologni",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/piazza_bologni.hdr"
+    ],
+    "bytes": 1687915,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "europe",
+      "square",
+      "bench",
+      "architecture",
+      "cafe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "piazza_san_marco",
+    "name": "Piazza San Marco",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/piazza_san_marco",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/piazza_san_marco.hdr"
+    ],
+    "bytes": 1566645,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "europe",
+      "square",
+      "architecture",
+      "building",
+      "tower",
+      "church",
+      "venice",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "plac_wolnosci",
+    "name": "Plac Wolnosci",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/plac_wolnosci",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/plac_wolnosci.hdr"
+    ],
+    "bytes": 1609912,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "low contrast",
+      "morning-afternoon",
+      "overcast",
+      "square",
+      "architecture",
+      "europe",
+      "building",
+      "city",
+      "museum",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "point_beach_promenade",
+    "name": "Point Beach Promenade",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/point_beach_promenade",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/point_beach_promenade.hdr"
+    ],
+    "bytes": 1608323,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "partly cloudy",
+      "midday",
+      "promenade",
+      "boardwalk",
+      "pier",
+      "bench",
+      "post",
+      "seaside",
+      "waterfront"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pool",
+    "name": "Pool",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/pool",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pool.hdr"
+    ],
+    "bytes": 1585334,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "tree",
+      "water",
+      "pool",
+      "garden"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "portland_landing_pad",
+    "name": "Portland Landing pad",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/portland_landing_pad",
+    "creator": "Philip Modin",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/portland_landing_pad.hdr"
+    ],
+    "bytes": 1566495,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "sun",
+      "building",
+      "helipad",
+      "construction",
+      "crane",
+      "city",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "potsdamer_platz",
+    "name": "Potsdamer Platz",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/potsdamer_platz",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/potsdamer_platz.hdr"
+    ],
+    "bytes": 1540678,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "europe",
+      "architecture",
+      "road",
+      "building",
+      "bench",
+      "street",
+      "city",
+      "skyscraper",
+      "pavement",
+      "intersection",
+      "metropolis",
+      "berlin"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pretville_street",
+    "name": "Pretville Street",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/pretville_street",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pretville_street.hdr"
+    ],
+    "bytes": 1553618,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "urban",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "sun",
+      "street",
+      "road",
+      "asphalt",
+      "car",
+      "film set",
+      "flag",
+      "50s"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pump_station",
+    "name": "Pump Station",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/pump_station",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pump_station.hdr"
+    ],
+    "bytes": 1579500,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "abandoned",
+      "farm",
+      "shed",
+      "water tank",
+      "rust",
+      "grass",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "pylons",
+    "name": "Pylons",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/pylons",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/pylons.hdr"
+    ],
+    "bytes": 1667974,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "low contrast",
+      "natural light",
+      "snow",
+      "winter",
+      "abandoned",
+      "pillar",
+      "column",
+      "concrete"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quadrangle_cloudy",
+    "name": "Quadrangle Cloudy",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/quadrangle_cloudy",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quadrangle_cloudy.hdr"
+    ],
+    "bytes": 1671356,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "low contrast",
+      "overcast",
+      "partly cloudy",
+      "midday",
+      "hedge",
+      "courtyard",
+      "grass",
+      "pavement",
+      "path",
+      "university",
+      "autumn",
+      "lawn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quadrangle_sunny",
+    "name": "Quadrangle Sunny",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/quadrangle_sunny",
+    "creator": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quadrangle_sunny.hdr"
+    ],
+    "bytes": 1640192,
+    "tags": [
+      "outdoor",
+      "high contrast",
+      "urban",
+      "natural light",
+      "midday",
+      "partly cloudy",
+      "hedge",
+      "courtyard",
+      "grass",
+      "pavement",
+      "path",
+      "university",
+      "autumn",
+      "lawn",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "quattro_canti",
+    "name": "Quattro Canti",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/quattro_canti",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/quattro_canti.hdr"
+    ],
+    "bytes": 1650450,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "europe",
+      "architecture",
+      "square",
+      "road",
+      "street",
+      "statue"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rathaus",
+    "name": "Rathaus",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/rathaus",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rathaus.hdr"
+    ],
+    "bytes": 1701038,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "overcast",
+      "medium contrast",
+      "natural light",
+      "building",
+      "architecture",
+      "europe",
+      "square",
+      "lamp"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "red_church",
+    "name": "Red Church",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/red_church",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/red_church.hdr"
+    ],
+    "bytes": 1535975,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "clear",
+      "morning-afternoon",
+      "high contrast",
+      "cobblestone",
+      "parking",
+      "autumn",
+      "bare trees",
+      "paved",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "red_wall",
+    "name": "Red Wall",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/red_wall",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/red_wall.hdr"
+    ],
+    "bytes": 1621487,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "medium contrast",
+      "natural light",
+      "europe",
+      "autumn",
+      "building",
+      "architecture",
+      "brick",
+      "vines",
+      "leaves",
+      "street",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "reinforced_concrete_02",
+    "name": "Reinforced Concrete 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/reinforced_concrete_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/reinforced_concrete_02.hdr"
+    ],
+    "bytes": 1723202,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "medium contrast",
+      "natural light",
+      "abandoned",
+      "concrete",
+      "grass",
+      "industrial",
+      "rubble",
+      "ruin",
+      "slab",
+      "sun",
+      "tree",
+      "warehouse",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "residential_garden",
+    "name": "Residential Garden",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/residential_garden",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/residential_garden.hdr"
+    ],
+    "bytes": 1641210,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "building",
+      "grass",
+      "apartment",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rhodes_memorial",
+    "name": "Rhodes Memorial",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/rhodes_memorial",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rhodes_memorial.hdr"
+    ],
+    "bytes": 1658455,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "view",
+      "architecture",
+      "statue",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "roofless_ruins",
+    "name": "Roofless Ruins",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/roofless_ruins",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/roofless_ruins.hdr"
+    ],
+    "bytes": 1551685,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light",
+      "abandoned",
+      "ruin",
+      "rubble",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rooftop_day",
+    "name": "Rooftop Day",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/rooftop_day",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rooftop_day.hdr"
+    ],
+    "bytes": 1545499,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "parking",
+      "roof",
+      "car",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rooftop_night",
+    "name": "Rooftop Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/rooftop_night",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rooftop_night.hdr"
+    ],
+    "bytes": 1624479,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "night",
+      "parking",
+      "moon",
+      "twilight",
+      "roof",
+      "concrete"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "rotes_rathaus",
+    "name": "Rotes Rathaus",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/rotes_rathaus",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/rotes_rathaus.hdr"
+    ],
+    "bytes": 1424654,
+    "tags": [
+      "natural light",
+      "sunrise-sunset",
+      "outdoor",
+      "urban",
+      "low contrast",
+      "clear",
+      "europe",
+      "building",
+      "architecture",
+      "street",
+      "square",
+      "brick",
+      "tree",
+      "city"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "round_platform",
+    "name": "Round Platform",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/round_platform",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/round_platform.hdr"
+    ],
+    "bytes": 1622429,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "brick",
+      "street",
+      "square",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "san_giuseppe_bridge",
+    "name": "San Giuseppe Bridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/san_giuseppe_bridge",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/san_giuseppe_bridge.hdr"
+    ],
+    "bytes": 1567633,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "europe",
+      "building",
+      "architecture",
+      "street",
+      "bridge",
+      "river",
+      "canal",
+      "church",
+      "venice",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "schadowplatz",
+    "name": "Schadowplatz",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/schadowplatz",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/schadowplatz.hdr"
+    ],
+    "bytes": 1599383,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "architecture",
+      "building",
+      "street"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "shanghai_bund",
+    "name": "Shanghai Bund",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/shanghai_bund",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/shanghai_bund.hdr"
+    ],
+    "bytes": 1640377,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "skyscraper",
+      "skyline",
+      "china",
+      "neon",
+      "promenade",
+      "building",
+      "architecture",
+      "street",
+      "city",
+      "square",
+      "balcony",
+      "shanghai"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "shanghai_riverside",
+    "name": "Shanghai Riverside",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/shanghai_riverside",
+    "creator": "Alex Radosnov",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/shanghai_riverside.hdr"
+    ],
+    "bytes": 1596163,
+    "tags": [
+      "outdoor",
+      "urban",
+      "medium contrast",
+      "sunrise-sunset",
+      "clear",
+      "natural light",
+      "skies",
+      "city",
+      "china",
+      "shanghai",
+      "concrete",
+      "promenade",
+      "sun"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "shark_rock_pier",
+    "name": "Shark Rock Pier",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/shark_rock_pier",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/shark_rock_pier.hdr"
+    ],
+    "bytes": 1650722,
+    "tags": [
+      "outdoor",
+      "urban",
+      "artificial light",
+      "medium contrast",
+      "partly cloudy",
+      "night",
+      "beach",
+      "concrete pier",
+      "boardwalk",
+      "railing",
+      "ocean",
+      "stars",
+      "post",
+      "city"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "shark_rock_pier_2",
+    "name": "Shark Rock Pier 2",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/shark_rock_pier_2",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/shark_rock_pier_2.hdr"
+    ],
+    "bytes": 1644976,
+    "tags": [
+      "outdoor",
+      "urban",
+      "artificial light",
+      "medium contrast",
+      "partly cloudy",
+      "night",
+      "beach",
+      "concrete pier",
+      "boardwalk",
+      "railing",
+      "ocean",
+      "stars",
+      "post",
+      "city"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "signal_hill_dawn",
+    "name": "Signal Hill Dawn",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/signal_hill_dawn",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/signal_hill_dawn.hdr"
+    ],
+    "bytes": 1439893,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "low contrast",
+      "natural light",
+      "road",
+      "view",
+      "city",
+      "cape town",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "simons_town_harbour",
+    "name": "Simon's Town Harbour",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/simons_town_harbour",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/simons_town_harbour.hdr"
+    ],
+    "bytes": 1615727,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "ocean",
+      "sun",
+      "marina",
+      "harbour",
+      "dock",
+      "hill",
+      "statue",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "skate_park",
+    "name": "Skate Park",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/skate_park",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/skate_park.hdr"
+    ],
+    "bytes": 1555162,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "ramp",
+      "pipe",
+      "building",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "skidpan",
+    "name": "Skidpan",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/skidpan",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/skidpan.hdr"
+    ],
+    "bytes": 1598278,
+    "tags": [
+      "natural light",
+      "outdoor",
+      "partly cloudy",
+      "low contrast",
+      "morning-afternoon",
+      "urban",
+      "skies",
+      "asphalt",
+      "road",
+      "street",
+      "race",
+      "barrier",
+      "track"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "snowy_cemetery",
+    "name": "Snowy Cemetery",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/snowy_cemetery",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/snowy_cemetery.hdr"
+    ],
+    "bytes": 1659480,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "high contrast",
+      "clear",
+      "natural light",
+      "snow",
+      "cemetary",
+      "grave",
+      "tree",
+      "park",
+      "city"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "solitude_night",
+    "name": "Solitude Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/solitude_night",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/solitude_night.hdr"
+    ],
+    "bytes": 1787264,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "natural light",
+      "field",
+      "moon",
+      "grass",
+      "architecture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "spree_bank",
+    "name": "Spree Bank",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/spree_bank",
+    "creator": "Alexander Scholten",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/spree_bank.hdr"
+    ],
+    "bytes": 1435641,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "clear",
+      "low contrast",
+      "sunrise-sunset",
+      "walkway",
+      "railing",
+      "bench",
+      "tree",
+      "europe",
+      "architecture",
+      "building",
+      "canal",
+      "water",
+      "asphalt",
+      "promenade",
+      "river"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "st_blaize_cafe_01",
+    "name": "St Blaize Cafe 01",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/st_blaize_cafe_01",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/st_blaize_cafe_01.hdr"
+    ],
+    "bytes": 1428016,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "high contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "sun",
+      "coastal",
+      "ocean",
+      "restaurant",
+      "terrace",
+      "rooftop deck",
+      "bar"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "st_blaize_cafe_02",
+    "name": "St Blaize Cafe 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/st_blaize_cafe_02",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/st_blaize_cafe_02.hdr"
+    ],
+    "bytes": 1560287,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "medium contrast",
+      "partly cloudy",
+      "morning-afternoon",
+      "coastal",
+      "ocean",
+      "restaurant",
+      "terrace",
+      "rooftop deck",
+      "bar",
+      "beach"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "st_peters_square_night",
+    "name": "St. Peters Square Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/st_peters_square_night",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/st_peters_square_night.hdr"
+    ],
+    "bytes": 1716531,
+    "tags": [
+      "outdoor",
+      "artificial light",
+      "urban",
+      "high contrast",
+      "partly cloudy",
+      "night",
+      "europe",
+      "architecture",
+      "italy",
+      "cobblestone",
+      "street",
+      "pillar",
+      "lamp",
+      "square",
+      "city",
+      "rome"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stadium_01",
+    "name": "Stadium 01",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/stadium_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stadium_01.hdr"
+    ],
+    "bytes": 1527374,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "low contrast",
+      "natural light",
+      "stadium",
+      "field",
+      "grass",
+      "football",
+      "soccer"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stadium_exterior",
+    "name": "Stadium Exterior",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/stadium_exterior",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stadium_exterior.hdr"
+    ],
+    "bytes": 1657820,
+    "tags": [
+      "outdoor",
+      "low contrast",
+      "natural light",
+      "urban",
+      "overcast",
+      "partly cloudy",
+      "morning-afternoon",
+      "stadium",
+      "concrete",
+      "pavement",
+      "parking",
+      "square",
+      "architecture",
+      "ventilation shafts"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stone_alley",
+    "name": "Stone Alley",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/stone_alley",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stone_alley.hdr"
+    ],
+    "bytes": 1762023,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "alley",
+      "europe",
+      "italy",
+      "cobblestone",
+      "rock",
+      "narrow"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stone_alley_02",
+    "name": "Stone Alley 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/stone_alley_02",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stone_alley_02.hdr"
+    ],
+    "bytes": 1769428,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "medium contrast",
+      "natural light",
+      "alley",
+      "cobblestone",
+      "europe",
+      "narrow",
+      "brick"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stone_alley_03",
+    "name": "Stone Alley 03",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/stone_alley_03",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stone_alley_03.hdr"
+    ],
+    "bytes": 1696398,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "medium contrast",
+      "natural light",
+      "alley",
+      "cobblestone",
+      "narrow",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "street_lamp",
+    "name": "Street Lamp",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/street_lamp",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/street_lamp.hdr"
+    ],
+    "bytes": 1779341,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "lamp",
+      "suburb",
+      "road",
+      "tree"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "stuttgart_suburbs",
+    "name": "Stuttgart Suburbs",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/stuttgart_suburbs",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/stuttgart_suburbs.hdr"
+    ],
+    "bytes": 1721025,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "partly cloudy",
+      "sunrise-sunset",
+      "low contrast",
+      "car",
+      "road",
+      "street",
+      "asphalt",
+      "pink",
+      "house",
+      "suburb",
+      "grass"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "suburban_parking_area",
+    "name": "Suburban Parking Area",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/suburban_parking_area",
+    "creator": "Jacopo Voltolina",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/suburban_parking_area.hdr"
+    ],
+    "bytes": 1341401,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "low contrast",
+      "natural light",
+      "road",
+      "parking",
+      "house",
+      "bush",
+      "hedge",
+      "suburb",
+      "curve",
+      "europe"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "summer_stage_01",
+    "name": "Summer Stage 01",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/summer_stage_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/summer_stage_01.hdr"
+    ],
+    "bytes": 1600272,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "low contrast",
+      "natural light",
+      "stage",
+      "abandoned",
+      "theater",
+      "graffiti"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tears_of_steel_bridge",
+    "name": "Tears of Steel Bridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/tears_of_steel_bridge",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tears_of_steel_bridge.hdr"
+    ],
+    "bytes": 1579004,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "tree",
+      "canal",
+      "europe",
+      "amsterdam",
+      "brick",
+      "street",
+      "autumn"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "teatro_massimo",
+    "name": "Teatro Massimo",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/teatro_massimo",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/teatro_massimo.hdr"
+    ],
+    "bytes": 1618894,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "europe",
+      "square",
+      "architecture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "teufelsberg_ground_1",
+    "name": "Teufelsberg Ground 1",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/teufelsberg_ground_1",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/teufelsberg_ground_1.hdr"
+    ],
+    "bytes": 1718322,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "abandoned",
+      "industrial",
+      "graffiti",
+      "art",
+      "grass",
+      "tree",
+      "path",
+      "trash"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "teufelsberg_ground_2",
+    "name": "Teufelsberg Ground 2",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/teufelsberg_ground_2",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/teufelsberg_ground_2.hdr"
+    ],
+    "bytes": 1670832,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "graffiti",
+      "abandoned",
+      "art",
+      "industrial",
+      "trash",
+      "pallet"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "teufelsberg_roof",
+    "name": "Teufelsberg Roof",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/teufelsberg_roof",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/teufelsberg_roof.hdr"
+    ],
+    "bytes": 1687175,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "low contrast",
+      "natural light",
+      "abandoned",
+      "graffiti",
+      "industrial",
+      "view",
+      "pallet",
+      "wet",
+      "concrete",
+      "rain",
+      "tower"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "teutonic_castle_moat",
+    "name": "Teutonic Castle Moat",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/teutonic_castle_moat",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/teutonic_castle_moat.hdr"
+    ],
+    "bytes": 1450755,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "high contrast",
+      "midday",
+      "clear",
+      "sun",
+      "castle",
+      "defence",
+      "dirt",
+      "wall",
+      "brick",
+      "door",
+      "fortress",
+      "architecture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "the_sky_is_on_fire",
+    "name": "The Sky Is On Fire",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/the_sky_is_on_fire",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/the_sky_is_on_fire.hdr"
+    ],
+    "bytes": 1526564,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "twilight",
+      "rail",
+      "promenade",
+      "path",
+      "ocean",
+      "wave",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tiber_2",
+    "name": "Tiber 2",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/tiber_2",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tiber_2.hdr"
+    ],
+    "bytes": 1803968,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "medium contrast",
+      "natural light",
+      "tree",
+      "river",
+      "rome",
+      "europe",
+      "canopy",
+      "cobblestone",
+      "road",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "tiber_island",
+    "name": "Tiber Island",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/tiber_island",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/tiber_island.hdr"
+    ],
+    "bytes": 1603539,
+    "tags": [
+      "outdoor",
+      "skies",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "river",
+      "architecture",
+      "europe",
+      "bridge",
+      "rome",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "twilight_sunset",
+    "name": "Twilight Sunset",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/twilight_sunset",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/twilight_sunset.hdr"
+    ],
+    "bytes": 1654094,
+    "tags": [
+      "low contrast",
+      "outdoor",
+      "natural light",
+      "sunrise-sunset",
+      "urban",
+      "partly cloudy",
+      "brick",
+      "evening",
+      "road",
+      "garage",
+      "hedge",
+      "house",
+      "apartments",
+      "driveway"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ulmer_muenster",
+    "name": "Ulmer Muenster",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/ulmer_muenster",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ulmer_muenster.hdr"
+    ],
+    "bytes": 1561079,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "europe",
+      "architecture",
+      "church",
+      "square",
+      "building"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "under_bridge",
+    "name": "Under Bridge",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/under_bridge",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/under_bridge.hdr"
+    ],
+    "bytes": 1734127,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "sun",
+      "bridge",
+      "underpass",
+      "pillar",
+      "column",
+      "city",
+      "skyline"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "urban_alley_01",
+    "name": "Urban Alley 01",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/urban_alley_01",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/urban_alley_01.hdr"
+    ],
+    "bytes": 1708553,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "medium contrast",
+      "natural light",
+      "alley",
+      "city",
+      "narrow",
+      "europe",
+      "asphalt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "urban_courtyard",
+    "name": "Urban Courtyard",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/urban_courtyard",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/urban_courtyard.hdr"
+    ],
+    "bytes": 1651460,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "partly cloudy",
+      "high contrast",
+      "natural light",
+      "building",
+      "path",
+      "bank",
+      "statue",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "urban_courtyard_02",
+    "name": "Urban Courtyard 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/urban_courtyard_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/urban_courtyard_02.hdr"
+    ],
+    "bytes": 1696269,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "city",
+      "street",
+      "building",
+      "asphalt",
+      "fence",
+      "apartments",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "urban_street_01",
+    "name": "Urban Street 01",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/urban_street_01",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/urban_street_01.hdr"
+    ],
+    "bytes": 1840705,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "europe",
+      "london",
+      "tree",
+      "road",
+      "asphalt",
+      "car",
+      "street",
+      "building",
+      "city"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "urban_street_02",
+    "name": "Urban Street 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/urban_street_02",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/urban_street_02.hdr"
+    ],
+    "bytes": 1741883,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "street",
+      "alley",
+      "city",
+      "asphalt",
+      "building",
+      "europe",
+      "london",
+      "road",
+      "fence"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "urban_street_03",
+    "name": "Urban Street 03",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/urban_street_03",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/urban_street_03.hdr"
+    ],
+    "bytes": 1633950,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "road",
+      "london",
+      "europe",
+      "street",
+      "apartment",
+      "asphalt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "urban_street_04",
+    "name": "Urban Street 04",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/urban_street_04",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/urban_street_04.hdr"
+    ],
+    "bytes": 1724368,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "high contrast",
+      "natural light",
+      "partly cloudy",
+      "road",
+      "street",
+      "london",
+      "europe",
+      "asphalt"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "ushaka_dolphin_stadium",
+    "name": "Ushaka Dolphin Stadium",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/ushaka_dolphin_stadium",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/ushaka_dolphin_stadium.hdr"
+    ],
+    "bytes": 1636525,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "midday",
+      "sea world",
+      "amphitheater",
+      "marine show",
+      "empty stands",
+      "dolphin pool",
+      "concrete seating",
+      "canopy roof"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "vatican_road",
+    "name": "Vatican Road",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/vatican_road",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/vatican_road.hdr"
+    ],
+    "bytes": 1589760,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "medium contrast",
+      "natural light",
+      "road",
+      "building",
+      "architecture",
+      "europe",
+      "rome",
+      "church",
+      "car",
+      "street",
+      "city",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "venetian_crossroads",
+    "name": "Venetian Crossroads",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/venetian_crossroads",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/venetian_crossroads.hdr"
+    ],
+    "bytes": 1594539,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "europe",
+      "building",
+      "architecture",
+      "street",
+      "town",
+      "brick",
+      "intersection",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "venice_dawn_2",
+    "name": "Venice Dawn 2",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/venice_dawn_2",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/venice_dawn_2.hdr"
+    ],
+    "bytes": 1477437,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "low contrast",
+      "natural light",
+      "europe",
+      "venice",
+      "architecture",
+      "building",
+      "river",
+      "boat",
+      "lamp",
+      "square",
+      "street",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "venice_sunrise",
+    "name": "Venice Sunrise",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/venice_sunrise",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/venice_sunrise.hdr"
+    ],
+    "bytes": 1521415,
+    "tags": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "medium contrast",
+      "natural light",
+      "sun",
+      "europe",
+      "venice",
+      "architecture",
+      "building",
+      "river",
+      "boat",
+      "lamp",
+      "square",
+      "street",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "viale_giuseppe_garibaldi",
+    "name": "Viale Giuseppe Garibaldi",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/viale_giuseppe_garibaldi",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/viale_giuseppe_garibaldi.hdr"
+    ],
+    "bytes": 1628825,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "clear",
+      "high contrast",
+      "artificial light",
+      "tree",
+      "europe",
+      "lamp",
+      "stone",
+      "gravel",
+      "statue",
+      "fence",
+      "path",
+      "park",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "vignaioli",
+    "name": "Vignaioli",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/vignaioli",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/vignaioli.hdr"
+    ],
+    "bytes": 1630876,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "europe",
+      "building",
+      "view",
+      "ocean",
+      "art",
+      "roof",
+      "balcony",
+      "marina",
+      "town",
+      "hill",
+      "square",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "vignaioli_night",
+    "name": "Vignaioli Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/vignaioli_night",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/vignaioli_night.hdr"
+    ],
+    "bytes": 1702679,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "partly cloudy",
+      "high contrast",
+      "artificial light",
+      "europe",
+      "building",
+      "architecture",
+      "lamp",
+      "city",
+      "street",
+      "town",
+      "square",
+      "rain",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "wide_street_01",
+    "name": "Wide Street 01",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/wide_street_01",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/wide_street_01.hdr"
+    ],
+    "bytes": 1474393,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "road",
+      "street",
+      "asphalt",
+      "city",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "wide_street_02",
+    "name": "Wide Street 02",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/wide_street_02",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/wide_street_02.hdr"
+    ],
+    "bytes": 1519162,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "asphalt",
+      "city",
+      "road",
+      "street",
+      "sun",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "winter_evening",
+    "name": "Winter Evening",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/winter_evening",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/winter_evening.hdr"
+    ],
+    "bytes": 1507642,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "overcast",
+      "medium contrast",
+      "artificial light",
+      "building",
+      "architecture",
+      "europe",
+      "pillar",
+      "snow",
+      "winter",
+      "lamp"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "wooden_motel",
+    "name": "Wooden Motel",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/wooden_motel",
+    "creator": "Sergej Majboroda",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/wooden_motel.hdr"
+    ],
+    "bytes": 1643223,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "sun",
+      "building",
+      "cabin",
+      "path",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "xiequ_yuan",
+    "name": "Xiequ Yuan",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/xiequ_yuan",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/xiequ_yuan.hdr"
+    ],
+    "bytes": 1620418,
+    "tags": [
+      "outdoor",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light",
+      "tree",
+      "china",
+      "pond",
+      "asia",
+      "building",
+      "fish",
+      "sun",
+      "architecture"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zavelstein",
+    "name": "Zavelstein",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zavelstein",
+    "creator": "Andreas Mischok",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zavelstein.hdr"
+    ],
+    "bytes": 1772541,
+    "tags": [
+      "outdoor",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "tree",
+      "brick",
+      "castle",
+      "medieval",
+      "europe",
+      "bench",
+      "dirt",
+      "ruin"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zawiszy_czarnego",
+    "name": "Zawiszy Czarnego",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zawiszy_czarnego",
+    "creator": "Grzegorz Wronkowski",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zawiszy_czarnego.hdr"
+    ],
+    "bytes": 1712122,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "partly cloudy",
+      "morning-afternoon",
+      "low contrast",
+      "urban",
+      "street",
+      "city",
+      "facade",
+      "street light",
+      "asphalt",
+      "cobblestone",
+      "sidewalk",
+      "trees",
+      "hedge",
+      "windows",
+      "apartments"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zhengyang_gate",
+    "name": "Zhengyang Gate",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zhengyang_gate",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zhengyang_gate.hdr"
+    ],
+    "bytes": 1457437,
+    "tags": [
+      "outdoor",
+      "urban",
+      "morning-afternoon",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sun",
+      "china",
+      "building",
+      "architecture",
+      "square"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_curve_afternoon",
+    "name": "Zwartkops Curve Afternoon",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_curve_afternoon",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_curve_afternoon.hdr"
+    ],
+    "bytes": 1574017,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "high contrast",
+      "clear",
+      "midday",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "curve",
+      "barrier",
+      "circuit",
+      "sand",
+      "grass",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_curve_morning",
+    "name": "Zwartkops Curve Morning",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_curve_morning",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_curve_morning.hdr"
+    ],
+    "bytes": 1576017,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "clear",
+      "high contrast",
+      "morning-afternoon",
+      "urban",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "curve",
+      "barrier",
+      "circuit",
+      "sand",
+      "grass",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_curve_sunset",
+    "name": "Zwartkops Curve Sunset",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_curve_sunset",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_curve_sunset.hdr"
+    ],
+    "bytes": 1552410,
+    "tags": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "sunrise-sunset",
+      "clear",
+      "high contrast",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "curve",
+      "barrier",
+      "circuit",
+      "sand",
+      "grass",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_start_afternoon",
+    "name": "Zwartkops Start Afternoon",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_start_afternoon",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_start_afternoon.hdr"
+    ],
+    "bytes": 1537793,
+    "tags": [
+      "outdoor",
+      "natural light",
+      "urban",
+      "high contrast",
+      "clear",
+      "midday",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "straight",
+      "grid",
+      "barrier",
+      "circuit",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_start_morning",
+    "name": "Zwartkops Start Morning",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_start_morning",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_start_morning.hdr"
+    ],
+    "bytes": 1549484,
+    "tags": [
+      "outdoor",
+      "urban",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sunrise-sunset",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "straight",
+      "grid",
+      "barrier",
+      "circuit",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_start_sunset",
+    "name": "Zwartkops Start Sunset",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_start_sunset",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_start_sunset.hdr"
+    ],
+    "bytes": 1553661,
+    "tags": [
+      "outdoor",
+      "urban",
+      "clear",
+      "high contrast",
+      "natural light",
+      "sunrise-sunset",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "straight",
+      "grid",
+      "barrier",
+      "circuit",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_straight_afternoon",
+    "name": "Zwartkops Straight Afternoon",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_straight_afternoon",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_straight_afternoon.hdr"
+    ],
+    "bytes": 1526108,
+    "tags": [
+      "outdoor",
+      "urban",
+      "skies",
+      "natural light",
+      "clear",
+      "high contrast",
+      "midday",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "straight",
+      "barrier",
+      "circuit",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_straight_morning",
+    "name": "Zwartkops Straight Morning",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_straight_morning",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_straight_morning.hdr"
+    ],
+    "bytes": 1535655,
+    "tags": [
+      "outdoor",
+      "urban",
+      "skies",
+      "natural light",
+      "clear",
+      "morning-afternoon",
+      "high contrast",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "straight",
+      "barrier",
+      "circuit",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwartkops_straight_sunset",
+    "name": "Zwartkops Straight Sunset",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwartkops_straight_sunset",
+    "creator": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwartkops_straight_sunset.hdr"
+    ],
+    "bytes": 1556718,
+    "tags": [
+      "outdoor",
+      "urban",
+      "skies",
+      "natural light",
+      "clear",
+      "sunrise-sunset",
+      "low contrast",
+      "sun",
+      "road",
+      "track",
+      "asphalt",
+      "race",
+      "straight",
+      "barrier",
+      "circuit",
+      "backplates"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  },
+  {
+    "id": "zwinger_night",
+    "name": "Zwinger Night",
+    "type": "Panoramas",
+    "pack": "09-Towns-and-Landmarks",
+    "source": "https://polyhaven.com/a/zwinger_night",
+    "creator": "Greg Zaal",
+    "license": "CC0-1.0",
+    "files": [
+      "skies/zwinger_night.hdr"
+    ],
+    "bytes": 1627536,
+    "tags": [
+      "outdoor",
+      "urban",
+      "night",
+      "overcast",
+      "high contrast",
+      "artificial light",
+      "lamp",
+      "europe",
+      "architecture",
+      "building",
+      "square"
+    ],
+    "resolution": [
+      1024,
+      512
+    ]
+  }
+]
