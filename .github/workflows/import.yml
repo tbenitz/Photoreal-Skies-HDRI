@@ -1,0 +1,54 @@
+name: Import verified panoramas
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch CC0 HDR files and verify the catalog
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, hashlib, pathlib, re, time, urllib.request
+          root = pathlib.Path('skies')
+          root.mkdir(exist_ok=True)
+          special = {'aarfontein_night':'ph-6aoz4zejguy6hxfkevspnzsl/', 'kourion_ancient_amphitheater':'ph-b3munt4vt5tevywbfbhgyvfq/'}
+          def get(line):
+              digest, path = line.split()
+              if not re.fullmatch(r'skies/[A-Za-z0-9_-]+\.hdr', path):
+                  raise ValueError(path)
+              target = pathlib.Path(path)
+              if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest()==digest:
+                  return True
+              k = target.stem
+              url = 'https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/'+special.get(k,'')+k+'_1k.hdr'
+              for i in range(3):
+                  try:
+                      req = urllib.request.Request(url,headers={'User-Agent':'Photoreal-Skies-HDRI/1.0 (github.com/tbenitz/Photoreal-Skies-HDRI)'})
+                      with urllib.request.urlopen(req,timeout=25) as res:
+                          data = res.read(3000000)
+                      if hashlib.sha256(data).hexdigest()!=digest:
+                          raise ValueError('checksum mismatch')
+                      target.write_bytes(data)
+                      return True
+                  except Exception as exc:
+                      time.sleep(2**i)
+                      if i==2: print(path,exc,flush=True)
+              return False
+          lines = [s for f in pathlib.Path('checksums').glob('*.sha256') for s in f.read_text().splitlines() if s]
+          with concurrent.futures.ThreadPoolExecutor(5) as pool:
+              print(sum(pool.map(get,lines)), 'verified out of',len(lines))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skies
+          if ! git diff --cached --quiet ; then
+            git commit -m 'Import checksum-verified Poly Haven panoramas'
+            git push origin HEAD:main
+          fi
+          cat checksums/*.sha256 | sha256sum --quiet -c -
