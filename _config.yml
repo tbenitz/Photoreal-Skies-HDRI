@@ -1,0 +1,10 @@
+# Only the self-contained viewer needs to be published by GitHub Pages.
+# HDR files are loaded on demand from the repository.
+exclude:
+  - skies
+  - docs
+  - catalog
+  - checksums
+  - credits
+  - preview.jpg
+  - README.md
